@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>广工编程竞赛刷题工作台 · 白名单硬核赛事全量题库</title>
+    <meta
+      name="description"
+      content="广东工业大学 2025 修订版白名单硬核编程竞赛刷题工作台：31 套卷 991 题覆盖 ICPC、CCPC、Codeforces、天梯赛 GPLT、百度之星、华为软挑、系统能力大赛、PAC、CISCN/强网杯 CTF 与软件测试，支持自动判分、SRS 复习、136 套 C++ 模板与原卷 PDF 预览。"
+    />
+    <meta name="theme-color" content="#141311" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="编程竞赛刷题" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('prog-contest-studio-theme-v1');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          document.documentElement.setAttribute('data-theme', theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) {
+            meta.setAttribute('content', theme === 'dark' ? '#141311' : '#ECE4D2');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

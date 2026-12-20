@@ -1,0 +1,15 @@
+{
+  "name": "广工编程竞赛刷题工作台",
+  "short_name": "编程竞赛刷题",
+  "start_url": "./?view=mockbank",
+  "display": "standalone",
+  "background_color": "#141311",
+  "theme_color": "#141311",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
