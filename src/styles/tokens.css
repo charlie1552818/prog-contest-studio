@@ -1,38 +1,3 @@
-@font-face {
-  font-family: "PingFang Web";
-  src: url("../assets/fonts/pingfang-sc-regular.woff") format("woff");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "PingFang Web";
-  src: url("../assets/fonts/pingfang-sc-medium.woff") format("woff");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "PingFang Web";
-  src: url("../assets/fonts/pingfang-sc-semibold.woff") format("woff");
-  font-weight: 600 800;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "JiangxiZhuokai";
-  src:
-    url("../assets/fonts/jiangxizhuokai-subset.woff") format("woff"),
-    local("江西拙楷"),
-    local("jiangxizhuokai");
-  font-weight: 400 700;
-  font-style: normal;
-  font-display: swap;
-}
-
 /* =====================================================================
  * Light Warm-Paper & Ink Palette (Optics Study Studio Design System)
  * ===================================================================== */

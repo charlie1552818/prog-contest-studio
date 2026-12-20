@@ -196,7 +196,7 @@ function extractTokens(text: string): Set<string> {
 }
 
 export function classifyDsQuestion(q: MockQuestion): DsClassificationProfile {
-  const hay = `${q.stemMarkdown} ${q.options.map((o) => o.text).join(' ')} ${q.searchKeyword ?? ''} ${q.sourceLabel ?? ''}`;
+  const hay = `${q.stemMarkdown} ${(q.options ?? []).map((o) => o.text).join(' ')} ${q.searchKeyword ?? ''} ${q.sourceLabel ?? ''}`;
   const categories: string[] = [];
   for (const node of DS_KNOWLEDGE_TAXONOMY) {
     if (node.patterns.some((re) => re.test(hay))) {

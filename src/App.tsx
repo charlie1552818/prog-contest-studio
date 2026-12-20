@@ -784,34 +784,40 @@ export default function App() {
 
       <header className="topbar" role="banner">
         <div className="topbar__inner">
-          <button
-            type="button"
+          <a
+            href="?view=overview"
             className="brand"
-            onClick={() => setActiveView('overview')}
+            onClick={(e) => {
+              e.preventDefault();
+              setActiveView('overview');
+            }}
             title="回到白名单赛事总览"
           >
-            <span className="brand__mark" aria-hidden="true">PC</span>
-            <span className="brand__text">
-              <strong>编程竞赛工作台</strong>
-              <span>Contest Studio · GDUT</span>
+            <span className="brand-stamp" aria-hidden="true">PC</span>
+            <span className="brand-copy">
+              <span className="brand__name">编程竞赛工作台</span>
+              <span className="brand-sub">Contest Studio · GDUT</span>
             </span>
-          </button>
+          </a>
 
-          <nav className="nav-tabs" aria-label="主功能导航">
+          <nav className="primary-tabs" role="tablist" aria-label="主功能导航">
             {NAV_ITEMS.map((item) => {
               const Icon = item.icon;
               const isAct = activeView === item.id;
               return (
                 <button
                   key={item.id}
+                  id={`tab-${item.id}`}
                   type="button"
-                  className={`nav-tab ${isAct ? 'is-active' : ''}`}
-                  aria-current={isAct ? 'page' : undefined}
+                  role="tab"
+                  className="primary-tab"
+                  aria-selected={isAct}
                   title={item.title}
                   onClick={() => setActiveView(item.id)}
                 >
-                  <Icon size={15} aria-hidden="true" />
-                  <span className="nav-tab__short">{item.shortLabel}</span>
+                  <Icon size={16} aria-hidden="true" />
+                  <span className="primary-tab__full">{item.label}</span>
+                  <span className="primary-tab__short">{item.shortLabel}</span>
                 </button>
               );
             })}
@@ -820,19 +826,20 @@ export default function App() {
           <div className="topbar__actions">
             <button
               type="button"
-              className="topbar-pill"
+              className="topbar-search-btn"
               onClick={() => setPaletteOpen(true)}
+              aria-label="打开快捷检索（Ctrl+K）"
               title="快捷检索 31 套卷与 136 套算法模板 (Ctrl+K)"
             >
-              <Search size={13} aria-hidden="true" />
-              <span>检索</span>
-              <kbd>Ctrl+K</kbd>
+              <Search size={15} aria-hidden="true" />
+              <span className="topbar-search-btn__label">搜索</span>
+              <kbd className="kbd-hint">Ctrl K</kbd>
             </button>
 
             {srsDueCount > 0 && (
               <button
                 type="button"
-                className="topbar-pill topbar-pill--amber"
+                className="srs-due-pill num"
                 onClick={() => {
                   setMockSeedTab('srs');
                   setMockJumpNonce((n) => n + 1);
@@ -840,35 +847,39 @@ export default function App() {
                 }}
                 title="进入 SRS 间隔复习队列"
               >
-                <span>待复习 {srsDueCount} 题</span>
+                今日待复习 {srsDueCount} 题
               </button>
             )}
 
-            <span className="topbar-pill num" title="全库已完成题目占比">
+            <span
+              className="srs-due-pill num"
+              style={{ borderColor: 'var(--color-border)', color: 'var(--color-text-2)', background: 'var(--color-surface-2)' }}
+              title="全库已完成题目占比"
+            >
               {doneCount}/{totalCount} · {pct}%
             </span>
 
             <button
               type="button"
-              className="icon-btn icon-btn--sm"
+              className="icon-btn topbar-help-btn"
               onClick={() => setShortcutsOpen(true)}
-              aria-label="快捷键帮助"
+              aria-label="键盘快捷键帮助"
               title="快捷键说明 (?)"
             >
-              <Keyboard size={15} aria-hidden="true" />
+              <Keyboard size={16} aria-hidden="true" />
             </button>
 
             <button
               type="button"
-              className="icon-btn icon-btn--sm"
+              className="icon-btn"
               onClick={handleCycleTheme}
               aria-label={nextThemeLabel}
               title={nextThemeLabel}
             >
               {effectiveTheme.theme === 'dark' ? (
-                <Sun size={15} aria-hidden="true" />
+                <Sun size={16} aria-hidden="true" />
               ) : (
-                <Moon size={15} aria-hidden="true" />
+                <Moon size={16} aria-hidden="true" />
               )}
             </button>
           </div>
