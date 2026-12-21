@@ -1,6 +1,6 @@
 const DB_NAME = 'prog-contest-studio-cache-v1';
 const STORE_NAME = 'json_datasets';
-const CACHE_VERSION = '2026-12-20-prog-contest-v2';
+const CACHE_VERSION = '2026-12-20-prog-contest-v3';
 
 interface CacheEnvelope<T> {
   key: string;

@@ -1,15 +1,28 @@
 {
-  "name": "广工编程竞赛刷题工作台",
-  "short_name": "编程竞赛刷题",
-  "start_url": "./?view=mockbank",
+  "name": "广工编程竞赛工作台 · Contest Studio",
+  "short_name": "竞赛工作台",
+  "description": "广工 2025 白名单硬核编程竞赛九大赛道导图、考点精读、公式专题、考前速背、真题精讲、991 题刷题与资料检索工作台",
+  "start_url": "/prog-contest-studio/",
+  "scope": "/prog-contest-studio/",
   "display": "standalone",
-  "background_color": "#141311",
-  "theme_color": "#141311",
+  "background_color": "#FFF6E6",
+  "theme_color": "#14829A",
+  "lang": "zh-CN",
   "icons": [
     {
-      "src": "./favicon.svg",
+      "src": "/prog-contest-studio/favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml"
+    },
+    {
+      "src": "/prog-contest-studio/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/prog-contest-studio/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
     }
   ]
 }

@@ -311,11 +311,10 @@ export function PaperCombobox({
   const grouped = useMemo(() => {
     const q = query.trim().toLowerCase();
     const groups: Array<{ label: string; items: MockPaper[] }> = [
-      { label: '广工真题与老师勾画必考', items: [] },
-      { label: '课堂与总复习 PPT 例题习题', items: [] },
-      { label: '课程作业', items: [] },
-      { label: '专项卷', items: [] },
-      { label: '西北大学 MOOC', items: [] },
+      { label: '★ 核心考点自动判分单选卷（4 套 · 120 题）', items: [] },
+      { label: 'ACM-ICPC 与 CCPC 区域赛及专题卷（17 套）', items: [] },
+      { label: '团体程序设计天梯赛 GPLT 与百度之星（4 套）', items: [] },
+      { label: '华为软挑、系统能力、PAC、CTF 与软件测试（6 套）', items: [] },
     ];
     for (const p of papers) {
       if (
@@ -326,29 +325,16 @@ export function PaperCombobox({
       ) {
         continue;
       }
-      if (
-        p.id === 32 ||
-        p.id === 1 ||
-        p.id === 2 ||
-        p.id === 31 ||
-        p.title.includes('老师勾画') ||
-        p.title.includes('A卷') ||
-        p.title.includes('随堂考题')
-      ) {
+      if (p.id >= 28) {
         groups[0].items.push(p);
-      } else if (p.id >= 23 || p.title.includes('PPT')) {
+      } else if (p.id >= 1 && p.id <= 17) {
         groups[1].items.push(p);
-      } else if (p.title.includes('作业')) {
+      } else if (p.id >= 18 && p.id <= 21) {
         groups[2].items.push(p);
-      } else if (p.title.includes('MOOC') || p.title.includes('西北大学')) {
-        groups[4].items.push(p);
       } else {
         groups[3].items.push(p);
       }
     }
-    // Pin Paper 32 (★ 老师勾画课后书面作业全集) right at the top of group 0
-    const pinOrder = (id: number) => (id === 32 ? 0 : id === 1 ? 1 : id === 2 ? 2 : id === 31 ? 3 : 10 + id);
-    groups[0].items.sort((a, b) => pinOrder(a.id) - pinOrder(b.id));
     return groups.filter((g) => g.items.length > 0);
   }, [papers, query]);
 

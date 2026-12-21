@@ -1,8 +1,22 @@
 import { useMemo, useState } from 'react';
 import { Check, Code2, Copy, ExternalLink, FileText, Search } from 'lucide-react';
 import { ALGO_TEMPLATES, type AlgoTemplateItem } from '../data/templatesData';
-import { SHEET_LINKS_0X3F } from '../data/contestStudyData';
 import type { ContextDrawerTarget } from '../types';
+
+const SHEET_LINKS_0X3F: Array<{ num: string; title: string; desc: string; url: string }> = [
+  { num: '01', title: '滑动窗口与双指针', desc: '定长/不定长滑窗、单序列/双序列双指针与分组循环', url: 'https://leetcode.cn/circle/discuss/0viNMK/' },
+  { num: '02', title: '二分算法与二分答案', desc: '红蓝染色法、最大化最小值、最小化最大值与第 K 小', url: 'https://leetcode.cn/circle/discuss/SqopEo/' },
+  { num: '03', title: '单调栈与矩形贡献', desc: '前后最近最值、贡献拆分法与字典序最小构造', url: 'https://leetcode.cn/circle/discuss/9oZFK9/' },
+  { num: '04', title: '网格图 DFS 与 BFS', desc: '连通块、多源最短路、0-1 BFS 与综合状态搜索', url: 'https://leetcode.cn/circle/discuss/YiXPXW/' },
+  { num: '05', title: '位运算与异或性质', desc: '子集枚举、LogTrick 与按位贪心试填法', url: 'https://leetcode.cn/circle/discuss/dHn9Vk/' },
+  { num: '06', title: '图论算法专题', desc: 'Dijkstra、Floyd、拓扑排序、最小生成树、Tarjan 与网络流', url: 'https://leetcode.cn/circle/discuss/01LUak/' },
+  { num: '07', title: '动态规划专题', desc: '背包、状态机、区间、状压、树形换根、数位与数据结构优化 DP', url: 'https://leetcode.cn/circle/discuss/tXLS3i/' },
+  { num: '08', title: '常用数据结构', desc: '枚举右维护左、前后缀、差分、堆、并查集、树状数组与线段树', url: 'https://leetcode.cn/circle/discuss/mOr1u6/' },
+  { num: '09', title: '数学与数论组合', desc: '筛法、模逆元、ExGCD、组合容斥、博弈 SG 与概率期望', url: 'https://leetcode.cn/circle/discuss/IYT3ss/' },
+  { num: '10', title: '贪心与思维构造', desc: '邻项交换、反悔堆、中位数定理与不变量构造', url: 'https://leetcode.cn/circle/discuss/g6KTKL/' },
+  { num: '11', title: '链表二叉树与回溯', desc: '树直径、LCA、树上差分、DFS 序与剪枝回溯', url: 'https://leetcode.cn/circle/discuss/K0n2gO/' },
+  { num: '12', title: '字符串算法专题', desc: 'KMP、Z 函数、双模哈希、Manacher、AC 自动机与后缀自动机', url: 'https://leetcode.cn/circle/discuss/SJFwQI/' },
+];
 
 type PdfOpenTarget = Extract<ContextDrawerTarget, { kind: 'pdf' }>;
 
@@ -130,7 +144,7 @@ export function TemplatesHub({ onOpenPdf }: Props) {
                 <button
                   key={cat}
                   type="button"
-                  className={`chapter-chip ${selectedCat === cat ? 'is-active' : ''}`}
+                  className={`chip chip--sm ${selectedCat === cat ? 'chip--active' : ''}`}
                   onClick={() => setSelectedCat(cat)}
                 >
                   <span>{cat}</span>

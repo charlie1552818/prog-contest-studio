@@ -3,7 +3,7 @@ const POSITIONAL_OPTION_RE =
 
 const TRUE_FALSE_RE = /^(正确|错误|对|错|T|F|True|False)(\s*[（(][✓✗√×][）)])?$/i;
 
-const SESSION_SALT_KEY = 'ds-exam-studio-shuffle-salt-v1';
+const SESSION_SALT_KEY = 'prog-contest-studio-shuffle-salt-v1';
 
 /** Per-session random salt so even Round 1 gets a fresh option order on each new study session */
 export function getSessionShuffleSalt(): number {

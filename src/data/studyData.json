@@ -1,0 +1,3208 @@
+{
+  "meta": {
+    "courseTitle": "广工编程竞赛工作台 · Contest Studio",
+    "textbookVersion": "广工 2025 修订版竞赛白名单 9 轨道 · 14 份备赛指南 · 10 份官方 PDF · 136 份 C++ 模板",
+    "examFormat": [
+      {
+        "name": "纯算法机试主线",
+        "detail": "ACM-ICPC（特/一级）+ CCPC（二/三A）+ 天梯赛 GPLT（一/二级）+ 百度之星（一/二级）"
+      },
+      {
+        "name": "工程系统并行安全测试副线",
+        "detail": "华为软挑（二级）+ 系统能力大赛 NSCSCC（一级）+ PAC（二级）+ CISCN/强网杯（一/二级）+ 软件测试（二/三A）"
+      },
+      {
+        "name": "全站在线题库规模",
+        "detail": "31 套卷共 991 题（120 道自动判分核心单选 + 871 道历年真实赛题与参考代码）"
+      }
+    ],
+    "verifiedQuotesCount": 47,
+    "wordParagraphsIndexed": 129,
+    "pptSlidesIndexed": 136
+  },
+  "chapters": [
+    {
+      "id": "ch1",
+      "num": 1,
+      "title": "ACM-ICPC 国际大学生程序设计竞赛",
+      "syllabusScope": "白名单序号 4 · 全球总决赛特级与亚洲区决赛一级；三人一机五小时英文机试、罚时机制、四梯度题型与纸质模板配合",
+      "pptSource": "ICPC_2026_Chengdu_Tutorial_ZH.pdf · ICPC_2025_EC-Final_Tutorials_ZH.pdf · WF 2025 PDF",
+      "recommendedExercises": "套卷 1–10 真题原卷共 126 题 · 自动判分卷一 30 题",
+      "summary": "广工白名单最高含金量纯算法机试赛道，核心覆盖四梯度难度策略、5 小时三人一机节奏控制与官方英文题面建模。"
+    },
+    {
+      "id": "ch2",
+      "num": 2,
+      "title": "CCPC 与 Codeforces 算法专题",
+      "syllabusScope": "白名单序号 127 · 构造思维、动态规划、图论树上问题、线段树与平衡树、数论组合、贪心二分、字符串博弈交互",
+      "pptSource": "XCPC_Algorithm_Templates_Full.pdf 307 页 · 136 份模块化 C++ 模板",
+      "recommendedExercises": "套卷 11–17 七大专题 224 题 · 0x3F 题单 · 101 场 CF Gym 重现",
+      "summary": "与 ICPC 处于同一技术梯队，按 Codeforces 1200 至 2400 分段系统补齐七大高频算法专题与随机对拍能力。"
+    },
+    {
+      "id": "ch3",
+      "num": 3,
+      "title": "团体程序设计天梯赛 GPLT",
+      "syllabusScope": "白名单序号 27 子项二 · 国赛一级与华南二级；L1/L2/L3 阶梯分值、个人 60/25 解锁门槛与十人团队计分策略",
+      "pptSource": "PTA 天梯赛官方练习集索引 · 221 份 L1 至 L3 C++ 题解",
+      "recommendedExercises": "套卷 18–20 L1/L2/L3 全集 221 题 · 自动判分卷二",
+      "summary": "广工校队重点一级赛事，强调 L1 零失误高速过线、L2 经典图树与链表模板速写及 L3 部分分保底拿分。"
+    },
+    {
+      "id": "ch4",
+      "num": 4,
+      "title": "百度之星程序设计大赛 Astar",
+      "syllabusScope": "白名单序号 57 · 国赛一级与广东区赛二级；3 小时 8 题个人 ACM 赛制、去场景化抽象建模与高频贪心 DP",
+      "pptSource": "码蹄集与 VJudge 历年真题索引 · 2023–2025 决赛题解 32 题",
+      "recommendedExercises": "套卷 21 历年真题 32 题 · 自动判分卷二",
+      "summary": "历史超过二十年的企业级个人硬核算法赛，考察单兵独立读题、推性质、写代码与防罚时对拍能力。"
+    },
+    {
+      "id": "ch5",
+      "num": 5,
+      "title": "华为软件精英挑战赛 CodeCraft",
+      "syllabusScope": "白名单序号 86 · 二级竞赛；逐帧实时交互评测、2025 对象存储磁盘调度、2024 智能港口多智能体寻路与局部搜索",
+      "pptSource": "CodeCraft 2025 任务书 / 样例 / 判题说明 PDF · 2024 初赛与决赛任务书 PDF",
+      "recommendedExercises": "套卷 22 官方赛题与高分架构 7 题 · 自动判分卷三",
+      "summary": "面向真实工业大规模调度与存储优化的跑分打榜赛，重点考察 C++ 工程性能、启发式调度与本地回测迭代体系。"
+    },
+    {
+      "id": "ch6",
+      "num": 6,
+      "title": "全国大学生计算机系统能力大赛 NSCSCC",
+      "syllabusScope": "白名单序号 62 · 一级竞赛；操作系统内核、SysY 编译器、关系型数据库 Rucbase 与龙芯杯 LA32R 处理器设计",
+      "pptSource": "oscomp 2025–2026 指南 · pku-minic 测例 · Rucbase 文档 · BIT 龙芯杯手册",
+      "recommendedExercises": "套卷 23 四大赛道真题与测例 22 题 · 自动判分卷三",
+      "summary": "教育部计算机教指委主办的硬核系统级赛事，全自动功能与性能跑分，建议选定单一赛道深耕并尽早打通开源测例。"
+    },
+    {
+      "id": "ch7",
+      "num": 7,
+      "title": "全国并行应用挑战赛 PAC",
+      "syllabusScope": "白名单序号 100 · 二级竞赛；算法重构、SoA 内存布局与缓存分块、AVX2/AVX-512 向量化、OpenMP 与 MPI 并行扩展",
+      "pptSource": "PAC 2024 576 核优化报告与源码 · PAC 2020 五版本冷冻电镜优化源码",
+      "recommendedExercises": "套卷 24 并行优化真题 4 题 · 自动判分卷四",
+      "summary": "以真实科学计算加速比为唯一评分依据的高性能计算竞赛，按五层性能优化模型结合 perf 与 Roofline 定位瓶颈。"
+    },
+    {
+      "id": "ch8",
+      "num": 8,
+      "title": "CISCN 与广东省强网杯 CTF",
+      "syllabusScope": "白名单序号 34 一级与序号 128 二级；Pwn 二进制漏洞利用、Reverse 逆向与 Z3 求解、Crypto 密码数学与 Web 脚本攻防",
+      "pptSource": "CTF-Archives 第 17–19 届 CISCN 与第 8–10 届强网杯 7 场归档",
+      "recommendedExercises": "套卷 25 CISCN 80 题 · 套卷 26 强网杯与羊城杯 139 题 · 自动判分卷四",
+      "summary": "只聚焦实战解题与攻防赛，不涉及演示类作品赛；重度依赖底层汇编、内存布局、数论格约简与 Python 自动化脚本。"
+    },
+    {
+      "id": "ch9",
+      "num": 9,
+      "title": "全国大学生软件测试大赛开发者测试",
+      "syllabusScope": "白名单序号 105 · 国赛二级与华南三A；Java JUnit 5 单元测试、JaCoCo 分支覆盖率与 PITest 变异测试杀伤率",
+      "pptSource": "DeepAQ 历年 JUnit 源码 · 6 套 MOOCTEST Java 工程真题",
+      "recommendedExercises": "套卷 27 开发者测试历年真题 16 题 · 自动判分卷四",
+      "summary": "基于慕测平台的自动化软件质量工程机试，高分核心在于控制流全分支覆盖、强断言校验与边界异常变异杀伤。"
+    }
+  ],
+  "knowledgeCards": [
+    {
+      "id": "card-ch1-1",
+      "chapterId": "ch1",
+      "syllabusTag": "白名单序号 4 · 赛制与避水总纲",
+      "title": "广工白名单硬核编程筛选标准与 ICPC 赛制核心机制",
+      "pptPriority": {
+        "source": "00_白名单赛事筛选与分级说明.md · 01_icpc_ccpc_guide.md",
+        "points": [
+          "广工 2025 修订版 190 项赛事中，仅保留纯机器评测、高区分度、有公开真题的 10 项硬核编程赛。",
+          "ACM-ICPC 全球总决赛认特级、亚洲区决赛认一级；三人一机 5 小时 10 至 13 题，每次错误提交罚时 20 分钟。",
+          "蓝桥杯、码蹄杯、睿抗仅适合具备 ICPC 与天梯赛基础后顺带保底，不列为长期主攻对象。"
+        ],
+        "diffNote": "选赛不要被商业包装误导：只要能通过机器评测和真题题库检验硬实力的算法与系统赛，保研和求职认可度最稳。"
+      },
+      "anchors": [
+        {
+          "corpusId": "corpus-0003",
+          "sourceKind": "word_textbook",
+          "docFile": "广工 2025 竞赛白名单硬核编程赛事筛选说明",
+          "paraIndex": 3,
+          "chapter": "白名单筛选",
+          "section": "一、筛选标准",
+          "subHeading": "",
+          "page": "段 3",
+          "searchPrefix": "1. 核心考核内容为程序编写、算法设计、底层系统开发、并",
+          "fullText": "1. 核心考核内容为程序编写、算法设计、底层系统开发、并行性能优化或代码级攻防，而不是商业计划书撰写、演示文稿答辩或外观创意展示。\n2. 评判方式以机器自动评测、真实性能跑分、测试用例通过率或攻防夺旗结果为主，人为打分占比极低甚至不存在。\n3. 在国内高校计算机专业、大厂技术招聘与保研面试中具有稳定认可度，获奖比例严格受控，不存在交费即可轻易获奖的情况。\n4. 存在公开的历年真题、官方测例、评测脚本或标准化在线刷题平台，具备系统备赛路径。",
+          "highlight": "评判方式以机器自动评测、真实性能跑分、测试用例通过率或攻防夺旗结果为主",
+          "marginNote": "硬核编程赛四条判断标准：代码核心、机器评测、稳定认可、公开真题。",
+          "priorityTag": "核心原则"
+        },
+        {
+          "corpusId": "corpus-0005",
+          "sourceKind": "word_textbook",
+          "docFile": "广工 2025 竞赛白名单硬核编程赛事筛选说明",
+          "paraIndex": 5,
+          "chapter": "白名单筛选",
+          "section": "二、入选的核心硬核编程赛事总表",
+          "subHeading": "第一类：纯算法与程序设计机试竞赛",
+          "page": "段 5",
+          "searchPrefix": "| 白名单序号 | 竞赛全称 | 主办或指导单位 | 广",
+          "fullText": "| 白名单序号 | 竞赛全称 | 主办或指导单位 | 广工国赛或总赛等级 | 对应省赛或区域赛等级 | 定位与特点 | 本地资料目录 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 4 | ACM-ICPC 国际大学生程序设计竞赛 | 国际计算机协会 ACM | 特级竞赛 | 亚洲区决赛为一级竞赛 | 全球最具权威的大学生算法竞赛，三人一机五小时全英文机试，保研与大厂求职顶级加分项 | `01_ACM-ICPC_与_CCPC/` |\n| 127 | 中国大学生程序设计竞赛 CCPC | 中国大学生程序设计竞赛组委会 | 二级竞赛 | 分站赛为三A级竞赛 | 广工白名单等级低于 ICPC，但全国技术含金量、题目难度与选手水平和 ICPC 处于同一梯队，中文题面友好，与 ICPC 同步备赛 | `01_ACM-ICPC_与_CCPC/` |\n| 27 子项二 | 中国高校计算机大赛——团体程序设计天梯赛 GPLT | 全国高等学校计算机教育研究会、教育部计算机类教指委等 | 一级竞赛 | 华南赛区为二级竞赛 | 个人独立机试、十人团队计分，按 L1、L2、L3 阶梯过线解锁高阶分数，PTA 题库完备，广工校队常规重点赛事 | `02_团体程序设计天梯赛_GPLT/` |\n| 57 | 百度之星·程序设计大赛 Astar | 百度在线网络技术有限公司 | 一级竞赛 | 广东区赛为二级竞赛 | 历史超过二十年的企业级个人算法竞赛，纯 ACM 赛制机试，复赛与决赛难度接近区域赛，无水分 | `03_百度之星_Astar/` |",
+          "highlight": "ACM-ICPC 国际大学生程序设计竞赛",
+          "marginNote": "纯算法机试四赛体系高度互通，一份算法功底可同时覆盖特级、一级与二级多项白名单赛事。",
+          "priorityTag": "高频必背"
+        },
+        {
+          "corpusId": "corpus-0012",
+          "sourceKind": "word_textbook",
+          "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+          "paraIndex": 1,
+          "chapter": "ICPC与CCPC",
+          "section": "一、白名单级别与赛事定位",
+          "subHeading": "",
+          "page": "段 1",
+          "searchPrefix": "1. **ACM-ICPC 国际大学生程序设计竞赛**：",
+          "fullText": "1. **ACM-ICPC 国际大学生程序设计竞赛**：广工 2025 修订版白名单序号 4，全球总决赛为特级竞赛，亚洲区决赛为一级竞赛。采用三人组队、共用一台计算机、连续 5 小时解答 10 至 13 道英文算法题的赛制，按通过题数与累计罚时排名。每道题首次通过之前每次错误提交增加 20 分钟罚时。\n2. **中国大学生程序设计竞赛 CCPC**：广工 2025 修订版白名单序号 127，总决赛为二级竞赛，分站赛为三A级竞赛。赛制与 ICPC 基本一致，全国高校参赛队伍与 ICPC 高度重叠，多数分站赛提供中文题面。虽然在广工白名单中等级偏低，但在计算机专业保研面试、互联网与量化技术招聘中，CCPC 区域赛金银奖与 ICPC 区域赛金银奖处于同一认可梯队。\n3. **同源关系**：两项赛事的知识点范围、思维深度、代码实现强度和临场配合方式高度一致。备赛过程中只需按同一套算法训练体系推进，同时参加秋季的 ICPC 亚洲区域赛、CCPC 分站赛以及春季的各省赛和全国邀请赛，例如广东省大学生程序设计竞赛 GDCPC 与 CCPC 全国邀请赛。",
+          "highlight": "每道题首次通过之前每次错误提交增加 20 分钟罚时",
+          "marginNote": "ICPC 与 CCPC 同源：控制罚时与一发通过率直接决定同题数下的金银铜牌排位。",
+          "priorityTag": "赛制关键"
+        }
+      ],
+      "linkedProblems": [
+        "prob-ch1-1",
+        "prob-ch1-2"
+      ]
+    },
+    {
+      "id": "card-ch1-2",
+      "chapterId": "ch1",
+      "syllabusTag": "ICPC 奖牌梯度 · 三阶段训练",
+      "title": "区域赛四梯度题目结构与三人一机分工路线",
+      "pptPriority": {
+        "source": "01_icpc_ccpc_guide.md · 01_icpc_ccpc_archive_2015_2026.md",
+        "points": [
+          "签到题 2 至 3 题须在开场 30 分钟内快速定位并一次通过，为中后段铜银牌题腾出机时。",
+          "银牌题核心集中在树形与状压 DP、线段树与树状数组、Tarjan 连通性、网络流建模与字符串自动机。",
+          "赛前以 QOJ 与 Codeforces Gym 101 场真题按 5 小时正式赛制周练，并校验 25 页纸质模板。"
+        ],
+        "diffNote": "切忌三人围着一道卡住的题耗尽机时，始终保证一人写代码、一人手推下一题、一人造边界样例测当前代码。"
+      },
+      "anchors": [
+        {
+          "corpusId": "corpus-0014",
+          "sourceKind": "word_textbook",
+          "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+          "paraIndex": 3,
+          "chapter": "ICPC与CCPC",
+          "section": "二、典型题目结构与奖牌区分度",
+          "subHeading": "",
+          "page": "段 3",
+          "searchPrefix": "- **签到题 2 至 3 题**：对应 Codefor",
+          "fullText": "- **签到题 2 至 3 题**：对应 Codeforces 800 至 1300 分段，主要考察基础模拟、贪心观察、简单字符串或基础数学性质，要求 30 分钟内快速读题并一次通过。\n- **铜牌题 2 至 3 题**：对应 Codeforces 1400 至 1700 分段，常见考点包括二分答案、双指针、基础动态规划、并查集、最短路、拓扑排序与基础数论。\n- **银牌题 2 至 3 题**：对应 Codeforces 1800 至 2100 分段，常见考点包括树形与状压动态规划、线段树与树状数组、强连通分量与双连通分量、弦图或网络流建模、字符串自动机与较复杂构造。\n- **金牌与防 AK 题 3 至 4 题**：对应 Codeforces 2200 及以上分段，常见考点包括高级数据结构如可持久化线段树、树链剖分、CDQ 分治与点分治，多项式与数论反演、斜率优化与凸包优化、复杂计算几何及高难博弈与构造。",
+          "highlight": "银牌题 2 至 3 题",
+          "marginNote": "按 Codeforces 分段精确锚定目标：1400–1700 稳铜，1800–2100 冲银，2200+ 争金。",
+          "priorityTag": "提分路线"
+        },
+        {
+          "corpusId": "corpus-0016",
+          "sourceKind": "word_textbook",
+          "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+          "paraIndex": 5,
+          "chapter": "ICPC与CCPC",
+          "section": "三、分阶段刷题路线",
+          "subHeading": "第二阶段：区域赛铜牌至银牌突破，目标 Codeforces 1600 至 1900",
+          "page": "段 5",
+          "searchPrefix": "- 系统刷完 `刷题资料_CF与专题题单/Codefor",
+          "fullText": "- 系统刷完 `刷题资料_CF与专题题单/Codeforces_1200-2400_经典高频分层题单.md` 中的 1500 至 2000 分段专题题，重点补齐线段树、树状数组、Tarjan 连通性、LCA 与树上差分、常见 DP 模型、KMP 与字符串哈希、扩展欧几里得与组合计数。\n- 与两名固定队友组队，每周按正式赛 5 小时一机模式在 Codeforces Gym 或 QOJ 进行 1 场往年区域赛或邀请赛模拟训练，赛后三人合力把铜牌线加两题以内的题目全部补通。\n- 整理团队纸质模板，结合 `09_通用算法模板库与分阶段刷题计划/XCPC算法模板_完整PDF版.pdf` 确认每个核心模板的时间复杂度、空间常数和易错细节。",
+          "highlight": "每周按正式赛 5 小时一机模式在 Codeforces Gym 或 QOJ 进行 1 场往年区域赛或邀请赛模拟训练",
+          "marginNote": "组队模拟的真正价值在赛后把铜牌线加两题以内的题目全部补通。",
+          "priorityTag": "组队纪律"
+        },
+        {
+          "corpusId": "corpus-0020",
+          "sourceKind": "word_textbook",
+          "docFile": "ICPC 与 CCPC 历年真题与补题总索引 2015 至 2026",
+          "paraIndex": 2,
+          "chapter": "ICPC与CCPC",
+          "section": "一、主流在线补题与模拟赛平台",
+          "subHeading": "",
+          "page": "段 2",
+          "searchPrefix": "- **QOJ.ac**：`https://qoj.ac",
+          "fullText": "- **QOJ.ac**：`https://qoj.ac/`，收录 2022 至 2026 年中国区 ICPC 与 CCPC 区域赛、网络预选赛、省赛与 EC-Final 最全，场次页面常直接附带官方 PDF 题册与评测数据。\n- **Codeforces Gym**：`https://codeforces.com/gyms`，支持三人组队按 5 小时正式赛制进行 Virtual Participation 模拟，实时对照正式赛榜单。\n- **ICPC 官方题面档案馆**：`https://icpcarchive.github.io/`，归档历年全球总决赛、东亚总决赛 EC-Final 与亚洲区域赛官方 PDF 题面及部分官方题解。\n- **洛谷与牛客竞赛**：洛谷 `https://www.luogu.com.cn/` 与牛客 `https://ac.nowcoder.com/acm/home` 收录多场中国区邀请赛、省赛与中文题解。",
+          "highlight": "QOJ.ac",
+          "marginNote": "QOJ 收录 2022–2026 中国区真题最全，配合 CF Gym Virtual Participation 可复现真实榜单。",
+          "priorityTag": "平台入口"
+        }
+      ],
+      "linkedProblems": [
+        "prob-ch1-1",
+        "prob-ch1-2"
+      ]
+    },
+    {
+      "id": "card-ch2-1",
+      "chapterId": "ch2",
+      "syllabusTag": "CCPC 与 CF · 基础与中档突破",
+      "title": "C++20 STL 性能细节、防哈希碰撞与 0x3F 专题刷题法",
+      "pptPriority": {
+        "source": "09_algorithm_sheets.md · 01_icpc_ccpc_guide.md",
+        "points": [
+          "Codeforces 上使用 `unordered_map` 必须配随机种子 `CustomHash`，避免被构造数据卡成 $O(n^2)$。",
+          "统一关闭 C/C++ 流同步 `ios::sync_with_stdio(false); cin.tie(nullptr);`，使用 `'\\n'` 代替 `endl`。",
+          "按 0x3F 难度递进顺序刷完滑窗、二分答案、图论、DP 与数据结构，再过渡到 CF 1500–2100 分层题单。"
+        ],
+        "diffNote": "在交互题中例外：每次输出查询后必须显式调用 `cout.flush()` 或 `endl`，否则会导致评测机死锁超时。"
+      },
+      "anchors": [
+        {
+          "corpusId": "corpus-0015",
+          "sourceKind": "word_textbook",
+          "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+          "paraIndex": 4,
+          "chapter": "ICPC与CCPC",
+          "section": "三、分阶段刷题路线",
+          "subHeading": "第一阶段：入门与基础稳固，目标 Codeforces 1200 至 1500",
+          "page": "段 4",
+          "searchPrefix": "- 熟练掌握 C++17 或 C++20 标准库，包括 ",
+          "fullText": "- 熟练掌握 C++17 或 C++20 标准库，包括 `vector`、`set`、`map`、`priority_queue`、`unordered_map` 自定义哈希、`lower_bound` 与 lambda 表达式。\n- 顺序完成 `09_通用算法模板库与分阶段刷题计划/经典算法专题刷题题单_0x3F与洛谷与CF.md` 中的滑动窗口、二分答案、基础贪心、前缀和与差分、DFS 与 BFS、基础动态规划章节。\n- 每周固定参加至少 1 场 Codeforces Div.3 或 Div.2 与 1 场 AtCoder Beginner Contest，赛后坚持补做卡住的下一道题。",
+          "highlight": "unordered_map",
+          "marginNote": "STL 基本功与自定义哈希是避免莫名 TLE 的第一道防线。",
+          "priorityTag": "编码规范"
+        },
+        {
+          "corpusId": "corpus-0115",
+          "sourceKind": "word_textbook",
+          "docFile": "经典算法专题刷题题单：0x3F、洛谷与 Codeforces",
+          "paraIndex": 3,
+          "chapter": "通用题单与规划",
+          "section": "二、灵茶山艾府 0x3F 十二大核心专题题单",
+          "subHeading": "",
+          "page": "段 3",
+          "searchPrefix": "这套题单按难度评分递增排布，每个小节均带明确题型归类与知",
+          "fullText": "这套题单按难度评分递增排布，每个小节均带明确题型归类与知识点提示，是当前中文社区最高效的专题突破材料：",
+          "highlight": "这套题单按难度评分递增排布",
+          "marginNote": "按难度平滑爬坡比漫无目的乱刷随机题效率高得多。",
+          "priorityTag": "刷题方法"
+        },
+        {
+          "corpusId": "corpus-0117",
+          "sourceKind": "word_textbook",
+          "docFile": "经典算法专题刷题题单：0x3F、洛谷与 Codeforces",
+          "paraIndex": 5,
+          "chapter": "通用题单与规划",
+          "section": "三、Codeforces 按分数段定向提分刷题法",
+          "subHeading": "",
+          "page": "段 5",
+          "searchPrefix": "直接配合本地文件 `01_ACM-ICPC_与_CCPC",
+          "fullText": "直接配合本地文件 `01_ACM-ICPC_与_CCPC/刷题资料_CF与专题题单/Codeforces_1200-2400_经典高频分层题单.md` 使用：",
+          "highlight": "直接配合本地文件 `01_ACM-ICPC_与_CCPC",
+          "marginNote": "针对自己当前 Rating 上浮 100 至 200 分刷题，保持 40% 至 60% 独立通过率。",
+          "priorityTag": "定向提分"
+        }
+      ],
+      "linkedProblems": [
+        "prob-ch2-1",
+        "prob-ch2-2"
+      ]
+    },
+    {
+      "id": "card-ch2-2",
+      "chapterId": "ch2",
+      "syllabusTag": "CCPC 冲银冲金 · 高级专题与对拍",
+      "title": "高级数据结构、数论组合与自动化随机对拍体系",
+      "pptPriority": {
+        "source": "01_icpc_ccpc_guide.md · 09_annual_plan.md",
+        "points": [
+          "银牌至金牌分水岭集中在可持久化线段树、树链剖分、网络流建图、容斥莫比乌斯反演与斜率优化 DP。",
+          "遇到细节复杂的贪心、构造或区间维护题，用 `mt19937_64` 写 15 行小数据生成器配合暴力程序自动对拍。",
+          "本科阶段主算法线配一条系统或安全副线即可，避免同时跨三四条赛道分散精力。"
+        ],
+        "diffNote": "对拍数据时务必覆盖极小边界：$n=1$、全相等、严格递增、严格递减、全 0 与负数极值。"
+      },
+      "anchors": [
+        {
+          "corpusId": "corpus-0017",
+          "sourceKind": "word_textbook",
+          "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+          "paraIndex": 6,
+          "chapter": "ICPC与CCPC",
+          "section": "三、分阶段刷题路线",
+          "subHeading": "第三阶段：区域赛银牌冲金与 EC-Final，目标 Codeforces 2000 及以上",
+          "page": "段 6",
+          "searchPrefix": "- 专项突破网络流建模、后缀自动机与 AC 自动机、容斥",
+          "fullText": "- 专项突破网络流建模、后缀自动机与 AC 自动机、容斥与莫比乌斯反演、数据结构优化 DP、换根与虚树、计算几何凸包与半平面交。\n- 团队明确分工，例如一名成员主攻数据结构与图论，一名成员主攻数学、数论与计算几何，一名成员主攻动态规划、字符串与构造，同时三人均具备独立写稳签到与中档题的能力。\n- 以 2024 至 2026 年的 ICPC 与 CCPC 正式赛题册为核心模拟素材，优先完成 `真题PDF题册与题解/` 目录下收录的近三年区域赛与 EC-Final 原卷。",
+          "highlight": "网络流建模、后缀自动机与 AC 自动机、容斥与莫比乌斯反演",
+          "marginNote": "冲金阶段按三人优势切分模块，避免三个人重复钻研同一偏门板子。",
+          "priorityTag": "冲金模块"
+        },
+        {
+          "corpusId": "corpus-0011",
+          "sourceKind": "word_textbook",
+          "docFile": "广工 2025 竞赛白名单硬核编程赛事筛选说明",
+          "paraIndex": 11,
+          "chapter": "白名单筛选",
+          "section": "四、针对广工大二学生的选赛组合建议",
+          "subHeading": "",
+          "page": "段 11",
+          "searchPrefix": "1. 主线算法与保研求职组合：以 **ACM-ICPC ",
+          "fullText": "1. 主线算法与保研求职组合：以 **ACM-ICPC + CCPC + 天梯赛 GPLT + 百度之星** 作为同一套算法主线。日常统一在 Codeforces、AtCoder、洛谷、QOJ 与 PTA 刷题，一套功底覆盖白名单特级、一级与二级多项高含金量赛事。\n2. 工程与系统硬实力组合：在算法基础稳定后，大二下至大三按个人方向二选一深入突破。偏向后台研发、基础架构与系统方向，主攻 **全国大学生计算机系统能力大赛** 中的操作系统、编译或数据库赛道，外加春季的 **华为软件精英挑战赛**；偏向高性能计算与底层优化方向，补充 **全国并行应用挑战赛 PAC**；偏向安全研发与二进制方向，主攻 **CISCN 创新实践能力赛** 与 **广东省强网杯**。",
+          "highlight": "主线算法与保研求职组合",
+          "marginNote": "一条算法主线即可同时服务 ICPC、CCPC、天梯赛与百度之星四项赛事。",
+          "priorityTag": "年度组合"
+        },
+        {
+          "corpusId": "corpus-0126",
+          "sourceKind": "word_textbook",
+          "docFile": "广工本科生全年硬核编程竞赛时间轴与双线计划",
+          "paraIndex": 5,
+          "chapter": "通用题单与规划",
+          "section": "二、推荐的两种主副双线组合",
+          "subHeading": "组合 A：算法竞赛主线 + 工程算法或软件系统副线，适合冲刺大厂核心研发与保研",
+          "page": "段 5",
+          "searchPrefix": "- **全年主线**：ACM-ICPC + CCPC +",
+          "fullText": "- **全年主线**：ACM-ICPC + CCPC + 团体程序设计天梯赛 GPLT + 百度之星 Astar。\n  - 这四项全部共享同一套 C++ 算法与数据结构基本功，在广工白名单中直接覆盖 **特级、一级、二级** 全部高权重点。\n  - 达到区域赛银牌水平后，4 月天梯赛与夏秋季百度之星几乎无需额外切换技术栈即可冲击国奖。\n- **春季或暑期副线**：\n  - 3 月至 4 月参加 **华为软件精英挑战赛 CodeCraft**，用 3 周集中锻炼 C++ 大工程调度与启发式优化。\n  - 3 月至 8 月从 **全国大学生计算机系统能力大赛** 中任选一个与大二大三专业课最契合的赛道，例如选编译系统设计赛或数据库管理系统设计赛，把参赛作品做成简历里的标杆系统工程项目。",
+          "highlight": "全年主线",
+          "marginNote": "大二上稳扎算法基础，大二下冲天梯赛和邀请赛，大三上打区域赛拿牌。",
+          "priorityTag": "时间规划"
+        }
+      ],
+      "linkedProblems": [
+        "prob-ch2-1",
+        "prob-ch2-2"
+      ]
+    },
+    {
+      "id": "card-ch3-1",
+      "chapterId": "ch3",
+      "syllabusTag": "天梯赛 GPLT · 过线解锁规则",
+      "title": "天梯赛 L1/L2/L3 阶梯分值与个人团队双门槛机制",
+      "pptPriority": {
+        "source": "02_gplt_guide.md · 02_gplt_pta_index.md",
+        "points": [
+          "个人总分 290 分：L1 八题 100 分、L2 四题 100 分、L3 三题 90 分，3 小时个人独立机试、10 人一队。",
+          "个人 L1 必须达到 60 分及以上，L2 分数才计入总分；L2 达到 25 分及以上，L3 分数才计入总分。",
+          "团队 L1 总分达到 600 分后才解锁团队 L2 分数，团队 L2 达到 250 分后才解锁团队 L3 分数。"
+        ],
+        "diffNote": "哪怕你会写 L3 难题，如果 L1 卡在 55 分，整场 L2 和 L3 全部清零不计分，因此前 35 分钟稳拿 L1 90+ 是铁律。"
+      },
+      "anchors": [
+        {
+          "corpusId": "corpus-0061",
+          "sourceKind": "word_textbook",
+          "docFile": "团体程序设计天梯赛 GPLT 赛制与 L1-L3 冲分策略",
+          "paraIndex": 1,
+          "chapter": "天梯赛GPLT",
+          "section": "一、白名单级别与赛制核心机制",
+          "subHeading": "",
+          "page": "段 1",
+          "searchPrefix": "- **白名单位置**：广工 2025 修订版白名单序号",
+          "fullText": "- **白名单位置**：广工 2025 修订版白名单序号 27，中国高校计算机大赛子项二。全国总决赛为一级竞赛，华南赛区为二级竞赛。\n- **比赛形式**：每年 4 月中下旬举行，全程 3 小时，在 PTA 拼题 A 平台在线机试。每位选手独立答题，每支校队由 10 名队员组成，同时评定全国团队奖与个人奖。\n- **官方练习集地址**：`https://pintia.cn/problem-sets/994805046380707840/problems`，历届天梯赛正式真题均已公开归档并支持在线评测。\n- **三档题型与总分结构**：整卷通常 15 道题，总分 290 分，按档次划分如下。",
+          "highlight": "白名单序号 27，中国高校计算机大赛子项二",
+          "marginNote": "全国总决赛认一级、华南赛区认二级，广工校队每年固定组多支队伍出征。",
+          "priorityTag": "白名单级别"
+        },
+        {
+          "corpusId": "corpus-0064",
+          "sourceKind": "word_textbook",
+          "docFile": "团体程序设计天梯赛 GPLT 赛制与 L1-L3 冲分策略",
+          "paraIndex": 4,
+          "chapter": "天梯赛GPLT",
+          "section": "二、决定排名的过线解锁规则",
+          "subHeading": "",
+          "page": "段 4",
+          "searchPrefix": "1. **个人计分门槛**：个人在 L1 档得分达到 6",
+          "fullText": "1. **个人计分门槛**：个人在 L1 档得分达到 60 分及以上，其 L2 档得分才计入个人与团队有效总分；个人在 L2 档得分达到 25 分及以上，其 L3 档得分才计入有效总分。\n2. **团队计分门槛**：团队 10 名队员 L1 有效总分之和达到 600 分以上，全队 L2 有效总分才计入团队总分；团队 L2 有效总分达到规定分数线后，全队 L3 有效总分才计入团队总分。\n3. **部分分机制**：天梯赛采用按测试点给分的 OI 式部分分机制，每通过部分测试点即可拿到对应比例分数，且不累计罚时。哪怕无法在时间限制内写出最优复杂度，暴力解法、剪枝搜索或特判极端样例也能稳定拿到可观分数。",
+          "highlight": "个人在 L1 档得分达到 60 分及以上，其 L2 档得分才计入个人与团队",
+          "marginNote": "牢记 60/25 个人解锁线和 600/250 团队解锁线，考场优先确保过线。",
+          "priorityTag": "解锁红线"
+        },
+        {
+          "corpusId": "corpus-0065",
+          "sourceKind": "word_textbook",
+          "docFile": "团体程序设计天梯赛 GPLT 赛制与 L1-L3 冲分策略",
+          "paraIndex": 5,
+          "chapter": "天梯赛GPLT",
+          "section": "三、冲刺个人国一与助力校队高分的实战策略",
+          "subHeading": "1. L1 阶段：40 至 50 分钟内力争 95 至 100 分",
+          "page": "段 5",
+          "searchPrefix": "- L1-1 至 L1-6 属于纯速度题，目标 20 分",
+          "fullText": "- L1-1 至 L1-6 属于纯速度题，目标 20 分钟内全部满分。\n- L1-7 与 L1-8 经常带有繁琐的中文阅读理解、空格与换行格式限制、前导零处理或临界下标特判。读题时逐字核对输出末尾是否允许额外空格、空行如何处理、数据类型是否会超出 32 位整型。\n- 遇到输入含空格字符串时，务必注意 `cin` 后接 `getline` 残留换行符问题，统一使用 `getline` 配合 `stringstream` 或 `scanf` 规范读取。",
+          "highlight": "L1-1 至 L1-6 属于纯速度题，目标 20 分钟内全部满分",
+          "marginNote": "遇到 L1 模拟细节题别硬刚半小时，拿满前六题再稳吃 L1-7/L1-8。",
+          "priorityTag": "时间分配"
+        }
+      ],
+      "linkedProblems": [
+        "prob-ch3-1",
+        "prob-ch3-2"
+      ]
+    },
+    {
+      "id": "card-ch3-2",
+      "chapterId": "ch3",
+      "syllabusTag": "天梯赛 GPLT · L2 高频模板",
+      "title": "L2 必考数据结构模型与 PTA 部分分冲刺技巧",
+      "pptPriority": {
+        "source": "02_gplt_guide.md · 02_gplt_pta_index.md",
+        "points": [
+          "L2 四题高度集中于多标尺 Dijkstra、前中后序建二叉树、静态数组模拟链表、并查集、堆与模拟队列。",
+          "L1 字符串题混用 `cin >> n` 与 `getline` 时必须用 `cin.ignore()` 或 `getline` 吃掉行尾换行符。",
+          "PTA 按测试点给部分分：L3 写不出满分做法时，写对 $O(n^2)$ 暴力或特判小数据稳拿 10 至 20 分。"
+        ],
+        "diffNote": "静态链表题常含无效孤立节点，遍历时必须从给定头地址 `head` 出发统计真实有效长度，不能直接用输入总数 $N$。"
+      },
+      "anchors": [
+        {
+          "corpusId": "corpus-0070",
+          "sourceKind": "word_textbook",
+          "docFile": "PTA 官方天梯赛练习集与历届编号索引",
+          "paraIndex": 2,
+          "chapter": "天梯赛GPLT",
+          "section": "二、历届正式真题与 PTA 编号对应规律",
+          "subHeading": "",
+          "page": "段 2",
+          "searchPrefix": "天梯赛每年固定放出 15 道新题，包括 8 道 L1、4",
+          "fullText": "天梯赛每年固定放出 15 道新题，包括 8 道 L1、4 道 L2 与 3 道 L3，赛后通常整体追加到 PTA 练习集末尾。",
+          "highlight": "每年固定放出 15 道新题，包括 8 道 L1、4 道 L2 与 3 道 L3",
+          "marginNote": "历年 PTA 题库完全公开，刷通 `L2-001` 至 `L2-048` 即可覆盖绝大多数进阶题型。",
+          "priorityTag": "题库规律"
+        },
+        {
+          "corpusId": "corpus-0072",
+          "sourceKind": "word_textbook",
+          "docFile": "PTA 官方天梯赛练习集与历届编号索引",
+          "paraIndex": 4,
+          "chapter": "天梯赛GPLT",
+          "section": "三、高效刷题顺序建议",
+          "subHeading": "",
+          "page": "段 4",
+          "searchPrefix": "1. **第一步，打通 L2 全部必考模板**：优先在 ",
+          "fullText": "1. **第一步，打通 L2 全部必考模板**：优先在 PTA 练习集刷完 `L2-001` 至 `L2-052` 全部题目，做完一道对照 `L2_精讲题解_AyeeMinerva/` 或 `PTA_天梯赛练习集全解_liuchuo/` 检查代码长度与特判处理。\n2. **第二步，限时成套模拟近五年真题**：在赛前一个月，每周挑两套往年整卷，严格计时 3 小时独立完成 15 题，训练前 45 分钟稳拿 L1 满分、中间 75 分钟拿下 L2 全部高分、最后 60 分钟主攻一道 L3 正解并骗满另两道 L3 部分分的节奏。\n3. **第三步，避开 PTA 平台特有失分点**：\n   - 浮点数四舍五入尽量采用整数放大或 `printf(\"%.2f\", x + 1e-8)` 防止负零 `-0.00`。\n   - 题目输出行末常禁止多余空格，统一采用首项不加空格、后续项前加空格的写法。\n   - 多测试点中可能出现 `N = 0`、空字符串、孤立点或自环，编写代码后手动构造极小样例测试。",
+          "highlight": "优先在 PTA 练习集刷完",
+          "marginNote": "刷完 L2 核心模板后再做近五年整套 3 小时限时模拟。",
+          "priorityTag": "刷题顺序"
+        }
+      ],
+      "linkedProblems": [
+        "prob-ch3-1",
+        "prob-ch3-2"
+      ]
+    },
+    {
+      "id": "card-ch4-1",
+      "chapterId": "ch4",
+      "syllabusTag": "百度之星 Astar · 赛制与建模",
+      "title": "百度之星个人 ACM 赛制与去业务包装抽象方法",
+      "pptPriority": {
+        "source": "03_astar_guide.md · 03_astar_index.md",
+        "points": [
+          "白名单序号 57，国赛一级、广东区赛二级；初赛 3 小时约 8 题，纯个人无队友 ACM 赛制。",
+          "题面常带业务或游戏外壳，拆解出状态变量、约束不等式与目标函数后即还原为标准算法模型。",
+          "中前期重在手推小样例找单调性、奇偶性与贪心交换条件，避免未证明直接瞎交吃罚时。"
+        ],
+        "diffNote": "个人赛没有队友帮忙查错，提交前务必用 30 秒检查 `long long` 溢出、多组数据清空与边界特判。"
+      },
+      "anchors": [
+        {
+          "corpusId": "corpus-0073",
+          "sourceKind": "word_textbook",
+          "docFile": "百度之星程序设计大赛赛制说明与高频考点",
+          "paraIndex": 1,
+          "chapter": "百度之星",
+          "section": "一、白名单级别与赛事特点",
+          "subHeading": "",
+          "page": "段 1",
+          "searchPrefix": "- **白名单位置**：广工 2025 修订版白名单序号",
+          "fullText": "- **白名单位置**：广工 2025 修订版白名单序号 57。全国总决赛为一级竞赛，广东区赛为二级竞赛。\n- **赛事权威度**：由百度主办，创办于 2005 年，连续举办超过二十届，入选中国高等教育学会全国普通高校大学生竞赛排行榜。个人参赛、全程在线机试，无水分、无答辩，是国内公认度极高的企业级个人算法赛事。\n- **官方平台与参赛入口**：\n  - 赛事官网：`https://star.baidu.com/` 或 `https://astar.baidu.com/`\n  - 近届机试与补题平台：码蹄集 `https://matiji.net/astar`\n  - 早期与综合历年题库：HDU OJ、Virtual Judge 与洛谷部分镜像题单",
+          "highlight": "白名单序号 57。全国总决赛为一级竞赛，广东区赛为二级",
+          "marginNote": "单兵含金量高，初赛多场取优，适合在 ICPC 秋季区域赛前练手热身。",
+          "priorityTag": "白名单定位"
+        },
+        {
+          "corpusId": "corpus-0075",
+          "sourceKind": "word_textbook",
+          "docFile": "百度之星程序设计大赛赛制说明与高频考点",
+          "paraIndex": 3,
+          "chapter": "百度之星",
+          "section": "二、赛制与时间节奏",
+          "subHeading": "",
+          "page": "段 3",
+          "searchPrefix": "1. **初赛阶段，通常在 6 月至 9 月分多场进行*",
+          "fullText": "1. **初赛阶段，通常在 6 月至 9 月分多场进行**：每场约 3 小时，共 8 道题左右，采用类似 ACM 的实时榜单与罚时赛制。支持 C、C++、Java、Python，选手任选场次或取最佳场次成绩晋级。初赛题目区分度梯度明显，前 3 至 4 题偏基础思维、贪心、枚举与模拟，后 4 题进入 Codeforces 1700 至 2200 区间。\n2. **省赛与区域评选**：依据初赛成绩按省份评定省级奖项，广工对应白名单二级竞赛。\n3. **全国总决赛，通常在 10 月至 12 月线下举行**：大学组单独排名，比赛时长通常为 5 小时，包含 10 至 12 道高难度算法题。题目整体难度对标 ICPC 与 CCPC 区域赛银牌至金牌区间，决出金奖、银奖、铜奖，广工对应白名单一级竞赛。",
+          "highlight": "每场约 3 小时，共 8 道题左右",
+          "marginNote": "3 小时节奏比 ICPC 更紧凑，切题决策与调试速度要求极高。",
+          "priorityTag": "比赛节奏"
+        },
+        {
+          "corpusId": "corpus-0077",
+          "sourceKind": "word_textbook",
+          "docFile": "百度之星程序设计大赛赛制说明与高频考点",
+          "paraIndex": 5,
+          "chapter": "百度之星",
+          "section": "三、命题风格与高频核心考点",
+          "subHeading": "",
+          "page": "段 5",
+          "searchPrefix": "1. **思维贪心与性质构造**：占初赛与决赛中前期题目",
+          "fullText": "1. **思维贪心与性质构造**：占初赛与决赛中前期题目的较大比重，重在手推小样例、发现单调性或奇偶不变量，避免盲目套复杂模板。\n2. **动态规划与状态优化**：高频出现背包变体、区间 DP、树形 DP、状压 DP、期望 DP 以及结合单调队列或前缀和的状态转移优化。\n3. **图论与树上算法**：最短路变形、二分图与网络流建模、基环树、最近公共祖先 LCA、树上差分与连通分量缩点。\n4. **数据结构维护**：树状数组、带懒标记线段树、并查集加权维护、单调栈与单调队列、离散化与扫描线。\n5. **数学、数论与组合计数**：快速幂与逆元、容斥原理、线性筛、同余方程、矩阵快速幂加速线性递推以及概率期望线性性。\n6. **字符串与二分检索**：字符串哈希、KMP、Trie 树以及二分答案配合贪心验证。",
+          "highlight": "思维贪心与性质构造",
+          "marginNote": "前期贪心与构造决定省赛名次，中后段 DP 与图论决定决赛奖牌。",
+          "priorityTag": "高频考点"
+        }
+      ],
+      "linkedProblems": [
+        "prob-ch4-1",
+        "prob-ch4-2"
+      ]
+    },
+    {
+      "id": "card-ch4-2",
+      "chapterId": "ch4",
+      "syllabusTag": "百度之星 Astar · 补题与冲刺",
+      "title": "百度之星 2023–2025 码蹄集补题路线与贡献拆分技巧",
+      "pptPriority": {
+        "source": "03_astar_guide.md · 03_astar_index.md",
+        "points": [
+          "码蹄集与 VJudge 收录近三届完整原题，配合本地 32 份 C++ 题解逐题复现并手写对拍。",
+          "涉及求和计数与区间期望时，优先使用贡献拆分法，把枚举区间转化为统计单个元素的出现次数。",
+          "模运算中减法必须写成 `(a - b % MOD + MOD) % MOD`，乘法前强制转 `1LL` 防止 32 位溢出。"
+        ],
+        "diffNote": "每周模拟一场 3 小时初赛，赛后重点总结哪道题因为想复杂或边界遗漏浪费了超过 40 分钟。"
+      },
+      "anchors": [
+        {
+          "corpusId": "corpus-0079",
+          "sourceKind": "word_textbook",
+          "docFile": "百度之星历年真题索引与补题平台",
+          "paraIndex": 1,
+          "chapter": "百度之星",
+          "section": "一、官方与主流在线补题入口",
+          "subHeading": "",
+          "page": "段 1",
+          "searchPrefix": "| 平台名称 | 覆盖年份与内容 | 链接 | 使用方式",
+          "fullText": "| 平台名称 | 覆盖年份与内容 | 链接 | 使用方式 |\n| :--- | :--- | :--- | :--- |\n| 码蹄集百度之星专区 | 2022 至 2026 年初赛多场与决赛真题 | `https://matiji.net/astar` | 近年官方承办机试平台，直接在线提交评测并查看样例与题解 |\n| 2026 百度之星赛事页 | 2026 赛季初赛与决赛赛程及题库 | `https://www.matiji.net/exam/contest/contestDetail/584` | 查看最新赛季规则、初赛场次与决赛真题 |\n| 百度之星官网 | 赛事章程、历届新闻与公告 | `https://star.baidu.com/` | 关注每年夏季报名与晋级名单 |\n| Virtual Judge 公开题单 | 2005 至 2024 年历届初赛、复赛与决赛镜像 | `https://vjudge.net/contest` | 检索关键词 `百度之星` 或 `Astar` 即可开启限时模拟 |\n| HDU OJ 历史题库 | 2014 至 2021 年早期百度之星原题 | `https://acm.hdu.edu.cn/` | 按年份标题搜索百度之星历史经典 DP 与图论题 |",
+          "highlight": "| 平台名称 | 覆盖年份与内容 | 链接 | 使用方式",
+          "marginNote": "码蹄集为主场评测平台，务必提前熟悉其编译选项与输入输出格式。",
+          "priorityTag": "补题平台"
+        },
+        {
+          "corpusId": "corpus-0081",
+          "sourceKind": "word_textbook",
+          "docFile": "百度之星历年真题索引与补题平台",
+          "paraIndex": 3,
+          "chapter": "百度之星",
+          "section": "三、初赛与决赛刷题训练节奏",
+          "subHeading": "",
+          "page": "段 3",
+          "searchPrefix": "1. **初赛目标，冲击省赛奖项与决赛名额**：按每场 ",
+          "fullText": "1. **初赛目标，冲击省赛奖项与决赛名额**：按每场 3 小时 8 题标准，每周在码蹄集或 VJudge 完成 2 套近三年初赛真题，确保前 4 至 5 题在 90 分钟内少罚时通过。\n2. **决赛目标，冲击全国金银铜牌**：难度全面对标 ICPC 与 CCPC 区域赛，直接复用 `01_ACM-ICPC_与_CCPC/刷题资料_CF与专题题单/Codeforces_1200-2400_经典高频分层题单.md` 中的 1700 至 2300 分段题目强化 DP、图论、数学与构造能力。",
+          "highlight": "按每场 3 小时 8 题标准",
+          "marginNote": "定时限时训练才能真正暴露个人赛的写代码与排错瓶颈。",
+          "priorityTag": "训练节奏"
+        }
+      ],
+      "linkedProblems": [
+        "prob-ch4-1",
+        "prob-ch4-2"
+      ]
+    },
+    {
+      "id": "card-ch5-1",
+      "chapterId": "ch5",
+      "syllabusTag": "华为软挑 CodeCraft · 实时交互架构",
+      "title": "华为软挑逐帧交互协议与 2025 磁盘对象存储调度模型",
+      "pptPriority": {
+        "source": "04_codecraft_guide.md · CodeCraft 2025 任务书 PDF",
+        "points": [
+          "白名单序号 86，二级竞赛；采用标准输入输出逐帧实时交互，纯跑分打榜。",
+          "2025 赛题聚焦对象存储与磁盘磁头调度：同一标签对象连续聚集存放可大幅减少磁头空转与 Jump 成本。",
+          "磁头每时间片令牌预算有限，连续 `Read` 消耗递减，须在 `Pass`、`Read` 与 `Jump` 间做动态代价评估。"
+        ],
+        "diffNote": "交互程序每帧输出完毕必须立刻 `fflush(stdout)` 或 `cout.flush()`，否则判题器一直阻塞等待直至超时。"
+      },
+      "anchors": [
+        {
+          "corpusId": "corpus-0082",
+          "sourceKind": "word_textbook",
+          "docFile": "华为软件精英挑战赛赛制与工程优化核心算法",
+          "paraIndex": 1,
+          "chapter": "华为软挑",
+          "section": "一、白名单级别与赛事定位",
+          "subHeading": "",
+          "page": "段 1",
+          "searchPrefix": "- **白名单位置**：广工 2025 修订版白名单序号",
+          "fullText": "- **白名单位置**：广工 2025 修订版白名单序号 86，认定为二级竞赛。\n- **赛事性质**：每年 3 月至 4 月举办，分为区域初赛、区域复赛、复活赛与全球总决赛。面向真实工业背景发布大规模组合优化与系统调度任务，例如 2025 年对象存储与磁头磁盘调度、2024 年智能港口多机器人与船舶协同调度、2023 年多机器人工作台路径规划与防碰撞调度。\n- **核心含金量**：全程由官方判题器在隐藏评测集上运行程序并直接给出得分排名，没有演示答辩注水空间。程序需同时兼顾架构模块化、极低运行耗时、实时交互响应与复杂启发式优化，在大厂后台开发、基础架构、运筹优化与系统研发简历中认可度极高。",
+          "highlight": "白名单序号 86，认定为二级竞赛",
+          "marginNote": "工业级 C++ 工程算法赛，在华为及头部科技公司校招面试中认可度极高。",
+          "priorityTag": "赛事价值"
+        },
+        {
+          "corpusId": "corpus-0083",
+          "sourceKind": "word_textbook",
+          "docFile": "华为软件精英挑战赛赛制与工程优化核心算法",
+          "paraIndex": 2,
+          "chapter": "华为软挑",
+          "section": "二、常见赛题结构与评测方式",
+          "subHeading": "",
+          "page": "段 2",
+          "searchPrefix": "1. **标准输入输出实时交互**：官方判题器按时间帧逐",
+          "fullText": "1. **标准输入输出实时交互**：官方判题器按时间帧逐帧向选手程序标准输入发送环境状态，选手程序在规定毫秒内计算完毕并向标准输出打印控制指令，超时或格式错误立即判负。\n2. **多阶段递进加难**：初赛通常给出较规整的参数与单一目标；复赛与决赛通常会增加动态扰动、硬件资源约束、对手对抗或更严格的延迟限制，要求初赛阶段就搭好易于扩展的 C++ 工程框架。\n3. **开发语言建议**：强烈优先使用 C++17 或 C++20 编写，确保在几百毫秒甚至几毫秒每帧的实时交互预算内留足搜索、重规划与局部优化算力；同时可编写 Python 自动化脚本批量跑分、绘制分帧得分曲线与执行超参数网格搜索。",
+          "highlight": "官方判题器按时间帧逐帧向选手程序标准输入发送环境状态",
+          "marginNote": "架构设计必须保证单帧计算耗时严格低于时间片预算，同时避免高频动态内存分配。",
+          "priorityTag": "交互机制"
+        },
+        {
+          "corpusId": "corpus-0085",
+          "sourceKind": "word_textbook",
+          "docFile": "华为软件精英挑战赛赛制与工程优化核心算法",
+          "paraIndex": 4,
+          "chapter": "华为软挑",
+          "section": "四、本地历年真题与方案目录",
+          "subHeading": "",
+          "page": "段 4",
+          "searchPrefix": "- `2025_对象存储与磁盘调度/官方任务书与初赛代码",
+          "fullText": "- `2025_对象存储与磁盘调度/官方任务书与初赛代码_Randsome-Arisa/`：包含完整的《2025 华为软件精英挑战赛初赛任务书 v1.pdf》、《初赛样例数据 v1.pdf》、《题目与判题器补充说明 v1.pdf》以及分离空闲链表与磁盘调度 C++ 实现源码。\n- `2025_对象存储与磁盘调度/2025全球总决赛题解_yulemao_README.md` 与 `2025思路参考_MineQihang_README.md`：总决赛与赛区前列队伍针对磁盘规划与生命周期优化的方案拆解。\n- `2024_智能港口多机器人协同调度/MineQihang_高分方案与文档/`：西南赛区第一名队伍的 2024 赛题分析文档、寻路防碰撞与调度源码。",
+          "highlight": "2025_对象存储与磁盘调度",
+          "marginNote": "本地已完整收录 2025 官方任务书、样例、判题器说明及高分 C++ 调度源码。",
+          "priorityTag": "本地原件"
+        }
+      ],
+      "linkedProblems": [
+        "prob-ch5-1",
+        "prob-ch5-2"
+      ]
+    },
+    {
+      "id": "card-ch5-2",
+      "chapterId": "ch5",
+      "syllabusTag": "华为软挑 · 启发式搜索与回测工程",
+      "title": "多智能体防碰撞寻路、启发式评估与自动调参框架",
+      "pptPriority": {
+        "source": "04_codecraft_guide.md · CodeCraft 2024 任务书 PDF",
+        "points": [
+          "第一天就打通合法 Baseline 跑通判题器并记录基准得分，之后所有改进以离线批量回测涨分为唯一依据。",
+          "2024 智能港口类多智能体调度依赖时空 A*、冲突消解预约表与高价值货物分配。",
+          "引入模拟退火、禁忌搜索或大邻域搜索时，必须结合 `chrono` 计时器按剩余时间优雅停止迭代。"
+        ],
+        "diffNote": "切忌只在一组样例上过度调参导致过拟合，必须构造高密度、低密度与突发峰值多种压力数据集验证泛化能力。"
+      },
+      "anchors": [
+        {
+          "corpusId": "corpus-0084",
+          "sourceKind": "word_textbook",
+          "docFile": "华为软件精英挑战赛赛制与工程优化核心算法",
+          "paraIndex": 3,
+          "chapter": "华为软挑",
+          "section": "三、必备工程算法与调优技术栈",
+          "subHeading": "",
+          "page": "段 3",
+          "searchPrefix": "| 知识模块 | 核心算法与数据结构 | 在历届赛题中的",
+          "fullText": "| 知识模块 | 核心算法与数据结构 | 在历届赛题中的典型应用 |\n| :--- | :--- | :--- |\n| 路径规划与防碰撞 | BFS、Dijkstra、A 星搜索、时空 A 星、冲突搜索 CBS、死锁检测与让路优先级 | 2023 与 2024 年多机器人协同搬运避碰 |\n| 任务分配与匹配 | 贪心估价函数、匈牙利算法、最小费用最大流、动态重分配、滚动时域优化 | 机器人接单、泊位与船只匹配、请求分派 |\n| 存储与调度优化 | 分离空闲链表、热点冷热分层、磁头电梯扫描、对象生命周期预测、请求批量合并 | 2025 年对象存储块分配、垃圾回收与读取调度 |\n| 启发式搜索与元启发式 | 模拟退火、禁忌搜索、大邻域搜索 LNS、束搜索 Beam Search、遗传微调 | 离线排班、全局资源布局与局部解迭代提升 |\n| 工程提速与调参 | 位运算压缩状态、缓存友好数组替代散列表、O3 与 SIMD 选项、多进程离线自动调参脚本 | 在严格时间预算内将迭代轮次提升数倍 |",
+          "highlight": "| 知识模块 | 核心算法与数据结构 | 在历届赛题中的",
+          "marginNote": "图论寻路、二分图匹配、局部搜索与数据结构常数优化是软挑四大核心支柱。",
+          "priorityTag": "技术栈"
+        },
+        {
+          "corpusId": "corpus-0086",
+          "sourceKind": "word_textbook",
+          "docFile": "华为软件精英挑战赛赛制与工程优化核心算法",
+          "paraIndex": 5,
+          "chapter": "华为软挑",
+          "section": "五、刷题与赛前训练方法",
+          "subHeading": "",
+          "page": "段 5",
+          "searchPrefix": "1. 赛前阅读 2025 年任务书 PDF 与 2024",
+          "fullText": "1. 赛前阅读 2025 年任务书 PDF 与 2024 年设计文档，亲手运行并剖析一套完整的 C++ 交互调度工程，熟悉本地判题器对接、日志重定向与离线批量测分流程。\n2. 日常可通过 AtCoder Heuristic Contest 简称 AHC 保持手感，网址为 `https://atcoder.jp/contests/archive?ratedType=2`。AHC 的题风与华为软件精英挑战赛高度相似，均为 NP 难最优化问题按实时得分打榜。",
+          "highlight": "亲手运行并剖析一套完整的",
+          "marginNote": "把日志分析脚本、分数曲线对比和自动化回归测试搭好，迭代效率提升数倍。",
+          "priorityTag": "工程方法"
+        }
+      ],
+      "linkedProblems": [
+        "prob-ch5-1",
+        "prob-ch5-2"
+      ]
+    },
+    {
+      "id": "card-ch6-1",
+      "chapterId": "ch6",
+      "syllabusTag": "NSCSCC · 操作系统与处理器赛道",
+      "title": "系统能力大赛 OS 内核 Sv39 虚存与龙芯杯五级流水线",
+      "pptPriority": {
+        "source": "05_nscscc_guide.md · oscomp 与龙芯杯手册",
+        "points": [
+          "白名单序号 62，全国总决赛一级竞赛，全自动官方测例与性能跑分，极不建议同时跨多个赛道。",
+          "OS 赛道常用 Rust 或 C 面向 RISC-V / LoongArch 实现 Sv39 三级页表、写时复制 COW、POSIX 系统调用与 BusyBox 支持。",
+          "CPU 龙芯杯基于 LA32R 指令集用 Verilog 实现五级流水线，重点攻克前递旁路、Load-Use 停顿、Cache 与 AXI 总线。"
+        ],
+        "diffNote": "OS 内核实现 COW 时，修改页表项去除写权限后必须执行 `sfence.vma` 刷新 TLB，否则 CPU 会继续命中旧缓存项直接写入共享页。"
+      },
+      "anchors": [
+        {
+          "corpusId": "corpus-0087",
+          "sourceKind": "word_textbook",
+          "docFile": "全国大学生计算机系统能力大赛四大赛道总览",
+          "paraIndex": 1,
+          "chapter": "系统能力大赛",
+          "section": "一、白名单级别与赛事定位",
+          "subHeading": "",
+          "page": "段 1",
+          "searchPrefix": "- **白名单位置**：广工 2025 修订版白名单序号",
+          "fullText": "- **白名单位置**：广工 2025 修订版白名单序号 62，全国总决赛为一级竞赛。\n- **赛事权威度**：由教育部高等学校计算机类专业教学指导委员会与系统能力培养研究专家组共同发起，是国内计算机系统方向含金量最高的本科生赛事之一。\n- **核心特点**：彻底告别演示型与概念型包装，要求参赛队伍从零编写可运行的操作系统内核、可编译真实基准测试程序的 SysY 编译器、可通过 TPC-C 并发基准测试的关系型数据库，或可运行完整指令集的开源架构处理器。全部赛道以官方自动化功能测例与性能跑分作为核心晋级依据。",
+          "highlight": "白名单序号 62，全国总决赛为一级竞赛",
+          "marginNote": "教育部教指委主办的计算机底层核心赛事，是操作系统与体系结构方向的硬通货。",
+          "priorityTag": "赛事地位"
+        },
+        {
+          "corpusId": "corpus-0088",
+          "sourceKind": "word_textbook",
+          "docFile": "全国大学生计算机系统能力大赛四大赛道总览",
+          "paraIndex": 2,
+          "chapter": "系统能力大赛",
+          "section": "二、四大赛道技术栈与本地资料对照",
+          "subHeading": "",
+          "page": "段 2",
+          "searchPrefix": "| 赛道名称 | 核心编程语言与工具 | 官方评测核心指",
+          "fullText": "| 赛道名称 | 核心编程语言与工具 | 官方评测核心指标 | 建议前修课程与入门实验 | 本地资料目录 |\n| :--- | :--- | :--- | :--- | :--- |\n| 操作系统设计赛 OS | Rust 或 C、RISC-V 与 LoongArch 汇编、QEMU | 内核实现赛道跑通官方 Linux 系统调用测例与 BusyBox、Lua、Libc-test 等测试套件；功能挑战赛道完成指定系统扩展课题 | 清华 rCore-Tutorial-Book v3、MIT 6.S081 xv6、开源操作系统训练营 | `01_操作系统设计赛_OS/` |\n| 编译系统设计赛 Compiler | C++、Rust 或 Java、Flex 与 Bison 或手写递归下降、RISC-V 或 ARM 汇编 | 将 SysY2022 语言源码编译为目标架构汇编，通过全部功能测例并比拼性能测例运行耗时 | 北大编译实践文档 `pku-minic`、LLVM IR 与 SSA 优化原理 | `02_编译系统设计赛_Compiler/` |\n| 数据库管理系统设计赛 DB | C++17、CMake、Flex 与 Bison、GoogleTest | 基于官方框架实现存储引擎、B+ 树索引、查询优化器、MVCC 并发控制与故障恢复，通过功能测例及 TPC-C 吞吐性能测试 | CMU 15-445 BusTub、中国人民大学 Rucbase 实验或 OceanBase MiniOB | `03_数据库管理系统设计赛_DB/` |\n| CPU 设计赛 龙芯杯 | Verilog、SystemVerilog 或 Chisel、Vivado、Verilator | 实现龙芯架构 LA32R 处理器核，通过指令功能验证、系统启动测试并比拼性能基准 IPC 与主频 | 一生一芯计划、南大 PA、龙芯杯官方 Wiki 与教材《CPU 设计实战》 | `04_CPU设计赛_龙芯杯/` |",
+          "highlight": "| 赛道名称 | 核心编程语言与工具 | 官方评测核心指",
+          "marginNote": "OS、编译、数据库、CPU 四大赛道分别对应四大核心专业课，结合个人方向选定一条深耕。",
+          "priorityTag": "赛道选择"
+        },
+        {
+          "corpusId": "corpus-0089",
+          "sourceKind": "word_textbook",
+          "docFile": "全国大学生计算机系统能力大赛四大赛道总览",
+          "paraIndex": 3,
+          "chapter": "系统能力大赛",
+          "section": "三、按目标方向选择单一赛道深耕",
+          "subHeading": "",
+          "page": "段 3",
+          "searchPrefix": "系统能力大赛开发周期长，通常从当年 3 至 4 月启动，",
+          "fullText": "系统能力大赛开发周期长，通常从当年 3 至 4 月启动，7 月初赛评测，8 月全国总决赛，极不建议同时跨多个系统赛道分散精力。建议结合大二课程进度从以下路线中选定一条主攻：",
+          "highlight": "通常从当年 3 至 4 月启动，7 月初赛评测，8 月全国总决赛",
+          "marginNote": "系统工程周期长达四个月，寒假即须完成 rCore / MiniC / Rucbase 等前修实验。",
+          "priorityTag": "时间节点"
+        }
+      ],
+      "linkedProblems": [
+        "prob-ch6-1",
+        "prob-ch6-2"
+      ]
+    },
+    {
+      "id": "card-ch6-2",
+      "chapterId": "ch6",
+      "syllabusTag": "NSCSCC · 编译器与数据库赛道",
+      "title": "SysY 编译器 SSA 中端优化与 Rucbase 数据库事务并发",
+      "pptPriority": {
+        "source": "05_nscscc_guide.md · pku-minic · Rucbase 2024 文档",
+        "points": [
+          "编译赛道将 SysY 语言编译为 RISC-V 或 ARM 汇编，性能榜决胜关键在 Mem2Reg 转 SSA、LICM、GVN 与图着色寄存器分配。",
+          "数据库赛道基于 Rucbase 框架实现缓冲池替换、B+树索引、查询优化谓词下推、MVCC 并发控制与 WAL 故障恢复。",
+          "两大赛道均先以开源功能测例 100% 通过为底线，再逐项开启中端优化或并发索引加速冲刺性能分。"
+        ],
+        "diffNote": "编译优化中最容易引入隐蔽 Bug 的环节是死代码删除误删带副作用的函数调用以及有符号除法向零截断与右移向下取整的差异。"
+      },
+      "anchors": [
+        {
+          "corpusId": "corpus-0090",
+          "sourceKind": "word_textbook",
+          "docFile": "全国大学生计算机系统能力大赛四大赛道总览",
+          "paraIndex": 4,
+          "chapter": "系统能力大赛",
+          "section": "三、按目标方向选择单一赛道深耕",
+          "subHeading": "路线一：操作系统设计赛，适合偏底层内核与 Rust 或 C 方向",
+          "page": "段 4",
+          "searchPrefix": "1. 浏览 `01_操作系统设计赛_OS/官方赛题与历届",
+          "fullText": "1. 浏览 `01_操作系统设计赛_OS/官方赛题与历届获奖信息_oscomp/` 中的 2025 与 2026 官方说明文档、获奖内核仓库清单与往届参考信息。\n2. 跟着清华 `rCore-Tutorial-Book` 或 `oscomp/starry-next` 教程，用 4 至 6 周完成最小 RISC-V 内核的分页、进程调度、文件系统与常用系统调用。\n3. 拉取官方测试套件 `https://github.com/oscomp/testsuits-for-oskernel`，在本地 QEMU 环境下逐项打通基础系统调用、BusyBox、Lua 与 LTP 测例。",
+          "highlight": "01_操作系统设计赛_OS",
+          "marginNote": "先在 QEMU 上跑通官方全部基础系统调用测例，再处理并发竞争与性能基准。",
+          "priorityTag": "OS 路径"
+        },
+        {
+          "corpusId": "corpus-0091",
+          "sourceKind": "word_textbook",
+          "docFile": "全国大学生计算机系统能力大赛四大赛道总览",
+          "paraIndex": 5,
+          "chapter": "系统能力大赛",
+          "section": "三、按目标方向选择单一赛道深耕",
+          "subHeading": "路线二：编译系统设计赛，适合算法功底扎实、擅长图论与优化的同学",
+          "page": "段 5",
+          "searchPrefix": "1. 阅读 `02_编译系统设计赛_Compiler/`",
+          "fullText": "1. 阅读 `02_编译系统设计赛_Compiler/` 中的优秀获奖编译器说明，第一步跟着北京大学 `pku-minic` 在线教程从零写通最小 SysY 到 RISC-V 编译器前端与基础后端。\n2. 直接使用本地目录 `02_编译系统设计赛_Compiler/SysY公开测例_pku-minic/` 中的功能与性能测试集建立自动化回归测试脚本。\n3. 进阶实现静态单赋值形式 SSA、Mem2Reg、死代码消除、常量传播、循环不变代码外提、公共子表达式消除以及图着色寄存器分配。",
+          "highlight": "02_编译系统设计赛_Compiler",
+          "marginNote": "跟着北大编译实践跑通 SysY 到 IR 再到目标汇编的完整链路，再逐层叠加 SSA 优化 Pass。",
+          "priorityTag": "编译路径"
+        }
+      ],
+      "linkedProblems": [
+        "prob-ch6-1",
+        "prob-ch6-2"
+      ]
+    },
+    {
+      "id": "card-ch7-1",
+      "chapterId": "ch7",
+      "syllabusTag": "并行计算 PAC · 五层性能优化",
+      "title": "访存局部性重构、SoA 布局与缓存分块 Tiling 核心方法",
+      "pptPriority": {
+        "source": "06_pac_guide.md · PAC 2024 576 核报告",
+        "points": [
+          "白名单序号 100，二级竞赛；遵循算法层、访存层、单核 SIMD 层、共享内存 OpenMP 层、多机 MPI 层五步递进。",
+          "将结构体数组 AoS 转为数组结构体 SoA，消除无效字段加载，使单条 64 字节缓存行全部装满有效数据。",
+          "使用 Cache Tiling 把三维或二维网格分块装入 L1/L2 缓存，多线程累加数组按 64 字节对齐填充消除伪共享。"
+        ],
+        "diffNote": "在未确认算力受限还是访存受限前盲目改汇编往往收效甚微，先用 `perf stat` 看 IPC 和 LLC-load-misses 并画 Roofline 定位瓶颈。"
+      },
+      "anchors": [
+        {
+          "corpusId": "corpus-0094",
+          "sourceKind": "word_textbook",
+          "docFile": "全国并行应用挑战赛 PAC 优化技术栈指南",
+          "paraIndex": 1,
+          "chapter": "并行计算PAC",
+          "section": "一、白名单级别与赛事定位",
+          "subHeading": "",
+          "page": "段 1",
+          "searchPrefix": "- **白名单位置**：广工 2025 修订版白名单序号",
+          "fullText": "- **白名单位置**：广工 2025 修订版白名单序号 100，认定为二级竞赛。\n- **主办与性质**：由英特尔中国等机构主办、北京并行科技承办，联合 ACM 中国高性能计算专委会推进，是国内极具权威的大学生高性能计算 HPC 编程赛事。\n- **核心赛道**：分为应用赛道与优化赛道。其中 **优化赛道** 属于最纯粹的底层硬核编程比拼：官方给出真实科学计算或数值模拟的基准源码，例如冷冻电镜重构、多项式多点求值、气象数值模式、分子动力学或机器学习底层算子，选手在保证数值计算精度满足官方误差阈值的前提下，通过算法改写与底层并行优化尽可能缩短程序运行时间，按实测加速比与答辩技术深度排名。",
+          "highlight": "白名单序号 100，认定为二级竞赛",
+          "marginNote": "高性能计算与超算方向核心实战赛，加速比跑分客观透明。",
+          "priorityTag": "赛道定位"
+        },
+        {
+          "corpusId": "corpus-0096",
+          "sourceKind": "word_textbook",
+          "docFile": "全国并行应用挑战赛 PAC 优化技术栈指南",
+          "paraIndex": 3,
+          "chapter": "并行计算PAC",
+          "section": "二、高性能并行优化核心技术体系",
+          "subHeading": "1. 算法复杂度与数学等价改写",
+          "page": "段 3",
+          "searchPrefix": "- 在动底层代码之前，优先检查原程序是否存在冗余计算、重",
+          "fullText": "- 在动底层代码之前，优先检查原程序是否存在冗余计算、重复三角函数或幂函数求值、可预处理的查找表以及可降低时间复杂度的数学变换，例如用快速傅里叶变换或分治多项式替代朴素卷积，这一层往往带来数量级加速。",
+          "highlight": "优先检查原程序是否存在冗余计算",
+          "marginNote": "算法层去冗余与查表往往带来几倍无痛加速，必须在写底层指令之前完成。",
+          "priorityTag": "第一层优化"
+        },
+        {
+          "corpusId": "corpus-0097",
+          "sourceKind": "word_textbook",
+          "docFile": "全国并行应用挑战赛 PAC 优化技术栈指南",
+          "paraIndex": 4,
+          "chapter": "并行计算PAC",
+          "section": "二、高性能并行优化核心技术体系",
+          "subHeading": "2. 访存模式与局部性优化",
+          "page": "段 4",
+          "searchPrefix": "- 将结构体数组 AoS 改写为数组结构体 SoA，使连",
+          "fullText": "- 将结构体数组 AoS 改写为数组结构体 SoA，使连续循环访问连续内存地址，提高 L1 与 L2 缓存命中率并消除伪共享。\n- 对矩阵乘、Stencil 网格迭代等密集算子实施循环分块 Tiling 与循环展开 Unrolling，配合硬件预取提升有效内存带宽利用率。\n- 注意 NUMA 节点绑定与内存首次触碰策略，避免跨路远程内存访问拖慢多核扩展性。",
+          "highlight": "将结构体数组 AoS 改写为数组结构体 SoA",
+          "marginNote": "科学计算大多卡在内存带宽墙，重构访存步长与分块通常收益最大。",
+          "priorityTag": "访存重构"
+        }
+      ],
+      "linkedProblems": [
+        "prob-ch7-1",
+        "prob-ch7-2"
+      ]
+    },
+    {
+      "id": "card-ch7-2",
+      "chapterId": "ch7",
+      "syllabusTag": "并行计算 PAC · SIMD 与多机扩展",
+      "title": "AVX2/AVX-512 向量化、NUMA 绑定与 MPI 通信计算重叠",
+      "pptPriority": {
+        "source": "06_pac_guide.md · PAC 2020 五版本源码",
+        "points": [
+          "配合 `restrict` 消除指针别名，检查 GCC `-fopt-info-vec-all` 向量化报告，关键热循环用 AVX2/AVX-512 融合乘加 FMA。",
+          "多路 NUMA 服务器上启用首次接触初始化策略与 `OMP_PROC_BIND=close`，避免跨 Socket 远程访存惩罚。",
+          "MPI 多机扩展使用非阻塞 `MPI_Isend` / `MPI_Irecv` 传输边界 Halo 区，同时让 CPU 计算内部格点掩盖通信延迟。"
+        ],
+        "diffNote": "每次优化版本都必须对比基准输出的相对误差与最大绝对误差，浮点结合律改变可能造成微小数值漂移，须确保满足赛题容差。"
+      },
+      "anchors": [
+        {
+          "corpusId": "corpus-0098",
+          "sourceKind": "word_textbook",
+          "docFile": "全国并行应用挑战赛 PAC 优化技术栈指南",
+          "paraIndex": 5,
+          "chapter": "并行计算PAC",
+          "section": "二、高性能并行优化核心技术体系",
+          "subHeading": "3. 单核指令级并行与 SIMD 向量化",
+          "page": "段 5",
+          "searchPrefix": "- 熟练查看编译器向量化报告，例如 GCC 的 `-fo",
+          "fullText": "- 熟练查看编译器向量化报告，例如 GCC 的 `-fopt-info-vec-all` 或 Intel 编译器 `icx` 的 `-qopt-report`，排查指针别名与循环依赖阻碍。\n- 掌握 AVX2、AVX-512 或 ARM NEON 显式 Intrinsics 指令编写，利用 FMA 融合乘加、掩码加载与寄存器累加器把单核浮点吞吐逼近理论峰值。",
+          "highlight": "熟练查看编译器向量化报告",
+          "marginNote": "编译器无法自动向量化通常源于指针别名、循环内分支或非连续步长，逐一排查即可释放数倍单核算力。",
+          "priorityTag": "向量化排查"
+        },
+        {
+          "corpusId": "corpus-0095",
+          "sourceKind": "word_textbook",
+          "docFile": "全国并行应用挑战赛 PAC 优化技术栈指南",
+          "paraIndex": 2,
+          "chapter": "并行计算PAC",
+          "section": "二、高性能并行优化核心技术体系",
+          "subHeading": "",
+          "page": "段 2",
+          "searchPrefix": "参加 PAC 优化赛道以及同等难度的超算竞赛 ASC、I",
+          "fullText": "参加 PAC 优化赛道以及同等难度的超算竞赛 ASC、IPCC，通常需要系统掌握自顶向下的五层优化方法：",
+          "highlight": "自顶向下的五层优化",
+          "marginNote": "从单核压榨到多核再到多节点，每层记录精确耗时和加速比。",
+          "priorityTag": "五层方法论"
+        }
+      ],
+      "linkedProblems": [
+        "prob-ch7-1",
+        "prob-ch7-2"
+      ]
+    },
+    {
+      "id": "card-ch8-1",
+      "chapterId": "ch8",
+      "syllabusTag": "CISCN 与强网杯 · 二进制 Pwn 与逆向",
+      "title": "ELF 保护机制绕过、ret2libc ROP 链与逆向 Z3 约束求解",
+      "pptPriority": {
+        "source": "07_ciscn_qwb_guide.md · CTF-Archives 7 场真题",
+        "points": [
+          "CISCN 创新实践能力赛白名单序号 34 一级，广东省强网杯序号 128 二级，均属于强编程实操 CTF 与攻防赛。",
+          "Pwn 拿到 ELF 先运行 `checksec` 查 NX、Canary、PIE、RELRO，再结合栈溢出泄露 libc 基址构造 `ret2libc` ROP 链。",
+          "x86-64 调用 `system(\"/bin/sh\")` 前务必保证栈指针 `RSP` 16 字节对齐，常需额外插入一个 `ret` gadget。"
+        ],
+        "diffNote": "逆向遇到大量线性或位运算方程校验时，不要手工硬逆，直接把变换逻辑翻译为 Python Z3 约束秒出 Flag。"
+      },
+      "anchors": [
+        {
+          "corpusId": "corpus-0104",
+          "sourceKind": "word_textbook",
+          "docFile": "CISCN 与广东省强网杯 CTF 编程训练路线",
+          "paraIndex": 2,
+          "chapter": "网安CTF",
+          "section": "一、白名单级别与赛项精准区分",
+          "subHeading": "",
+          "page": "段 2",
+          "searchPrefix": "1. **全国大学生信息安全竞赛——创新实践能力赛 CI",
+          "fullText": "1. **全国大学生信息安全竞赛——创新实践能力赛 CISCN**：白名单序号 34，全国总决赛为一级竞赛，华南赛区为二级竞赛。需要注意，全国大学生信息安全竞赛分为作品赛与创新实践能力赛两个独立分支。**请优先报考创新实践能力赛**，该分支初赛采用线上 CTF 解题赛制，分区赛与全国总决赛采用高强度实战解题、AWD Plus 攻防对抗与专项环境挑战，不存在靠演示文稿拿奖的空间。\n2. **广东省“强网杯”网络安全大赛**：白名单序号 128，认定为二级竞赛。由广东省委网信办、省教育厅、省公安厅等部门联合主办，设高等院校组，初赛为线上 CTF 夺旗，决赛为现场攻防与应急对抗。日常训练中，全国“强网杯”网络安全挑战赛与粤港澳大湾区“羊城杯”本科组的历年真题和广东省强网杯题型高度一致，可一并作为高质量真题库训练。",
+          "highlight": "全国大学生信息安全竞赛——创新实践能力赛 CISCN",
+          "marginNote": "注意精准区分：只参加硬核的创新实践能力赛，不含偏演示的作品赛。",
+          "priorityTag": "赛项区分"
+        },
+        {
+          "corpusId": "corpus-0105",
+          "sourceKind": "word_textbook",
+          "docFile": "CISCN 与广东省强网杯 CTF 编程训练路线",
+          "paraIndex": 3,
+          "chapter": "网安CTF",
+          "section": "二、CTF 竞赛与硬核编程能力的结合点",
+          "subHeading": "",
+          "page": "段 3",
+          "searchPrefix": "现代高规格 CTF 竞赛高度依赖扎实的底层系统、数学和密",
+          "fullText": "现代高规格 CTF 竞赛高度依赖扎实的底层系统、数学和密码学以及脚本编程能力，而不是简单套用图形化扫描工具：",
+          "highlight": "高度依赖扎实的底层系统、数学和密码学以及脚本编程能力",
+          "marginNote": "高规格 CTF 本质上是操作系统、编译原理、密码数学和自动化编程的综合对抗。",
+          "priorityTag": "能力本质"
+        },
+        {
+          "corpusId": "corpus-0106",
+          "sourceKind": "word_textbook",
+          "docFile": "CISCN 与广东省强网杯 CTF 编程训练路线",
+          "paraIndex": 4,
+          "chapter": "网安CTF",
+          "section": "二、CTF 竞赛与硬核编程能力的结合点",
+          "subHeading": "",
+          "page": "段 4",
+          "searchPrefix": "| 题型方向 | 编程与底层核心技能要求 | 常用编程语",
+          "fullText": "| 题型方向 | 编程与底层核心技能要求 | 常用编程语言与主力工具 |\n| :--- | :--- | :--- |\n| Pwn 二进制漏洞利用 | 深入理解 x86-64 与 ARM 汇编、ELF 文件格式、Linux 堆内存管理 glibc malloc、栈溢出、ROP 链构造、内核与沙箱逃逸 | Python 加 `pwntools`、C 语言、GDB 配 `pwndbg`、IDA Pro 或 Ghidra |\n| Reverse 逆向工程 | 阅读反编译伪代码、还原自定义加密与虚拟机字节码、对抗花指令与混淆、Go 与 Rust 二进制逆向、符号执行自动求解 | C、Python、`angr`、`z3` 约束求解器、IDA Pro、Frida |\n| Crypto 现代密码学 | 数论与抽象代数编程实现、RSA 攻击、格基约减 LLL 与 Coppersmith 算法、椭圆曲线密码缺陷、流密码与分组密码差分分析 | Python、SageMath、`pycryptodome`、`gmpy2` |\n| Web 安全与代码分析 | 白盒阅读 PHP、Java、Python、Go 与 Node.js 源码，构造反序列化利用链、模板注入、原型链污染与认证绕过脚本 | Python `requests`、Java、PHP、Go、Burp Suite |\n| Misc 取证与协议分析 | 编写脚本解析恶意网络流量包 PCAP、内存镜像取证、隐藏隐写提取、工业控制或车联网 CAN 报文还原、AI 模型安全测试 | Python、`scapy`、`tshark`、Volatility、Wireshark |",
+          "highlight": "题型方向",
+          "marginNote": "根据团队分工专攻 Pwn、Reverse、Crypto 或 Web 代码审计中的一至两个方向。",
+          "priorityTag": "方向矩阵"
+        }
+      ],
+      "linkedProblems": [
+        "prob-ch8-1",
+        "prob-ch8-2"
+      ]
+    },
+    {
+      "id": "card-ch8-2",
+      "chapterId": "ch8",
+      "syllabusTag": "CISCN 与强网杯 · 密码学与攻防脚本",
+      "title": "RSA 经典数学攻击、格约简 LLL 与 AWD 实战脚本",
+      "pptPriority": {
+        "source": "07_ciscn_qwb_guide.md · CTF-Archives 归档",
+        "points": [
+          "RSA 常见漏洞包括共模攻击 ExGCD、小公钥指数开方、Wiener 连分数攻击与 Coppersmith 已知部分高位攻击。",
+          "分组密码 CBC 模式易受字节翻转和 Padding Oracle 攻击；线性同余与梅森旋转伪随机数可通过历史输出反推状态。",
+          "决赛 AWD 攻防强调快速代码审计热修补丁、自动化批量攻击脚本与异常流量监控防丢分。"
+        ],
+        "diffNote": "平时备赛直接按本地归档的第 17–19 届 CISCN 与第 8–10 届强网杯真题列表，在本地 Docker 复现环境写完整 exp 脚本。"
+      },
+      "anchors": [
+        {
+          "corpusId": "corpus-0107",
+          "sourceKind": "word_textbook",
+          "docFile": "CISCN 与广东省强网杯 CTF 编程训练路线",
+          "paraIndex": 5,
+          "chapter": "网安CTF",
+          "section": "三、本地历年真题与工具库目录",
+          "subHeading": "",
+          "page": "段 5",
+          "searchPrefix": "- `历年真题题面归档/`：直接归档自开源组织 `CTF",
+          "fullText": "- `历年真题题面归档/`：直接归档自开源组织 `CTF-Archives` 的 2024 至 2026 年七套高规格真实赛事完整题面列表及 GitHub Release 题目附件直链：\n  - `2025_第19届CISCN暨长城杯初赛_真题与附件索引.md`\n  - `2025_第18届CISCN全国总决赛_真题与附件索引.md`\n  - `2024_第17届CISCN线上初赛_真题与附件索引.md`\n  - `2026_第10届强网杯线上赛_真题与附件索引.md`\n  - `2025_第9届强网杯线上赛_真题与附件索引.md`\n  - `2024_第8届强网杯_真题与附件索引.md`\n  - `2024_羊城杯粤港澳大湾区本科组CTF_真题与附件索引.md`\n- `CTF工具索引_HelloCTF/`：同步自 `ProbiusOfficial/CTFtools-wiki` 的分类工具说明，覆盖二进制、逆向、密码学、Web 与流量取证常用工具。",
+          "highlight": "直接归档自开源组织",
+          "marginNote": "本地已归档 7 场近年高规格 CTF 完整题面索引与官方附件下载入口。",
+          "priorityTag": "本地归档"
+        },
+        {
+          "corpusId": "corpus-0103",
+          "sourceKind": "word_textbook",
+          "docFile": "CISCN 与广东省强网杯 CTF 编程训练路线",
+          "paraIndex": 1,
+          "chapter": "网安CTF",
+          "section": "一、白名单级别与赛项精准区分",
+          "subHeading": "",
+          "page": "段 1",
+          "searchPrefix": "在广工 2025 修订版竞赛白名单中，以下两项网络安全赛",
+          "fullText": "在广工 2025 修订版竞赛白名单中，以下两项网络安全赛事属于高含金量、强编程实操的非水赛：",
+          "highlight": "高含金量、强编程实操的非水赛",
+          "marginNote": "CISCN 与广东省强网杯技术栈完全一致，日常一套题库同步备赛。",
+          "priorityTag": "双赛复用"
+        }
+      ],
+      "linkedProblems": [
+        "prob-ch8-1",
+        "prob-ch8-2"
+      ]
+    },
+    {
+      "id": "card-ch9-1",
+      "chapterId": "ch9",
+      "syllabusTag": "软件测试大赛 · 控制流与分支覆盖",
+      "title": "慕测开发者测试机器评分规则与全分支路径构造",
+      "pptPriority": {
+        "source": "08_mooctest_guide.md · DeepAQ & MOOCTEST 工程",
+        "points": [
+          "白名单序号 105，国赛二级、华南三A；基于 Java + JUnit 编写单元测试，由慕测平台全自动计算覆盖率与变异得分。",
+          "拿到被测 Java 类第一步扫全文件控制流：`if`/`else`、`switch`、循环 0/1/多次、短路 `&&`/`||` 与 `throw` 异常路径。",
+          "必须为每个逻辑短路条件分别构造独立的真假组合，否则 JaCoCo 分支覆盖率会留下隐藏红黄钻石。"
+        ],
+        "diffNote": "不要只追求行覆盖率 100%：只执行代码不写严格断言，变异测试 PITest 得分依然很低，国赛排名拉开全靠变异杀伤率。"
+      },
+      "anchors": [
+        {
+          "corpusId": "corpus-0109",
+          "sourceKind": "word_textbook",
+          "docFile": "全国大学生软件测试大赛开发者测试 JUnit 指南",
+          "paraIndex": 1,
+          "chapter": "软件测试",
+          "section": "一、白名单级别与客观定位",
+          "subHeading": "",
+          "page": "段 1",
+          "searchPrefix": "- **白名单位置**：广工 2025 修订版白名单序号",
+          "fullText": "- **白名单位置**：广工 2025 修订版白名单序号 105，全国总决赛为二级竞赛，华南赛区为三A级竞赛。\n- **指导与主办单位**：教育部软件工程专业教学指导委员会、中国计算机学会软件工程专委会、系统软件专委会、容错计算专委会等联合指导。\n- **客观难度说明**：赛事分为预选赛、省赛与全国总决赛三个阶段。预选赛与省赛的晋级和获奖门槛较为温和，但全国总决赛汇聚各校熟练选手，竞争激烈且按真实测试覆盖率、变异杀死率与缺陷检出率全自动机器打分。在四个细分方向中，**开发者测试赛道**最贴近纯粹的编码与白盒程序分析能力，要求选手在限定时间内阅读陌生开源 Java 项目源码并编写高质量 JUnit 单元测试代码。",
+          "highlight": "白名单序号 105，全国总决赛为二级竞赛，华南赛区为三A级",
+          "marginNote": "垂直软件质量工程机试赛，规则清晰且本地即可用 Maven + JaCoCo + PITest 模拟练习。",
+          "priorityTag": "白名单级别"
+        },
+        {
+          "corpusId": "corpus-0110",
+          "sourceKind": "word_textbook",
+          "docFile": "全国大学生软件测试大赛开发者测试 JUnit 指南",
+          "paraIndex": 2,
+          "chapter": "软件测试",
+          "section": "二、官方平台与评测机制",
+          "subHeading": "",
+          "page": "段 2",
+          "searchPrefix": "- **大赛官网**：`https://www.mooc",
+          "fullText": "- **大赛官网**：`https://www.mooctest.org`\n- **官方实训与机试平台慕测网**：`https://www.mooctest.net`，注册后进入任务广场即可在线获取往届练习题、下载官方 Eclipse 或 WebIDE 插件并实时查看覆盖率评分。\n- **自动评分维度**：\n  1. **语句覆盖率与分支覆盖率**：编写的 JUnit 测试用例在被测程序上实际执行到的代码行与条件分支比例。\n  2. **变异测试杀死率 Mutation Score**：评测系统会自动向被测源码注入多个细微逻辑缺陷即变异体，例如将 `<` 改为 `<=`、删除某条语句或反转布尔判断，统计你的断言 `assertEquals`、`assertThrows` 等能够成功检测并报错的变异体比例。\n  3. **编译与执行稳定性**：全部测试用例必须通过原始正确版本源码，不能因为非法构造参数导致测试本身崩溃而使原始代码测试失败。",
+          "highlight": "www.mooctest.org",
+          "marginNote": "官方慕测平台提供历年实训工程与实时分支覆盖率反馈。",
+          "priorityTag": "官方平台"
+        },
+        {
+          "corpusId": "corpus-0111",
+          "sourceKind": "word_textbook",
+          "docFile": "全国大学生软件测试大赛开发者测试 JUnit 指南",
+          "paraIndex": 3,
+          "chapter": "软件测试",
+          "section": "三、冲刺高分的关键编码技巧",
+          "subHeading": "",
+          "page": "段 3",
+          "searchPrefix": "1. **第一步读控制流图与特殊分支**：拿到被测 Ja",
+          "fullText": "1. **第一步读控制流图与特殊分支**：拿到被测 Java 类后，迅速扫描全部 `if`、`else if`、`switch`、`while`、异常抛出 `throw` 以及递归终止条件，逐条列出触发每条分支所需的输入组合。\n2. **杜绝无断言空跑**：只调用方法而不写精确 `assert` 断言只能提高行覆盖率，无法杀死变异体。针对返回值、对象内部状态、数组元素顺序、异常类型与异常消息都应写清精确断言。\n3. **重视临界值与数值扰动**：变异测试极常修改比较符号或加减常数 1，例如把 `a < b` 改为 `a <= b`，因此测试数据必须覆盖严格小于、刚好相等、严格大于、空集合、单元素、最大最小值与非法参数。\n4. **善用反射测试私有方法与构造器**：当工具类构造器或辅助方法为 `private` 时，可使用 Java 反射获取并覆盖私有逻辑，或检查是否需要覆盖默认枚举方法与 `equals`/`hashCode`/`toString`。\n5. **时间管理与增量提交**：慕测平台通常支持比赛期间多次提交并即时返回覆盖率反馈。每完成一个类的测试就提交一次，结合系统反馈的未覆盖分支查漏补缺，最后 20 分钟集中强化断言以提高变异杀死率。",
+          "highlight": "第一步读控制流图与特殊分支",
+          "marginNote": "先系统覆盖全部显式分支与异常，再逐行针对运算符构造变异杀伤用例。",
+          "priorityTag": "高分方法"
+        }
+      ],
+      "linkedProblems": [
+        "prob-ch9-1",
+        "prob-ch9-2"
+      ]
+    },
+    {
+      "id": "card-ch9-2",
+      "chapterId": "ch9",
+      "syllabusTag": "软件测试大赛 · 变异杀伤与边界断言",
+      "title": "PITest 变异算子对抗策略与数据结构类被测工程实战",
+      "pptPriority": {
+        "source": "08_mooctest_guide.md · MOOCTEST 6 套真题工程",
+        "points": [
+          "针对条件边界变异如 `<` 改 `<=`，必须构造恰好等于临界值的精确输入并断言返回值。",
+          "针对算术运算符变异如 `+` 改 `-`、`*` 改 `/`，避免选 `0`、`1`、`2` 这类退化等价数，改用非对称值如 `3` 与 `5`。",
+          "对无返回值 `void` 方法，必须通过 getter、数组内容、集合大小或抛出异常 `assertThrows` 校验对象状态副作用。"
+        ],
+        "diffNote": "遇到 `BPlusTree`、`AVL`、图算法等数据结构被测类时，务必覆盖连续插入触发节点分裂、删除触发借位合并与空树查询等复杂路径。"
+      },
+      "anchors": [
+        {
+          "corpusId": "corpus-0111",
+          "sourceKind": "word_textbook",
+          "docFile": "全国大学生软件测试大赛开发者测试 JUnit 指南",
+          "paraIndex": 3,
+          "chapter": "软件测试",
+          "section": "三、冲刺高分的关键编码技巧",
+          "subHeading": "",
+          "page": "段 3",
+          "searchPrefix": "1. **第一步读控制流图与特殊分支**：拿到被测 Ja",
+          "fullText": "1. **第一步读控制流图与特殊分支**：拿到被测 Java 类后，迅速扫描全部 `if`、`else if`、`switch`、`while`、异常抛出 `throw` 以及递归终止条件，逐条列出触发每条分支所需的输入组合。\n2. **杜绝无断言空跑**：只调用方法而不写精确 `assert` 断言只能提高行覆盖率，无法杀死变异体。针对返回值、对象内部状态、数组元素顺序、异常类型与异常消息都应写清精确断言。\n3. **重视临界值与数值扰动**：变异测试极常修改比较符号或加减常数 1，例如把 `a < b` 改为 `a <= b`，因此测试数据必须覆盖严格小于、刚好相等、严格大于、空集合、单元素、最大最小值与非法参数。\n4. **善用反射测试私有方法与构造器**：当工具类构造器或辅助方法为 `private` 时，可使用 Java 反射获取并覆盖私有逻辑，或检查是否需要覆盖默认枚举方法与 `equals`/`hashCode`/`toString`。\n5. **时间管理与增量提交**：慕测平台通常支持比赛期间多次提交并即时返回覆盖率反馈。每完成一个类的测试就提交一次，结合系统反馈的未覆盖分支查漏补缺，最后 20 分钟集中强化断言以提高变异杀死率。",
+          "highlight": "1. **第一步读控制流图与特殊分支**：拿到被测 Ja",
+          "marginNote": "用精准断言锁死返回值、对象内部状态和异常类型，才能把变异体杀伤率推到 90% 以上。",
+          "priorityTag": "杀伤技巧"
+        },
+        {
+          "corpusId": "corpus-0112",
+          "sourceKind": "word_textbook",
+          "docFile": "全国大学生软件测试大赛开发者测试 JUnit 指南",
+          "paraIndex": 4,
+          "chapter": "软件测试",
+          "section": "四、本地真题工程样例目录",
+          "subHeading": "",
+          "page": "段 4",
+          "searchPrefix": "- `历年开发者测试真题样例/DeepAQ_历年JUni",
+          "fullText": "- `历年开发者测试真题样例/DeepAQ_历年JUnit真题源码/`：收录往届慕测开发者测试多道经典项目的源代码与参考 JUnit 测试类。\n- `历年开发者测试真题样例/MOOCTEST_精选Java真题工程/`：从 2016 至 2024 年全国大学生软件测试大赛题库中精选的 6 个代表性 Java 被测工程，包括 `ALU`、`Anagram`、`BPlusTree`、`BST(win)`、`BigNumber(win)` 与 `Brainfuck`，可直接导入 IDE 练习白盒阅读、分支覆盖与 JUnit 断言编写。",
+          "highlight": "历年开发者测试真题样例",
+          "marginNote": "本地收录 6 套 MOOCTEST 真实工程及 DeepAQ 历年 JUnit 源码，可直接导入 IDEA 跑覆盖率报告。",
+          "priorityTag": "本地真题"
+        }
+      ],
+      "linkedProblems": [
+        "prob-ch9-1",
+        "prob-ch9-2"
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "id": "prob-ch1-1",
+      "chapterId": "ch1",
+      "sourceBadge": "ICPC 区域赛 · 赛制策略",
+      "type": "mcq",
+      "typeLabel": "单选题",
+      "pptRef": "",
+      "title": "ICPC 正式赛罚时计算与多题提交策略辨析",
+      "stem": "在一场 5 小时 ACM-ICPC 亚洲区域赛中，队伍在第 45 分钟提交 A 题一次 WA，第 52 分钟提交 A 题 AC；第 110 分钟提交 B 题三次 WA 后放弃；第 135 分钟提交 C 题一次 AC。按标准 ICPC 规则，该队当前通过题数与累计罚时分别为多少？",
+      "correctOption": "B",
+      "triggers": [
+        {
+          "stemClause": "第 110 分钟提交 B 题三次 WA 后放弃",
+          "knowledgePoint": "未通过题目不计罚时",
+          "why": "ICPC 仅对最终 AC 的题目结算通过时刻与前置错误提交罚时，未通过题目的错误提交不产生任何罚时。",
+          "locator": {
+            "corpusId": "corpus-0012",
+            "sourceKind": "word_textbook",
+            "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+            "paraIndex": 1,
+            "chapter": "ICPC与CCPC",
+            "section": "一、白名单级别与赛事定位",
+            "subHeading": "",
+            "page": "段 1",
+            "searchPrefix": "1. **ACM-ICPC 国际大学生程序设计竞赛**："
+          }
+        },
+        {
+          "stemClause": "每次错误提交增加 20 分钟罚时",
+          "knowledgePoint": "单题罚时公式",
+          "why": "单题罚时等于首次 AC 的分钟数加上此前非编译错误失败次数乘以 20 分钟。",
+          "locator": {
+            "corpusId": "corpus-0012",
+            "sourceKind": "word_textbook",
+            "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+            "paraIndex": 1,
+            "chapter": "ICPC与CCPC",
+            "section": "一、白名单级别与赛事定位",
+            "subHeading": "",
+            "page": "段 1",
+            "searchPrefix": "1. **ACM-ICPC 国际大学生程序设计竞赛**："
+          }
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "optionText": "通过 2 题，累计罚时 267 分钟",
+          "isCorrect": false,
+          "kind": "derivation",
+          "citations": [
+            {
+              "corpusId": "corpus-0012",
+              "sourceKind": "word_textbook",
+              "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+              "paraIndex": 1,
+              "chapter": "ICPC与CCPC",
+              "section": "一、白名单级别与赛事定位",
+              "subHeading": "",
+              "page": "段 1",
+              "searchPrefix": "1. **ACM-ICPC 国际大学生程序设计竞赛**：",
+              "fullText": "1. **ACM-ICPC 国际大学生程序设计竞赛**：广工 2025 修订版白名单序号 4，全球总决赛为特级竞赛，亚洲区决赛为一级竞赛。采用三人组队、共用一台计算机、连续 5 小时解答 10 至 13 道英文算法题的赛制，按通过题数与累计罚时排名。每道题首次通过之前每次错误提交增加 20 分钟罚时。\n2. **中国大学生程序设计竞赛 CCPC**：广工 2025 修订版白名单序号 127，总决赛为二级竞赛，分站赛为三A级竞赛。赛制与 ICPC 基本一致，全国高校参赛队伍与 ICPC 高度重叠，多数分站赛提供中文题面。虽然在广工白名单中等级偏低，但在计算机专业保研面试、互联网与量化技术招聘中，CCPC 区域赛金银奖与 ICPC 区域赛金银奖处于同一认可梯队。\n3. **同源关系**：两项赛事的知识点范围、思维深度、代码实现强度和临场配合方式高度一致。备赛过程中只需按同一套算法训练体系推进，同时参加秋季的 ICPC 亚洲区域赛、CCPC 分站赛以及春季的各省赛和全国邀请赛，例如广东省大学生程序设计竞赛 GDCPC 与 CCPC 全国邀请赛。",
+              "quote": "每道题首次通过之前每次错误提交增加 20 分钟罚时"
+            }
+          ],
+          "teacherWalkthrough": "把未通过的 B 题 3 次 WA 共 60 分钟也错误计入了总罚时。",
+          "marginNote": "未 AC 的题目不计入罚时。",
+          "examReadyVerdict": "错误：错算了未通过题目的罚时。"
+        },
+        {
+          "label": "B",
+          "optionText": "通过 2 题，累计罚时 207 分钟",
+          "isCorrect": true,
+          "kind": "textbook",
+          "citations": [
+            {
+              "corpusId": "corpus-0012",
+              "sourceKind": "word_textbook",
+              "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+              "paraIndex": 1,
+              "chapter": "ICPC与CCPC",
+              "section": "一、白名单级别与赛事定位",
+              "subHeading": "",
+              "page": "段 1",
+              "searchPrefix": "1. **ACM-ICPC 国际大学生程序设计竞赛**：",
+              "fullText": "1. **ACM-ICPC 国际大学生程序设计竞赛**：广工 2025 修订版白名单序号 4，全球总决赛为特级竞赛，亚洲区决赛为一级竞赛。采用三人组队、共用一台计算机、连续 5 小时解答 10 至 13 道英文算法题的赛制，按通过题数与累计罚时排名。每道题首次通过之前每次错误提交增加 20 分钟罚时。\n2. **中国大学生程序设计竞赛 CCPC**：广工 2025 修订版白名单序号 127，总决赛为二级竞赛，分站赛为三A级竞赛。赛制与 ICPC 基本一致，全国高校参赛队伍与 ICPC 高度重叠，多数分站赛提供中文题面。虽然在广工白名单中等级偏低，但在计算机专业保研面试、互联网与量化技术招聘中，CCPC 区域赛金银奖与 ICPC 区域赛金银奖处于同一认可梯队。\n3. **同源关系**：两项赛事的知识点范围、思维深度、代码实现强度和临场配合方式高度一致。备赛过程中只需按同一套算法训练体系推进，同时参加秋季的 ICPC 亚洲区域赛、CCPC 分站赛以及春季的各省赛和全国邀请赛，例如广东省大学生程序设计竞赛 GDCPC 与 CCPC 全国邀请赛。",
+              "quote": "每道题首次通过之前每次错误提交增加 20 分钟罚时"
+            }
+          ],
+          "teacherWalkthrough": "A 题罚时 $52 + 1 \\times 20 = 72$ 分钟；C 题罚时 $135 + 0 = 135$ 分钟；B 题未 AC 计 0 分钟。总计通过 2 题，罚时 $72 + 135 = 207$ 分钟。",
+          "marginNote": "核心公式：$\\text{Penalty} = \\sum_{\\text{AC}} (t_i + 20 \\cdot w_i)$。",
+          "examReadyVerdict": "正确：通过 2 题，罚时 207 分钟。"
+        },
+        {
+          "label": "C",
+          "optionText": "通过 2 题，累计罚时 187 分钟",
+          "isCorrect": false,
+          "kind": "derivation",
+          "citations": [
+            {
+              "corpusId": "corpus-0012",
+              "sourceKind": "word_textbook",
+              "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+              "paraIndex": 1,
+              "chapter": "ICPC与CCPC",
+              "section": "一、白名单级别与赛事定位",
+              "subHeading": "",
+              "page": "段 1",
+              "searchPrefix": "1. **ACM-ICPC 国际大学生程序设计竞赛**：",
+              "fullText": "1. **ACM-ICPC 国际大学生程序设计竞赛**：广工 2025 修订版白名单序号 4，全球总决赛为特级竞赛，亚洲区决赛为一级竞赛。采用三人组队、共用一台计算机、连续 5 小时解答 10 至 13 道英文算法题的赛制，按通过题数与累计罚时排名。每道题首次通过之前每次错误提交增加 20 分钟罚时。\n2. **中国大学生程序设计竞赛 CCPC**：广工 2025 修订版白名单序号 127，总决赛为二级竞赛，分站赛为三A级竞赛。赛制与 ICPC 基本一致，全国高校参赛队伍与 ICPC 高度重叠，多数分站赛提供中文题面。虽然在广工白名单中等级偏低，但在计算机专业保研面试、互联网与量化技术招聘中，CCPC 区域赛金银奖与 ICPC 区域赛金银奖处于同一认可梯队。\n3. **同源关系**：两项赛事的知识点范围、思维深度、代码实现强度和临场配合方式高度一致。备赛过程中只需按同一套算法训练体系推进，同时参加秋季的 ICPC 亚洲区域赛、CCPC 分站赛以及春季的各省赛和全国邀请赛，例如广东省大学生程序设计竞赛 GDCPC 与 CCPC 全国邀请赛。",
+              "quote": "每道题首次通过之前每次错误提交增加 20 分钟罚时"
+            }
+          ],
+          "teacherWalkthrough": "漏算了 A 题首次 AC 之前的 1 次 WA 罚时 20 分钟。",
+          "marginNote": "已 AC 题目前置每次 WA 必加 20 分钟。",
+          "examReadyVerdict": "错误：漏算 A 题 20 分钟罚时。"
+        },
+        {
+          "label": "D",
+          "optionText": "通过 2 题，累计罚时 200 分钟",
+          "isCorrect": false,
+          "kind": "derivation",
+          "citations": [
+            {
+              "corpusId": "corpus-0012",
+              "sourceKind": "word_textbook",
+              "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+              "paraIndex": 1,
+              "chapter": "ICPC与CCPC",
+              "section": "一、白名单级别与赛事定位",
+              "subHeading": "",
+              "page": "段 1",
+              "searchPrefix": "1. **ACM-ICPC 国际大学生程序设计竞赛**：",
+              "fullText": "1. **ACM-ICPC 国际大学生程序设计竞赛**：广工 2025 修订版白名单序号 4，全球总决赛为特级竞赛，亚洲区决赛为一级竞赛。采用三人组队、共用一台计算机、连续 5 小时解答 10 至 13 道英文算法题的赛制，按通过题数与累计罚时排名。每道题首次通过之前每次错误提交增加 20 分钟罚时。\n2. **中国大学生程序设计竞赛 CCPC**：广工 2025 修订版白名单序号 127，总决赛为二级竞赛，分站赛为三A级竞赛。赛制与 ICPC 基本一致，全国高校参赛队伍与 ICPC 高度重叠，多数分站赛提供中文题面。虽然在广工白名单中等级偏低，但在计算机专业保研面试、互联网与量化技术招聘中，CCPC 区域赛金银奖与 ICPC 区域赛金银奖处于同一认可梯队。\n3. **同源关系**：两项赛事的知识点范围、思维深度、代码实现强度和临场配合方式高度一致。备赛过程中只需按同一套算法训练体系推进，同时参加秋季的 ICPC 亚洲区域赛、CCPC 分站赛以及春季的各省赛和全国邀请赛，例如广东省大学生程序设计竞赛 GDCPC 与 CCPC 全国邀请赛。",
+              "quote": "每道题首次通过之前每次错误提交增加 20 分钟罚时"
+            }
+          ],
+          "teacherWalkthrough": "误把 A 题第一次 WA 的第 45 分钟当作通过时间计算。",
+          "marginNote": "以首次 AC 时刻为准，不以首次提交时刻为准。",
+          "examReadyVerdict": "错误：A 题时刻取错。"
+        }
+      ],
+      "steps": [],
+      "annotationBundle": [
+        {
+          "id": "ann-ch1-1-1",
+          "sourceTag": "赛制规则",
+          "locationLabel": "ICPC 指南 · 段 1",
+          "corpusId": "corpus-0012",
+          "searchPrefix": "每道题首次通过之前每次错误提交增加 20 分钟罚时",
+          "note": "未 AC 题目零罚时；已 AC 题目按 首次通过分钟 + 20 × 错误次数 计罚时。"
+        }
+      ],
+      "examReadyAnswer": "选 **B**。通过 2 题，累计罚时 $=(52 + 20) + 135 = 207$ 分钟；未通过的 B 题不计入罚时。",
+      "closingRecap": {
+        "oneSentenceCore": "ICPC 罚时仅统计最终通过题目，单题罚时为 AC 分钟数加前置错误提交数乘 20。",
+        "keyConditions": "CE 编译错误在多数标准赛场不计罚时，WA/TLE/MLE/RE 均计 20 分钟。",
+        "whyTriggered": "题干同时出现已通过题目的 WA 与最终放弃题目的多次 WA。"
+      }
+    },
+    {
+      "id": "prob-ch1-2",
+      "chapterId": "ch1",
+      "sourceBadge": "ICPC 区域赛 · 综合精讲",
+      "type": "comprehensive",
+      "typeLabel": "算法设计",
+      "pptRef": "",
+      "title": "区域赛中档题经典模型：二分答案 + 贪心校验最小化最大值",
+      "stem": "给定 $n \\le 2 \\times 10^5$ 个正整数任务耗时 $a_1, \\dots, a_n$，要求将它们按原顺序划分为至多 $k$ 个连续子段，使所有子段和的最大值最小。请给出 $O(n \\log(\\sum a_i))$ 算法推导、边界设置与无溢出 C++20 实现。",
+      "triggers": [
+        {
+          "stemClause": "使所有子段和的最大值最小",
+          "knowledgePoint": "二分答案单调性",
+          "why": "极小化最大值或极大化最小值且判定函数具有单调性时，直接转化为二分答案加线性贪心验证。",
+          "locator": {
+            "corpusId": "corpus-0014",
+            "sourceKind": "word_textbook",
+            "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+            "paraIndex": 3,
+            "chapter": "ICPC与CCPC",
+            "section": "二、典型题目结构与奖牌区分度",
+            "subHeading": "",
+            "page": "段 3",
+            "searchPrefix": "- **签到题 2 至 3 题**：对应 Codefor"
+          }
+        },
+        {
+          "stemClause": "n <= 2e5 且按原顺序划分为至多 k 个连续子段",
+          "knowledgePoint": "64 位整型边界",
+          "why": "单段和最高可达 $2 \\times 10^5 \\times 10^9 = 2 \\times 10^{14}$，二分上界必须用 `long long`。",
+          "locator": {
+            "corpusId": "corpus-0015",
+            "sourceKind": "word_textbook",
+            "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+            "paraIndex": 4,
+            "chapter": "ICPC与CCPC",
+            "section": "三、分阶段刷题路线",
+            "subHeading": "第一阶段：入门与基础稳固，目标 Codeforces 1200 至 1500",
+            "page": "段 4",
+            "searchPrefix": "- 熟练掌握 C++17 或 C++20 标准库，包括 "
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "title": "第一步：确立可行域与单调性",
+          "citations": [
+            {
+              "corpusId": "corpus-0014",
+              "sourceKind": "word_textbook",
+              "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+              "paraIndex": 3,
+              "chapter": "ICPC与CCPC",
+              "section": "二、典型题目结构与奖牌区分度",
+              "subHeading": "",
+              "page": "段 3",
+              "searchPrefix": "- **签到题 2 至 3 题**：对应 Codefor",
+              "fullText": "- **签到题 2 至 3 题**：对应 Codeforces 800 至 1300 分段，主要考察基础模拟、贪心观察、简单字符串或基础数学性质，要求 30 分钟内快速读题并一次通过。\n- **铜牌题 2 至 3 题**：对应 Codeforces 1400 至 1700 分段，常见考点包括二分答案、双指针、基础动态规划、并查集、最短路、拓扑排序与基础数论。\n- **银牌题 2 至 3 题**：对应 Codeforces 1800 至 2100 分段，常见考点包括树形与状压动态规划、线段树与树状数组、强连通分量与双连通分量、弦图或网络流建模、字符串自动机与较复杂构造。\n- **金牌与防 AK 题 3 至 4 题**：对应 Codeforces 2200 及以上分段，常见考点包括高级数据结构如可持久化线段树、树链剖分、CDQ 分治与点分治，多项式与数论反演、斜率优化与凸包优化、复杂计算几何及高难博弈与构造。",
+              "quote": "铜牌题 2 至 3 题"
+            }
+          ],
+          "teacherWalkthrough": "设上限为 $M$。若允许每段和不超过 $M$ 且能划成不超过 $k$ 段，则任意 $M' > M$ 必然也可行。下界 $L = \\max_i a_i$，上界 $R = \\sum_i a_i$。",
+          "marginNote": "下界若错设为 0，可能导致判定函数把大于 $M$ 的单元素错误塞进一段。"
+        },
+        {
+          "kind": "derivation",
+          "title": "第二步：贪心线性校验函数",
+          "citations": [
+            {
+              "corpusId": "corpus-0015",
+              "sourceKind": "word_textbook",
+              "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+              "paraIndex": 4,
+              "chapter": "ICPC与CCPC",
+              "section": "三、分阶段刷题路线",
+              "subHeading": "第一阶段：入门与基础稳固，目标 Codeforces 1200 至 1500",
+              "page": "段 4",
+              "searchPrefix": "- 熟练掌握 C++17 或 C++20 标准库，包括 ",
+              "fullText": "- 熟练掌握 C++17 或 C++20 标准库，包括 `vector`、`set`、`map`、`priority_queue`、`unordered_map` 自定义哈希、`lower_bound` 与 lambda 表达式。\n- 顺序完成 `09_通用算法模板库与分阶段刷题计划/经典算法专题刷题题单_0x3F与洛谷与CF.md` 中的滑动窗口、二分答案、基础贪心、前缀和与差分、DFS 与 BFS、基础动态规划章节。\n- 每周固定参加至少 1 场 Codeforces Div.3 或 Div.2 与 1 场 AtCoder Beginner Contest，赛后坚持补做卡住的下一道题。",
+              "quote": "熟练掌握 C++17 或 C++20 标准库"
+            }
+          ],
+          "teacherWalkthrough": "从左到右累加当前段和 `cur`：若 `cur + a[i] > M`，立即切开新段 `segs++` 且令 `cur = a[i]`；否则 `cur += a[i]`。最终判断 `segs <= k`，单次校验严格 $O(n)$。",
+          "marginNote": "初始 `segs = 1, cur = 0`，因 $M \\ge \\max a_i$ 保证新段起点必合法。"
+        },
+        {
+          "kind": "ppt_priority",
+          "title": "第三步：防溢出中点与完整 C++ 代码",
+          "citations": [
+            {
+              "corpusId": "corpus-0016",
+              "sourceKind": "word_textbook",
+              "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+              "paraIndex": 5,
+              "chapter": "ICPC与CCPC",
+              "section": "三、分阶段刷题路线",
+              "subHeading": "第二阶段：区域赛铜牌至银牌突破，目标 Codeforces 1600 至 1900",
+              "page": "段 5",
+              "searchPrefix": "- 系统刷完 `刷题资料_CF与专题题单/Codefor",
+              "fullText": "- 系统刷完 `刷题资料_CF与专题题单/Codeforces_1200-2400_经典高频分层题单.md` 中的 1500 至 2000 分段专题题，重点补齐线段树、树状数组、Tarjan 连通性、LCA 与树上差分、常见 DP 模型、KMP 与字符串哈希、扩展欧几里得与组合计数。\n- 与两名固定队友组队，每周按正式赛 5 小时一机模式在 Codeforces Gym 或 QOJ 进行 1 场往年区域赛或邀请赛模拟训练，赛后三人合力把铜牌线加两题以内的题目全部补通。\n- 整理团队纸质模板，结合 `09_通用算法模板库与分阶段刷题计划/XCPC算法模板_完整PDF版.pdf` 确认每个核心模板的时间复杂度、空间常数和易错细节。",
+              "quote": "确认每个核心模板的时间复杂度、空间常数和易错细节"
+            }
+          ],
+          "teacherWalkthrough": "使用 `i64 mid = lo + ((hi - lo) >> 1)` 避免 `lo + hi` 溢出：\n```cpp\nusing i64 = long long;\ni64 lo = *max_element(a.begin(), a.end());\ni64 hi = accumulate(a.begin(), a.end(), 0LL);\nauto ok = [&](i64 lim) {\n    int segs = 1; i64 cur = 0;\n    for (i64 x : a) {\n        if (cur + x > lim) { segs++; cur = x; }\n        else cur += x;\n    }\n    return segs <= k;\n};\nwhile (lo < hi) {\n    i64 mid = lo + ((hi - lo) >> 1);\n    if (ok(mid)) hi = mid;\n    else lo = mid + 1;\n}\n```",
+          "marginNote": "求最小可行值配 `if (ok(mid)) hi = mid; else lo = mid + 1;`。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "ann-ch1-2-1",
+          "sourceTag": "算法模板",
+          "locationLabel": "ICPC 指南 · 段 3",
+          "corpusId": "corpus-0014",
+          "searchPrefix": "二分答案",
+          "note": "极小化最大值必查下界 max(a) 与 64 位上界 sum(a)，贪心线性验证。"
+        }
+      ],
+      "examReadyAnswer": "下界 $L = \\max a_i$，上界 $R = \\sum a_i$，二分上限 $M$ 并贪心从左到右尽量多合并元素，验证所需段数 $\\le k$。总时间复杂度 $O(n \\log \\sum a_i)$，空间复杂度 $O(n)$。",
+      "closingRecap": {
+        "oneSentenceCore": "二分答案把优化问题降维为判定问题，贪心验证决定线性复杂度。",
+        "keyConditions": "必须满足单调性且 `lo >= max(a)`，全程使用 64 位整型。",
+        "whyTriggered": "出现连续划分与最大值最小化双关键词。"
+      }
+    },
+    {
+      "id": "prob-ch2-1",
+      "chapterId": "ch2",
+      "sourceBadge": "CCPC / CF · 构造与数论",
+      "type": "calculation",
+      "typeLabel": "推导与计算",
+      "pptRef": "",
+      "title": "扩展欧几里得求线性同余最小正整数解与逆元存在条件",
+      "stem": "求解同余方程 $14x \\equiv 6 \\pmod{22}$ 的全部模 $22$ 意义下的解，并说明在模 $m$ 乘法逆元模板中何时使用费马小定理、何时必须改用扩展欧几里得 `exgcd`。",
+      "triggers": [
+        {
+          "stemClause": "14x ≡ 6 (mod 22)",
+          "knowledgePoint": "裴蜀定理与同余方程有解充要条件",
+          "why": "$ax \\equiv b \\pmod m$ 有解当且仅当 $g = \\gcd(a, m) \\mid b$，且在模 $m$ 下恰有 $g$ 个不同解。",
+          "locator": {
+            "corpusId": "corpus-0016",
+            "sourceKind": "word_textbook",
+            "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+            "paraIndex": 5,
+            "chapter": "ICPC与CCPC",
+            "section": "三、分阶段刷题路线",
+            "subHeading": "第二阶段：区域赛铜牌至银牌突破，目标 Codeforces 1600 至 1900",
+            "page": "段 5",
+            "searchPrefix": "- 系统刷完 `刷题资料_CF与专题题单/Codefor"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "title": "第一步：求最大公约数并约分方程",
+          "citations": [
+            {
+              "corpusId": "corpus-0016",
+              "sourceKind": "word_textbook",
+              "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+              "paraIndex": 5,
+              "chapter": "ICPC与CCPC",
+              "section": "三、分阶段刷题路线",
+              "subHeading": "第二阶段：区域赛铜牌至银牌突破，目标 Codeforces 1600 至 1900",
+              "page": "段 5",
+              "searchPrefix": "- 系统刷完 `刷题资料_CF与专题题单/Codefor",
+              "fullText": "- 系统刷完 `刷题资料_CF与专题题单/Codeforces_1200-2400_经典高频分层题单.md` 中的 1500 至 2000 分段专题题，重点补齐线段树、树状数组、Tarjan 连通性、LCA 与树上差分、常见 DP 模型、KMP 与字符串哈希、扩展欧几里得与组合计数。\n- 与两名固定队友组队，每周按正式赛 5 小时一机模式在 Codeforces Gym 或 QOJ 进行 1 场往年区域赛或邀请赛模拟训练，赛后三人合力把铜牌线加两题以内的题目全部补通。\n- 整理团队纸质模板，结合 `09_通用算法模板库与分阶段刷题计划/XCPC算法模板_完整PDF版.pdf` 确认每个核心模板的时间复杂度、空间常数和易错细节。",
+              "quote": "扩展欧几里得与组合计数"
+            }
+          ],
+          "teacherWalkthrough": "计算 $g = \\gcd(14, 22) = 2$。因为 $2 \\mid 6$，方程有解且在模 $22$ 下恰有 $2$ 个解。两边同除以 $2$ 得：$7x \\equiv 3 \\pmod{11}$。",
+          "marginNote": "若 $g \\nmid b$ 直接返回无解。"
+        },
+        {
+          "kind": "derivation",
+          "title": "第二步：用扩展欧几里得求特解",
+          "citations": [
+            {
+              "corpusId": "corpus-0016",
+              "sourceKind": "word_textbook",
+              "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+              "paraIndex": 5,
+              "chapter": "ICPC与CCPC",
+              "section": "三、分阶段刷题路线",
+              "subHeading": "第二阶段：区域赛铜牌至银牌突破，目标 Codeforces 1600 至 1900",
+              "page": "段 5",
+              "searchPrefix": "- 系统刷完 `刷题资料_CF与专题题单/Codefor",
+              "fullText": "- 系统刷完 `刷题资料_CF与专题题单/Codeforces_1200-2400_经典高频分层题单.md` 中的 1500 至 2000 分段专题题，重点补齐线段树、树状数组、Tarjan 连通性、LCA 与树上差分、常见 DP 模型、KMP 与字符串哈希、扩展欧几里得与组合计数。\n- 与两名固定队友组队，每周按正式赛 5 小时一机模式在 Codeforces Gym 或 QOJ 进行 1 场往年区域赛或邀请赛模拟训练，赛后三人合力把铜牌线加两题以内的题目全部补通。\n- 整理团队纸质模板，结合 `09_通用算法模板库与分阶段刷题计划/XCPC算法模板_完整PDF版.pdf` 确认每个核心模板的时间复杂度、空间常数和易错细节。",
+              "quote": "扩展欧几里得与组合计数"
+            }
+          ],
+          "teacherWalkthrough": "对 $(7, 11)$ 执行欧几里得算法：$11 = 1 \\times 7 + 4$，$7 = 1 \\times 4 + 3$，$4 = 1 \\times 3 + 1$。回代得 $1 = 4 - 3 = 4 - (7 - 4) = 2 \\times 4 - 7 = 2(11 - 7) - 7 = 2 \\times 11 - 3 \\times 7$，故 $7^{-1} \\equiv -3 \\equiv 8 \\pmod{11}$。乘以 $3$ 得 $x_0 \\equiv 24 \\equiv 2 \\pmod{11}$。",
+          "marginNote": "验算：$14 \\times 2 = 28 \\equiv 6 \\pmod{22}$。"
+        },
+        {
+          "kind": "ppt_priority",
+          "title": "第三步：写出全部解并区分逆元适用条件",
+          "citations": [
+            {
+              "corpusId": "corpus-0017",
+              "sourceKind": "word_textbook",
+              "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+              "paraIndex": 6,
+              "chapter": "ICPC与CCPC",
+              "section": "三、分阶段刷题路线",
+              "subHeading": "第三阶段：区域赛银牌冲金与 EC-Final，目标 Codeforces 2000 及以上",
+              "page": "段 6",
+              "searchPrefix": "- 专项突破网络流建模、后缀自动机与 AC 自动机、容斥",
+              "fullText": "- 专项突破网络流建模、后缀自动机与 AC 自动机、容斥与莫比乌斯反演、数据结构优化 DP、换根与虚树、计算几何凸包与半平面交。\n- 团队明确分工，例如一名成员主攻数据结构与图论，一名成员主攻数学、数论与计算几何，一名成员主攻动态规划、字符串与构造，同时三人均具备独立写稳签到与中档题的能力。\n- 以 2024 至 2026 年的 ICPC 与 CCPC 正式赛题册为核心模拟素材，优先完成 `真题PDF题册与题解/` 目录下收录的近三年区域赛与 EC-Final 原卷。",
+              "quote": "容斥与莫比乌斯反演"
+            }
+          ],
+          "teacherWalkthrough": "全部模 $22$ 解为 $x_0 + k \\cdot (m/g) = 2 + 11k$，即 $x \\equiv 2$ 或 $13 \\pmod{22}$。当模数 $p$ 为质数且 $p \\nmid a$ 时可用费马小定理 $a^{p-2} \\bmod p$；当模数 $m$ 非质数但 $\\gcd(a, m) = 1$ 时必须使用 `exgcd` 求逆元。",
+          "marginNote": "合数模数误用费马小定理是数论题最高频 WA 原因。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "ann-ch2-1-1",
+          "sourceTag": "数论结论",
+          "locationLabel": "ICPC 指南 · 段 5",
+          "corpusId": "corpus-0016",
+          "searchPrefix": "扩展欧几里得",
+          "note": "质数模用费马小定理快速幂，非质数互质模必须用 exgcd。"
+        }
+      ],
+      "examReadyAnswer": "因 $\\gcd(14, 22) = 2 \\mid 6$，约分得 $7x \\equiv 3 \\pmod{11}$，解得 $x \\equiv 2 \\pmod{11}$，故模 $22$ 下全部解为 $x \\equiv 2, 13 \\pmod{22}$。质数模用 $a^{p-2} \\bmod p$，一般合数模且 $\\gcd(a, m)=1$ 用 `exgcd`。",
+      "closingRecap": {
+        "oneSentenceCore": "先除 gcd 判有解，再用 exgcd 求特解并按 m/g 步长展开全部同余解。",
+        "keyConditions": "费马小定理要求模数为质数，exgcd 只要求互质。",
+        "whyTriggered": "出现合数模数 22 且系数与模数不互质。"
+      }
+    },
+    {
+      "id": "prob-ch2-2",
+      "chapterId": "ch2",
+      "sourceBadge": "CCPC / CF · 数据结构",
+      "type": "short_answer",
+      "typeLabel": "代码与分析",
+      "pptRef": "",
+      "title": "懒标记线段树区间加与区间乘复合标记下传顺序",
+      "stem": "线段树同时支持区间乘 $v$、区间加 $d$ 与区间求和。若节点保存乘标记 `mul` 与加标记 `add`，请给出合并子标记的严格更新公式并解释为什么必须先乘后加。",
+      "triggers": [
+        {
+          "stemClause": "同时支持区间乘与区间加",
+          "knowledgePoint": "仿射变换复合顺序",
+          "why": "对节点值施加变换 $f(x) = \\text{mul} \\cdot x + \\text{add}$，复合新变换 $(m_2, a_2)$ 时乘法必须同时作用于旧的 `add`。",
+          "locator": {
+            "corpusId": "corpus-0016",
+            "sourceKind": "word_textbook",
+            "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+            "paraIndex": 5,
+            "chapter": "ICPC与CCPC",
+            "section": "三、分阶段刷题路线",
+            "subHeading": "第二阶段：区域赛铜牌至银牌突破，目标 Codeforces 1600 至 1900",
+            "page": "段 5",
+            "searchPrefix": "- 系统刷完 `刷题资料_CF与专题题单/Codefor"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "title": "第一步：代数推导仿射复合公式",
+          "citations": [
+            {
+              "corpusId": "corpus-0016",
+              "sourceKind": "word_textbook",
+              "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+              "paraIndex": 5,
+              "chapter": "ICPC与CCPC",
+              "section": "三、分阶段刷题路线",
+              "subHeading": "第二阶段：区域赛铜牌至银牌突破，目标 Codeforces 1600 至 1900",
+              "page": "段 5",
+              "searchPrefix": "- 系统刷完 `刷题资料_CF与专题题单/Codefor",
+              "fullText": "- 系统刷完 `刷题资料_CF与专题题单/Codeforces_1200-2400_经典高频分层题单.md` 中的 1500 至 2000 分段专题题，重点补齐线段树、树状数组、Tarjan 连通性、LCA 与树上差分、常见 DP 模型、KMP 与字符串哈希、扩展欧几里得与组合计数。\n- 与两名固定队友组队，每周按正式赛 5 小时一机模式在 Codeforces Gym 或 QOJ 进行 1 场往年区域赛或邀请赛模拟训练，赛后三人合力把铜牌线加两题以内的题目全部补通。\n- 整理团队纸质模板，结合 `09_通用算法模板库与分阶段刷题计划/XCPC算法模板_完整PDF版.pdf` 确认每个核心模板的时间复杂度、空间常数和易错细节。",
+              "quote": "- 系统刷完 `刷题资料_CF与专题题单/Codeforces_1200-2400_经典高频分层题单.md` 中的 1500 至 2000 分段专题题，重点补齐"
+            }
+          ],
+          "teacherWalkthrough": "原节点表示区间每个元素已应用 $x' = m_1 x + a_1$。再叠加父节点下传的变换 $x'' = m_2 x' + a_2 = (m_2 m_1) x + (m_2 a_1 + a_2)$。",
+          "marginNote": "任何双标记问题都写成函数复合 $f_2(f_1(x))$ 推导就不会错。"
+        },
+        {
+          "kind": "ppt_priority",
+          "title": "第二步：标准 `apply` 与 `pushdown` 写法",
+          "citations": [
+            {
+              "corpusId": "corpus-0016",
+              "sourceKind": "word_textbook",
+              "docFile": "ACM-ICPC 与 CCPC 赛事规则与刷题路线",
+              "paraIndex": 5,
+              "chapter": "ICPC与CCPC",
+              "section": "三、分阶段刷题路线",
+              "subHeading": "第二阶段：区域赛铜牌至银牌突破，目标 Codeforces 1600 至 1900",
+              "page": "段 5",
+              "searchPrefix": "- 系统刷完 `刷题资料_CF与专题题单/Codefor",
+              "fullText": "- 系统刷完 `刷题资料_CF与专题题单/Codeforces_1200-2400_经典高频分层题单.md` 中的 1500 至 2000 分段专题题，重点补齐线段树、树状数组、Tarjan 连通性、LCA 与树上差分、常见 DP 模型、KMP 与字符串哈希、扩展欧几里得与组合计数。\n- 与两名固定队友组队，每周按正式赛 5 小时一机模式在 Codeforces Gym 或 QOJ 进行 1 场往年区域赛或邀请赛模拟训练，赛后三人合力把铜牌线加两题以内的题目全部补通。\n- 整理团队纸质模板，结合 `09_通用算法模板库与分阶段刷题计划/XCPC算法模板_完整PDF版.pdf` 确认每个核心模板的时间复杂度、空间常数和易错细节。",
+              "quote": "- 系统刷完 `刷题资料_CF与专题题单/Codeforces_1200-2400_经典高频分层题单.md` 中的 1500 至 2000 分段专题题，重点补齐"
+            }
+          ],
+          "teacherWalkthrough": "```cpp\nvoid apply(int u, int len, i64 m, i64 a) {\n    sum[u] = (sum[u] * m + a * len) % MOD;\n    mul[u] = (mul[u] * m) % MOD;\n    add[u] = (add[u] * m + a) % MOD;\n}\nvoid pushdown(int u, int l, int r) {\n    if (mul[u] == 1 && add[u] == 0) return;\n    int mid = (l + r) >> 1;\n    apply(u << 1, mid - l + 1, mul[u], add[u]);\n    apply(u << 1 | 1, r - mid, mul[u], add[u]);\n    mul[u] = 1; add[u] = 0;\n}\n```",
+          "marginNote": "建树时 `mul[u]` 务必初始化为 `1`，切勿默认为 `0` 导致整棵树归零。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "ann-ch2-2-1",
+          "sourceTag": "线段树细节",
+          "locationLabel": "ICPC 指南 · 段 5",
+          "corpusId": "corpus-0016",
+          "searchPrefix": "线段树与树状数组",
+          "note": "双标记一律按 f(x)=mul*x+add 复合，apply 中 add = add*m + a，初始化 mul=1。"
+        }
+      ],
+      "examReadyAnswer": "子标记更新规则：`sum = sum*m + a*len`、`mul = mul*m`、`add = add*m + a`（全部取模），下传后父节点复位 `mul = 1, add = 0`。先乘后加由仿射复合 $m_2(m_1 x + a_1) + a_2$ 唯一决定。",
+      "closingRecap": {
+        "oneSentenceCore": "把双懒标记视为仿射函数复合即可一眼写对下传顺序。",
+        "keyConditions": "`mul` 初始为 1，`add` 初始为 0，乘法同时缩放旧 `add`。",
+        "whyTriggered": "题干同时出现区间乘与区间加维护区间和。"
+      }
+    },
+    {
+      "id": "prob-ch3-1",
+      "chapterId": "ch3",
+      "sourceBadge": "GPLT 天梯赛 · L2 旗舰真题",
+      "type": "comprehensive",
+      "typeLabel": "真题精讲",
+      "pptRef": "",
+      "title": "天梯赛 L2-001 紧急救援：多标尺 Dijkstra 路径计数与前驱还原",
+      "stem": "给定 $N \\le 500$ 座城市的无向带权路网，每座城市有救援队人数 $w_i$。从起点 $S$ 到终点 $D$，要求输出最短路径条数、最短路径上能召集的最大救援队人数，以及字典序对应的具体路径节点序列。",
+      "triggers": [
+        {
+          "stemClause": "最短路径条数与最大救援队人数",
+          "knowledgePoint": "Dijkstra 多标尺松弛",
+          "why": "边权非负时，在距离严格更短与距离相等两个分支分别维护 `cnt[v]` 与 `team[v]`。",
+          "locator": {
+            "corpusId": "corpus-0072",
+            "sourceKind": "word_textbook",
+            "docFile": "PTA 官方天梯赛练习集与历届编号索引",
+            "paraIndex": 4,
+            "chapter": "天梯赛GPLT",
+            "section": "三、高效刷题顺序建议",
+            "subHeading": "",
+            "page": "段 4",
+            "searchPrefix": "1. **第一步，打通 L2 全部必考模板**：优先在 "
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "title": "第一步：区分严格松弛与等距更新",
+          "citations": [
+            {
+              "corpusId": "corpus-0072",
+              "sourceKind": "word_textbook",
+              "docFile": "PTA 官方天梯赛练习集与历届编号索引",
+              "paraIndex": 4,
+              "chapter": "天梯赛GPLT",
+              "section": "三、高效刷题顺序建议",
+              "subHeading": "",
+              "page": "段 4",
+              "searchPrefix": "1. **第一步，打通 L2 全部必考模板**：优先在 ",
+              "fullText": "1. **第一步，打通 L2 全部必考模板**：优先在 PTA 练习集刷完 `L2-001` 至 `L2-052` 全部题目，做完一道对照 `L2_精讲题解_AyeeMinerva/` 或 `PTA_天梯赛练习集全解_liuchuo/` 检查代码长度与特判处理。\n2. **第二步，限时成套模拟近五年真题**：在赛前一个月，每周挑两套往年整卷，严格计时 3 小时独立完成 15 题，训练前 45 分钟稳拿 L1 满分、中间 75 分钟拿下 L2 全部高分、最后 60 分钟主攻一道 L3 正解并骗满另两道 L3 部分分的节奏。\n3. **第三步，避开 PTA 平台特有失分点**：\n   - 浮点数四舍五入尽量采用整数放大或 `printf(\"%.2f\", x + 1e-8)` 防止负零 `-0.00`。\n   - 题目输出行末常禁止多余空格，统一采用首项不加空格、后续项前加空格的写法。\n   - 多测试点中可能出现 `N = 0`、空字符串、孤立点或自环，编写代码后手动构造极小样例测试。",
+              "quote": "打通 L2 全部必考模板"
+            }
+          ],
+          "teacherWalkthrough": "当 `dist[u] + e.w < dist[v]` 时：更新 `dist[v]`，路径数直接继承 `cnt[v] = cnt[u]`，人数置为 `team[v] = team[u] + w[v]`，前驱 `pre[v] = u`。当 `dist[u] + e.w == dist[v]` 时：路径数**必须先累加** `cnt[v] += cnt[u]`，随后仅当 `team[u] + w[v] > team[v]` 才更新 `team[v]` 与 `pre[v]`。",
+          "marginNote": "把 `cnt[v] += cnt[u]` 错放进 `team` 判断的 `if` 里是天梯赛最经典失分点！"
+        },
+        {
+          "kind": "ppt_priority",
+          "title": "第二步：初始化与前驱递归还原",
+          "citations": [
+            {
+              "corpusId": "corpus-0071",
+              "sourceKind": "word_textbook",
+              "docFile": "PTA 官方天梯赛练习集与历届编号索引",
+              "paraIndex": 3,
+              "chapter": "天梯赛GPLT",
+              "section": "二、历届正式真题与 PTA 编号对应规律",
+              "subHeading": "",
+              "page": "段 3",
+              "searchPrefix": "| 届次与年份 | 常规时间 | L1 常见考法 | L",
+              "fullText": "| 届次与年份 | 常规时间 | L1 常见考法 | L2 高频核心模型 | L3 高频核心模型 | 本地参考源码位置 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 第 1 至 8 届 2016 至 2023 | 每年 4 月 | 模拟、字符串处理、日期与进制 | 链表重排、二叉树重构、并查集、Dijkstra、模拟栈队 | 最短路多状态、DP、线段树、复杂图论 | `历年真题代码与题解库/PTA_天梯赛练习集全解_liuchuo/` 与 `L2_精讲题解_AyeeMinerva/` |\n| 第 9 届 2024 | 2024 年 4 月 | 格式化字符串、矩阵与规则模拟 | 树结构遍历、图搜索、优先队列调度 | 高难数据结构与动态规划 | `历年真题代码与题解库/xunrana_2024天梯赛/` 与 `xunrana_2024天梯模拟/` |\n| 第 10 届 2025 | 2025 年 4 月 19 日 | 多条件模拟、文本解析 | 树与图搜索、STL 哈希映射与模拟 | 高阶搜索、组合计数与数据结构 | `历年真题代码与题解库/xunrana_2025天梯赛/` 与 `xunrana_2025天梯模拟/` |\n| 第 11 届 2026 | 2026 年 4 月 18 日 | 延续 L1-L3 阶梯结构 | 建议在 PTA 练习集最新题号及洛谷检索当年赛题 | 结合近三届真题限时 3 小时模拟 | 登录 PTA 练习集按最新编号补题 |",
+              "quote": "L2 高频核心模型"
+            }
+          ],
+          "teacherWalkthrough": "初始化 `dist[S]=0, cnt[S]=1, team[S]=w[S], pre[S]=-1`。终点输出时沿 `pre` 倒推压栈再正序打印，确保行末无多余空格。",
+          "marginNote": "PTA 严格比对行末空格，用 `i == 0 ? \"\" : \" \"` 输出最稳。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "ann-ch3-1-1",
+          "sourceTag": "L2 核心模板",
+          "locationLabel": "PTA 索引 · 段 4",
+          "corpusId": "corpus-0072",
+          "searchPrefix": "L2-001",
+          "note": "等距分支中路径条数 cnt 累加独立于第二标尺 team 取最优。"
+        }
+      ],
+      "examReadyAnswer": "用堆优化 Dijkstra 同时维护 `dist`、`cnt`、`team`、`pre` 四个数组；严格更短时覆盖四项，等距时无条件 `cnt[v] += cnt[u]`，仅当点权和更大时更新 `team[v]` 和 `pre[v]`，最后沿 `pre` 回溯还原路径。",
+      "closingRecap": {
+        "oneSentenceCore": "多标尺最短路分严格更短覆盖与等距累加两分支，计数永远先于次级权值判断。",
+        "keyConditions": "边权非负，起点 `cnt[S]=1`，输出严格控制行末空格。",
+        "whyTriggered": "L2 典型多目标最短路与路径还原要求。"
+      }
+    },
+    {
+      "id": "prob-ch3-2",
+      "chapterId": "ch3",
+      "sourceBadge": "GPLT 天梯赛 · L1/L2 陷阱",
+      "type": "mcq",
+      "typeLabel": "单选题",
+      "pptRef": "",
+      "title": "天梯赛静态链表去重 L2-002 的孤立节点与输出格式陷阱",
+      "stem": "在天梯赛 L2-002 链表去重题中，输入给出头节点地址 `head` 与 $N$ 条形如 `(addr, key, next)` 的记录，其中地址统一为 5 位非负整数或 `-1`。下列哪项实现会导致测试点 WA 或部分分丢失？",
+      "correctOption": "C",
+      "triggers": [
+        {
+          "stemClause": "给出头节点地址与 N 条记录",
+          "knowledgePoint": "静态链表有效遍历",
+          "why": "输入中常混杂不在主链表上的游离垃圾节点，必须从 `head` 顺着 `next` 走到 `-1`。",
+          "locator": {
+            "corpusId": "corpus-0072",
+            "sourceKind": "word_textbook",
+            "docFile": "PTA 官方天梯赛练习集与历届编号索引",
+            "paraIndex": 4,
+            "chapter": "天梯赛GPLT",
+            "section": "三、高效刷题顺序建议",
+            "subHeading": "",
+            "page": "段 4",
+            "searchPrefix": "1. **第一步，打通 L2 全部必考模板**：优先在 "
+          }
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "optionText": "用下标 `0..99999` 的静态结构体数组 `Node pool[100005]` 存储全部输入节点",
+          "isCorrect": false,
+          "kind": "textbook",
+          "citations": [
+            {
+              "corpusId": "corpus-0072",
+              "sourceKind": "word_textbook",
+              "docFile": "PTA 官方天梯赛练习集与历届编号索引",
+              "paraIndex": 4,
+              "chapter": "天梯赛GPLT",
+              "section": "三、高效刷题顺序建议",
+              "subHeading": "",
+              "page": "段 4",
+              "searchPrefix": "1. **第一步，打通 L2 全部必考模板**：优先在 ",
+              "fullText": "1. **第一步，打通 L2 全部必考模板**：优先在 PTA 练习集刷完 `L2-001` 至 `L2-052` 全部题目，做完一道对照 `L2_精讲题解_AyeeMinerva/` 或 `PTA_天梯赛练习集全解_liuchuo/` 检查代码长度与特判处理。\n2. **第二步，限时成套模拟近五年真题**：在赛前一个月，每周挑两套往年整卷，严格计时 3 小时独立完成 15 题，训练前 45 分钟稳拿 L1 满分、中间 75 分钟拿下 L2 全部高分、最后 60 分钟主攻一道 L3 正解并骗满另两道 L3 部分分的节奏。\n3. **第三步，避开 PTA 平台特有失分点**：\n   - 浮点数四舍五入尽量采用整数放大或 `printf(\"%.2f\", x + 1e-8)` 防止负零 `-0.00`。\n   - 题目输出行末常禁止多余空格，统一采用首项不加空格、后续项前加空格的写法。\n   - 多测试点中可能出现 `N = 0`、空字符串、孤立点或自环，编写代码后手动构造极小样例测试。",
+              "quote": "打通 L2 全部必考模板"
+            }
+          ],
+          "teacherWalkthrough": "地址范围仅 5 位，直接数组下标映射 $O(1)$ 查找是最标准的静态链表写法。",
+          "marginNote": "静态数组最省时且零指针泄漏。",
+          "examReadyVerdict": "正确做法，不会丢分。"
+        },
+        {
+          "label": "B",
+          "optionText": "用 `printf(\"%05d %d %05d\\n\", ...)` 输出非尾节点，尾节点单独输出 `-1`",
+          "isCorrect": false,
+          "kind": "textbook",
+          "citations": [
+            {
+              "corpusId": "corpus-0065",
+              "sourceKind": "word_textbook",
+              "docFile": "团体程序设计天梯赛 GPLT 赛制与 L1-L3 冲分策略",
+              "paraIndex": 5,
+              "chapter": "天梯赛GPLT",
+              "section": "三、冲刺个人国一与助力校队高分的实战策略",
+              "subHeading": "1. L1 阶段：40 至 50 分钟内力争 95 至 100 分",
+              "page": "段 5",
+              "searchPrefix": "- L1-1 至 L1-6 属于纯速度题，目标 20 分",
+              "fullText": "- L1-1 至 L1-6 属于纯速度题，目标 20 分钟内全部满分。\n- L1-7 与 L1-8 经常带有繁琐的中文阅读理解、空格与换行格式限制、前导零处理或临界下标特判。读题时逐字核对输出末尾是否允许额外空格、空行如何处理、数据类型是否会超出 32 位整型。\n- 遇到输入含空格字符串时，务必注意 `cin` 后接 `getline` 残留换行符问题，统一使用 `getline` 配合 `stringstream` 或 `scanf` 规范读取。",
+              "quote": "L1-1 至 L1-6"
+            }
+          ],
+          "teacherWalkthrough": "5 位前导零补齐与尾节点 `-1` 不补零完全符合 PTA 格式要求。",
+          "marginNote": "`-1` 不能用 `%05d` 否则打印出 `-0001`。",
+          "examReadyVerdict": "正确做法。"
+        },
+        {
+          "label": "C",
+          "optionText": "遍历完输入后直接假设有效链表节点总数等于 $N$，并把两条拆出的链表按 $N$ 截断输出",
+          "isCorrect": true,
+          "kind": "derivation",
+          "citations": [
+            {
+              "corpusId": "corpus-0071",
+              "sourceKind": "word_textbook",
+              "docFile": "PTA 官方天梯赛练习集与历届编号索引",
+              "paraIndex": 3,
+              "chapter": "天梯赛GPLT",
+              "section": "二、历届正式真题与 PTA 编号对应规律",
+              "subHeading": "",
+              "page": "段 3",
+              "searchPrefix": "| 届次与年份 | 常规时间 | L1 常见考法 | L",
+              "fullText": "| 届次与年份 | 常规时间 | L1 常见考法 | L2 高频核心模型 | L3 高频核心模型 | 本地参考源码位置 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 第 1 至 8 届 2016 至 2023 | 每年 4 月 | 模拟、字符串处理、日期与进制 | 链表重排、二叉树重构、并查集、Dijkstra、模拟栈队 | 最短路多状态、DP、线段树、复杂图论 | `历年真题代码与题解库/PTA_天梯赛练习集全解_liuchuo/` 与 `L2_精讲题解_AyeeMinerva/` |\n| 第 9 届 2024 | 2024 年 4 月 | 格式化字符串、矩阵与规则模拟 | 树结构遍历、图搜索、优先队列调度 | 高难数据结构与动态规划 | `历年真题代码与题解库/xunrana_2024天梯赛/` 与 `xunrana_2024天梯模拟/` |\n| 第 10 届 2025 | 2025 年 4 月 19 日 | 多条件模拟、文本解析 | 树与图搜索、STL 哈希映射与模拟 | 高阶搜索、组合计数与数据结构 | `历年真题代码与题解库/xunrana_2025天梯赛/` 与 `xunrana_2025天梯模拟/` |\n| 第 11 届 2026 | 2026 年 4 月 18 日 | 延续 L1-L3 阶梯结构 | 建议在 PTA 练习集最新题号及洛谷检索当年赛题 | 结合近三届真题限时 3 小时模拟 | 登录 PTA 练习集按最新编号补题 |",
+              "quote": "L2 高频核心模型"
+            }
+          ],
+          "teacherWalkthrough": "PTA 链表题经典坑点：输入 $N$ 条记录中包含未挂在 `head` 链上的多余节点，必须沿 `head -> next` 实际收集到 `keep` 和 `removed` 两个 `vector` 中再输出。",
+          "marginNote": "有效链长常常严格小于输入 $N$！",
+          "examReadyVerdict": "正确选项：该写法必然在含游离节点测试点 WA。"
+        },
+        {
+          "label": "D",
+          "optionText": "用布尔数组 `seen[abs(key)]` 记录已出现绝对值，将节点分别归入保留表与删除表",
+          "isCorrect": false,
+          "kind": "textbook",
+          "citations": [
+            {
+              "corpusId": "corpus-0072",
+              "sourceKind": "word_textbook",
+              "docFile": "PTA 官方天梯赛练习集与历届编号索引",
+              "paraIndex": 4,
+              "chapter": "天梯赛GPLT",
+              "section": "三、高效刷题顺序建议",
+              "subHeading": "",
+              "page": "段 4",
+              "searchPrefix": "1. **第一步，打通 L2 全部必考模板**：优先在 ",
+              "fullText": "1. **第一步，打通 L2 全部必考模板**：优先在 PTA 练习集刷完 `L2-001` 至 `L2-052` 全部题目，做完一道对照 `L2_精讲题解_AyeeMinerva/` 或 `PTA_天梯赛练习集全解_liuchuo/` 检查代码长度与特判处理。\n2. **第二步，限时成套模拟近五年真题**：在赛前一个月，每周挑两套往年整卷，严格计时 3 小时独立完成 15 题，训练前 45 分钟稳拿 L1 满分、中间 75 分钟拿下 L2 全部高分、最后 60 分钟主攻一道 L3 正解并骗满另两道 L3 部分分的节奏。\n3. **第三步，避开 PTA 平台特有失分点**：\n   - 浮点数四舍五入尽量采用整数放大或 `printf(\"%.2f\", x + 1e-8)` 防止负零 `-0.00`。\n   - 题目输出行末常禁止多余空格，统一采用首项不加空格、后续项前加空格的写法。\n   - 多测试点中可能出现 `N = 0`、空字符串、孤立点或自环，编写代码后手动构造极小样例测试。",
+              "quote": "打通 L2 全部必考模板"
+            }
+          ],
+          "teacherWalkthrough": "按绝对值首次出现分流到两个 `vector`，再统一修正 `next` 指针清晰无错。",
+          "marginNote": "用双 `vector` 收集再统一打印最简洁。",
+          "examReadyVerdict": "正确做法。"
+        }
+      ],
+      "steps": [],
+      "annotationBundle": [
+        {
+          "id": "ann-ch3-2-1",
+          "sourceTag": "PTA 易错点",
+          "locationLabel": "天梯赛指南 · 段 5",
+          "corpusId": "corpus-0065",
+          "searchPrefix": "L1-1",
+          "note": "静态链表务必从 head 走到 -1 过滤无效节点，非 -1 地址补齐 5 位前导零。"
+        }
+      ],
+      "examReadyAnswer": "选 **C**。输入可能含不在主链上的无效节点，必须从 `head` 顺 `next` 走到 `-1` 收集有效节点再分流输出。",
+      "closingRecap": {
+        "oneSentenceCore": "PTA 静态链表两大必查：从 head 走链去游离点、5 位地址补零而 -1 原样输出。",
+        "keyConditions": "输入规模 $N$ 不等于有效链长。",
+        "whyTriggered": "题干出现 5 位地址静态链表与去重拆分。"
+      }
+    },
+    {
+      "id": "prob-ch4-1",
+      "chapterId": "ch4",
+      "sourceBadge": "百度之星 Astar · 贪心与反悔堆",
+      "type": "comprehensive",
+      "typeLabel": "算法设计",
+      "pptRef": "",
+      "title": "百度之星高频模型：带截止时间的任务调度与反悔贪心",
+      "stem": "有 $n \\le 2 \\times 10^5$ 个任务，每个任务有耗时 $t_i$ 和最晚完成截止时间 $d_i$。同一时刻只能执行一个任务且不可中断，求最多能完成多少个任务。请证明贪心交换性质并给出 $O(n \\log n)$ 大根堆实现。",
+      "triggers": [
+        {
+          "stemClause": "耗时 t_i 与截止时间 d_i 求最多完成任务数",
+          "knowledgePoint": "反悔贪心与优先队列",
+          "why": "按截止时间升序遍历，超期时弹出已选集合中耗时最大的任务，保证当前已选数量不变但总耗时最小。",
+          "locator": {
+            "corpusId": "corpus-0077",
+            "sourceKind": "word_textbook",
+            "docFile": "百度之星程序设计大赛赛制说明与高频考点",
+            "paraIndex": 5,
+            "chapter": "百度之星",
+            "section": "三、命题风格与高频核心考点",
+            "subHeading": "",
+            "page": "段 5",
+            "searchPrefix": "1. **思维贪心与性质构造**：占初赛与决赛中前期题目"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "title": "第一步：按截止时间升序排列",
+          "citations": [
+            {
+              "corpusId": "corpus-0077",
+              "sourceKind": "word_textbook",
+              "docFile": "百度之星程序设计大赛赛制说明与高频考点",
+              "paraIndex": 5,
+              "chapter": "百度之星",
+              "section": "三、命题风格与高频核心考点",
+              "subHeading": "",
+              "page": "段 5",
+              "searchPrefix": "1. **思维贪心与性质构造**：占初赛与决赛中前期题目",
+              "fullText": "1. **思维贪心与性质构造**：占初赛与决赛中前期题目的较大比重，重在手推小样例、发现单调性或奇偶不变量，避免盲目套复杂模板。\n2. **动态规划与状态优化**：高频出现背包变体、区间 DP、树形 DP、状压 DP、期望 DP 以及结合单调队列或前缀和的状态转移优化。\n3. **图论与树上算法**：最短路变形、二分图与网络流建模、基环树、最近公共祖先 LCA、树上差分与连通分量缩点。\n4. **数据结构维护**：树状数组、带懒标记线段树、并查集加权维护、单调栈与单调队列、离散化与扫描线。\n5. **数学、数论与组合计数**：快速幂与逆元、容斥原理、线性筛、同余方程、矩阵快速幂加速线性递推以及概率期望线性性。\n6. **字符串与二分检索**：字符串哈希、KMP、Trie 树以及二分答案配合贪心验证。",
+              "quote": "思维贪心与性质构造"
+            }
+          ],
+          "teacherWalkthrough": "对任意最优任务集，按 $d_i$ 从小到大执行一定仍然合法（邻项交换证明：若 $d_a > d_b$ 而 $a$ 在 $b$ 前，交换后两者完成时刻最大值不变且 $b$ 提前结束）。",
+          "marginNote": "截止时间调度一律先按 `d` 升序排序。"
+        },
+        {
+          "kind": "derivation",
+          "title": "第二步：超期反悔替换最大耗时",
+          "citations": [
+            {
+              "corpusId": "corpus-0077",
+              "sourceKind": "word_textbook",
+              "docFile": "百度之星程序设计大赛赛制说明与高频考点",
+              "paraIndex": 5,
+              "chapter": "百度之星",
+              "section": "三、命题风格与高频核心考点",
+              "subHeading": "",
+              "page": "段 5",
+              "searchPrefix": "1. **思维贪心与性质构造**：占初赛与决赛中前期题目",
+              "fullText": "1. **思维贪心与性质构造**：占初赛与决赛中前期题目的较大比重，重在手推小样例、发现单调性或奇偶不变量，避免盲目套复杂模板。\n2. **动态规划与状态优化**：高频出现背包变体、区间 DP、树形 DP、状压 DP、期望 DP 以及结合单调队列或前缀和的状态转移优化。\n3. **图论与树上算法**：最短路变形、二分图与网络流建模、基环树、最近公共祖先 LCA、树上差分与连通分量缩点。\n4. **数据结构维护**：树状数组、带懒标记线段树、并查集加权维护、单调栈与单调队列、离散化与扫描线。\n5. **数学、数论与组合计数**：快速幂与逆元、容斥原理、线性筛、同余方程、矩阵快速幂加速线性递推以及概率期望线性性。\n6. **字符串与二分检索**：字符串哈希、KMP、Trie 树以及二分答案配合贪心验证。",
+              "quote": "思维贪心与性质构造"
+            }
+          ],
+          "teacherWalkthrough": "依次尝试加入任务 $i$：`cur += t[i]` 并把 `t[i]` 压入大根堆 `pq`。若 `cur > d[i]`，弹出堆顶最大耗时 `mx = pq.top()` 并 `cur -= mx`。因 `mx >= t[i]`，总耗时必然回到 $\\le d[i]$，且在相同任务数下留下了剩余时间最大的状态。",
+          "marginNote": "总耗时 `cur` 必须使用 `long long`。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "ann-ch4-1-1",
+          "sourceTag": "百度之星高频",
+          "locationLabel": "百度之星指南 · 段 5",
+          "corpusId": "corpus-0077",
+          "searchPrefix": "思维贪心与性质构造",
+          "note": "截止时间最多完成数模型：按 d 排序 + 大根堆维护已选耗时，超期弹出最大耗时。"
+        }
+      ],
+      "examReadyAnswer": "按 $d_i$ 升序排序后遍历，累加 `cur += t[i]` 并压入大根堆；若 `cur > d[i]` 则弹出堆顶最大耗时并从 `cur` 减去。最终堆的大小即为最多可完成任务数，复杂度 $O(n \\log n)$。",
+      "closingRecap": {
+        "oneSentenceCore": "相同完成数量下保留总耗时最小的集合，靠大根堆 $O(\\log n)$ 实时反悔。",
+        "keyConditions": "必须按截止时间 $d_i$ 升序处理，`cur` 用 64 位整型。",
+        "whyTriggered": "出现耗时、截止期与最多完成个数三要素。"
+      }
+    },
+    {
+      "id": "prob-ch4-2",
+      "chapterId": "ch4",
+      "sourceBadge": "百度之星 Astar · 贡献拆分",
+      "type": "calculation",
+      "typeLabel": "推导与计算",
+      "pptRef": "",
+      "title": "区间极值贡献拆分与单调栈左右边界去重法则",
+      "stem": "给定长为 $n \\le 2 \\times 10^5$ 的整数数组 $a$，求所有连续子数组最大值之和 $\\sum_{1 \\le l \\le r \\le n} \\max(a_l, \\dots, a_r)$。若数组中存在相等元素，单调栈求左右控制区间应如何约定 `<` 与 `<=` 避免重复或漏算？",
+      "triggers": [
+        {
+          "stemClause": "求所有连续子数组最大值之和且存在相等元素",
+          "knowledgePoint": "贡献法 + 单调栈严格/非严格不对称边界",
+          "why": "把 $O(n^2)$ 枚举区间转为计算每个 $a_i$ 作为最大值的子数组个数 $(i - L_i)(R_i - i)$。",
+          "locator": {
+            "corpusId": "corpus-0077",
+            "sourceKind": "word_textbook",
+            "docFile": "百度之星程序设计大赛赛制说明与高频考点",
+            "paraIndex": 5,
+            "chapter": "百度之星",
+            "section": "三、命题风格与高频核心考点",
+            "subHeading": "",
+            "page": "段 5",
+            "searchPrefix": "1. **思维贪心与性质构造**：占初赛与决赛中前期题目"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "title": "第一步：单元素贡献公式",
+          "citations": [
+            {
+              "corpusId": "corpus-0077",
+              "sourceKind": "word_textbook",
+              "docFile": "百度之星程序设计大赛赛制说明与高频考点",
+              "paraIndex": 5,
+              "chapter": "百度之星",
+              "section": "三、命题风格与高频核心考点",
+              "subHeading": "",
+              "page": "段 5",
+              "searchPrefix": "1. **思维贪心与性质构造**：占初赛与决赛中前期题目",
+              "fullText": "1. **思维贪心与性质构造**：占初赛与决赛中前期题目的较大比重，重在手推小样例、发现单调性或奇偶不变量，避免盲目套复杂模板。\n2. **动态规划与状态优化**：高频出现背包变体、区间 DP、树形 DP、状压 DP、期望 DP 以及结合单调队列或前缀和的状态转移优化。\n3. **图论与树上算法**：最短路变形、二分图与网络流建模、基环树、最近公共祖先 LCA、树上差分与连通分量缩点。\n4. **数据结构维护**：树状数组、带懒标记线段树、并查集加权维护、单调栈与单调队列、离散化与扫描线。\n5. **数学、数论与组合计数**：快速幂与逆元、容斥原理、线性筛、同余方程、矩阵快速幂加速线性递推以及概率期望线性性。\n6. **字符串与二分检索**：字符串哈希、KMP、Trie 树以及二分答案配合贪心验证。",
+              "quote": "思维贪心与性质构造"
+            }
+          ],
+          "teacherWalkthrough": "设 $L_i$ 为 $i$ 左侧第一个比 $a_i$ 大的下标（无则为 $0$），$R_i$ 为 $i$ 右侧第一个比 $a_i$ 大的下标（无则为 $n+1$）。则 $a_i$ 贡献为 $a_i \\times (i - L_i) \\times (R_i - i)$。",
+          "marginNote": "结果可能高达 $n^2 \\cdot \\max a_i$，需要 `__int128` 或及时取模。"
+        },
+        {
+          "kind": "ppt_priority",
+          "title": "第二步：相等元素一侧严格一侧非严格去重",
+          "citations": [
+            {
+              "corpusId": "corpus-0081",
+              "sourceKind": "word_textbook",
+              "docFile": "百度之星历年真题索引与补题平台",
+              "paraIndex": 3,
+              "chapter": "百度之星",
+              "section": "三、初赛与决赛刷题训练节奏",
+              "subHeading": "",
+              "page": "段 3",
+              "searchPrefix": "1. **初赛目标，冲击省赛奖项与决赛名额**：按每场 ",
+              "fullText": "1. **初赛目标，冲击省赛奖项与决赛名额**：按每场 3 小时 8 题标准，每周在码蹄集或 VJudge 完成 2 套近三年初赛真题，确保前 4 至 5 题在 90 分钟内少罚时通过。\n2. **决赛目标，冲击全国金银铜牌**：难度全面对标 ICPC 与 CCPC 区域赛，直接复用 `01_ACM-ICPC_与_CCPC/刷题资料_CF与专题题单/Codeforces_1200-2400_经典高频分层题单.md` 中的 1700 至 2300 分段题目强化 DP、图论、数学与构造能力。",
+              "quote": "1. **初赛目标，冲击省赛奖项与决赛名额**：按每场 3 小时 8 题标准，每周在码蹄集或 VJudge 完成 2 套近三年初赛真题，确保前 4 至 5 题在"
+            }
+          ],
+          "teacherWalkthrough": "若同一子数组有多个相同最大值，约定由**最左侧**那个承担贡献：因此左侧找第一个**严格大于** $a_i$（`>`），右侧找第一个**大于等于** $a_i$（`>=`）。两者绝不可同时取严格或同时取非严格，否则会重复计数或遗漏含重复最大值的子数组。",
+          "marginNote": "口诀：左严格、右非严（或左非严、右严格），一严一宽零重漏。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "ann-ch4-2-1",
+          "sourceTag": "单调栈去重",
+          "locationLabel": "百度之星指南 · 段 5",
+          "corpusId": "corpus-0077",
+          "searchPrefix": "思维贪心",
+          "note": "贡献法遇重复值：一侧找严格大于，另一侧找大于等于，确保每个区间归属唯一代表元。"
+        }
+      ],
+      "examReadyAnswer": "每个 $a_i$ 的贡献为 $a_i \\cdot (i - L_i)(R_i - i)$。单调栈求 $L_i$ 为左侧第一个满足 $a_{L_i} > a_i$ 的位置，$R_i$ 为右侧第一个满足 $a_{R_i} \\ge a_i$ 的位置，一侧严格一侧非严格保证含重复最大值的区间不重不漏，总复杂度 $O(n)$。",
+      "closingRecap": {
+        "oneSentenceCore": "所有子数组极值求和转单调栈贡献拆分，等值去重靠一严一宽边界。",
+        "keyConditions": "两侧比较符必须不对称，累加使用 64 位或取模。",
+        "whyTriggered": "出现全部子数组最大值之和与相等元素提示。"
+      }
+    },
+    {
+      "id": "prob-ch5-1",
+      "chapterId": "ch5",
+      "sourceBadge": "华为软挑 2025 · 对象存储调度",
+      "type": "comprehensive",
+      "typeLabel": "工程架构",
+      "pptRef": "",
+      "title": "CodeCraft 2025 磁盘对象存储：标签分区与磁头令牌调度设计",
+      "stem": "2025 华为软挑要求将不同标签（Tag）的对象按 3 副本写入 $N$ 块环形磁盘，并实时响应每时间片的海量读请求。磁头支持 `Pass`（耗 1 令牌前移 1 格）、`Read`（首次 64 令牌，连续读递减至 16 令牌）和 `Jump`（耗满整片令牌直接跳转）。如何设计写入分区与读请求调度框架以最大化有效得分？",
+      "triggers": [
+        {
+          "stemClause": "连续 Read 消耗递减至 16 令牌，Jump 耗满整片令牌",
+          "knowledgePoint": "空间局部性与磁头吞吐权衡",
+          "why": "连续读取单格成本只有首次读取的四分之一，因此同标签对象的物理连续聚簇是高分根本。",
+          "locator": {
+            "corpusId": "corpus-0085",
+            "sourceKind": "word_textbook",
+            "docFile": "华为软件精英挑战赛赛制与工程优化核心算法",
+            "paraIndex": 4,
+            "chapter": "华为软挑",
+            "section": "四、本地历年真题与方案目录",
+            "subHeading": "",
+            "page": "段 4",
+            "searchPrefix": "- `2025_对象存储与磁盘调度/官方任务书与初赛代码"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "title": "第一步：按 Tag 热度做磁盘分区规划",
+          "citations": [
+            {
+              "corpusId": "corpus-0084",
+              "sourceKind": "word_textbook",
+              "docFile": "华为软件精英挑战赛赛制与工程优化核心算法",
+              "paraIndex": 3,
+              "chapter": "华为软挑",
+              "section": "三、必备工程算法与调优技术栈",
+              "subHeading": "",
+              "page": "段 3",
+              "searchPrefix": "| 知识模块 | 核心算法与数据结构 | 在历届赛题中的",
+              "fullText": "| 知识模块 | 核心算法与数据结构 | 在历届赛题中的典型应用 |\n| :--- | :--- | :--- |\n| 路径规划与防碰撞 | BFS、Dijkstra、A 星搜索、时空 A 星、冲突搜索 CBS、死锁检测与让路优先级 | 2023 与 2024 年多机器人协同搬运避碰 |\n| 任务分配与匹配 | 贪心估价函数、匈牙利算法、最小费用最大流、动态重分配、滚动时域优化 | 机器人接单、泊位与船只匹配、请求分派 |\n| 存储与调度优化 | 分离空闲链表、热点冷热分层、磁头电梯扫描、对象生命周期预测、请求批量合并 | 2025 年对象存储块分配、垃圾回收与读取调度 |\n| 启发式搜索与元启发式 | 模拟退火、禁忌搜索、大邻域搜索 LNS、束搜索 Beam Search、遗传微调 | 离线排班、全局资源布局与局部解迭代提升 |\n| 工程提速与调参 | 位运算压缩状态、缓存友好数组替代散列表、O3 与 SIMD 选项、多进程离线自动调参脚本 | 在严格时间预算内将迭代轮次提升数倍 |",
+              "quote": "| 知识模块 | 核心算法与数据结构 | 在历届赛题中的典型应用 |\n| :--- | :--- | :--- |\n| 路径规划与防碰撞 | BFS、Dijks"
+            }
+          ],
+          "teacherWalkthrough": "根据全局预处理给出的各时间段各 Tag 读写频次矩阵，为每个 Tag 在不同磁盘分配专属连续扇区段，并将 3 个副本尽量分散到不同磁盘以并行承接读请求。",
+          "marginNote": "主副本按标签热区连续放，备副本错峰分布防止单盘拥塞。"
+        },
+        {
+          "kind": "derivation",
+          "title": "第二步：磁头前瞻扫描与 Pass/Read/Jump 决策",
+          "citations": [
+            {
+              "corpusId": "corpus-0083",
+              "sourceKind": "word_textbook",
+              "docFile": "华为软件精英挑战赛赛制与工程优化核心算法",
+              "paraIndex": 2,
+              "chapter": "华为软挑",
+              "section": "二、常见赛题结构与评测方式",
+              "subHeading": "",
+              "page": "段 2",
+              "searchPrefix": "1. **标准输入输出实时交互**：官方判题器按时间帧逐",
+              "fullText": "1. **标准输入输出实时交互**：官方判题器按时间帧逐帧向选手程序标准输入发送环境状态，选手程序在规定毫秒内计算完毕并向标准输出打印控制指令，超时或格式错误立即判负。\n2. **多阶段递进加难**：初赛通常给出较规整的参数与单一目标；复赛与决赛通常会增加动态扰动、硬件资源约束、对手对抗或更严格的延迟限制，要求初赛阶段就搭好易于扩展的 C++ 工程框架。\n3. **开发语言建议**：强烈优先使用 C++17 或 C++20 编写，确保在几百毫秒甚至几毫秒每帧的实时交互预算内留足搜索、重规划与局部优化算力；同时可编写 Python 自动化脚本批量跑分、绘制分帧得分曲线与执行超参数网格搜索。",
+              "quote": "标准输入输出实时交互"
+            }
+          ],
+          "teacherWalkthrough": "当下一待读块距当前磁头很近且保持连续 `Read` 比先 `Pass` 再重新 64 令牌冷启动更省令牌时，宁可空读若干无效格也要保住低令牌连续读状态；若目标块距离超过阈值导致 `Pass` 总令牌超过单片上限，直接果断 `Jump` 对齐热区起点。",
+          "marginNote": "核心公式：比较「空读保连击代价」与「Pass + 冷启动 64 代价」。"
+        },
+        {
+          "kind": "ppt_priority",
+          "title": "第三步：超时丢弃与离线回测闭环",
+          "citations": [
+            {
+              "corpusId": "corpus-0086",
+              "sourceKind": "word_textbook",
+              "docFile": "华为软件精英挑战赛赛制与工程优化核心算法",
+              "paraIndex": 5,
+              "chapter": "华为软挑",
+              "section": "五、刷题与赛前训练方法",
+              "subHeading": "",
+              "page": "段 5",
+              "searchPrefix": "1. 赛前阅读 2025 年任务书 PDF 与 2024",
+              "fullText": "1. 赛前阅读 2025 年任务书 PDF 与 2024 年设计文档，亲手运行并剖析一套完整的 C++ 交互调度工程，熟悉本地判题器对接、日志重定向与离线批量测分流程。\n2. 日常可通过 AtCoder Heuristic Contest 简称 AHC 保持手感，网址为 `https://atcoder.jp/contests/archive?ratedType=2`。AHC 的题风与华为软件精英挑战赛高度相似，均为 NP 难最优化问题按实时得分打榜。",
+              "quote": "亲手运行并剖析一套完整的"
+            }
+          ],
+          "teacherWalkthrough": "对已临近超时（价值衰减至极低）的请求及时主动放弃，把有限磁头令牌留给高价值未衰减请求；配合官方判题器脚本批量扫描分区比例和空读阈值。",
+          "marginNote": "每时间片结束务必刷新标准输出缓冲区。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "ann-ch5-1-1",
+          "sourceTag": "2025 软挑核心",
+          "locationLabel": "华为软挑指南 · 段 4",
+          "corpusId": "corpus-0085",
+          "searchPrefix": "2025_对象存储与磁盘调度",
+          "note": "写入端靠同 Tag 连续分区造局部性，读取端靠保连击阈值与超时止损提吞吐。"
+        }
+      ],
+      "examReadyAnswer": "写入端依据各 Tag 读写潮汐规划专属连续区并分散 3 副本负载均衡；读取端通过比较「空读维持低令牌连击」与「Pass 加冷启动」代价决策动作，远距直接 Jump，并主动裁剪临近超时的低收益请求。",
+      "closingRecap": {
+        "oneSentenceCore": "写时聚簇造连续性、读时保连击降令牌、定时剪枝防超时。",
+        "keyConditions": "单帧严守时间片预算并及时 `flush`。",
+        "whyTriggered": "题干给出连续 Read 递减代价与 3 副本标签存储特征。"
+      }
+    },
+    {
+      "id": "prob-ch5-2",
+      "chapterId": "ch5",
+      "sourceBadge": "华为软挑 2024 · 多智能体寻路",
+      "type": "mcq",
+      "typeLabel": "单选题",
+      "pptRef": "",
+      "title": "多机器人网格时空寻路中的边冲突与顶点冲突防撞规则",
+      "stem": "在 2024 华为软挑智能港口多机器人网格调度中，维护时空预约表 `occupied[t][x][y]` 规划第 $k$ 台机器人路径时，要彻底杜绝机器人相撞，除检查目标格 `(t+1, nx, ny)` 未被占用外，还必须检查哪项条件？",
+      "correctOption": "A",
+      "triggers": [
+        {
+          "stemClause": "多机器人网格时空预约表防撞",
+          "knowledgePoint": "顶点冲突与对穿边冲突",
+          "why": "网格图多智能体路径规划 MAPF 包含顶点冲突和相邻两格互换位置的边对穿冲突两类。",
+          "locator": {
+            "corpusId": "corpus-0084",
+            "sourceKind": "word_textbook",
+            "docFile": "华为软件精英挑战赛赛制与工程优化核心算法",
+            "paraIndex": 3,
+            "chapter": "华为软挑",
+            "section": "三、必备工程算法与调优技术栈",
+            "subHeading": "",
+            "page": "段 3",
+            "searchPrefix": "| 知识模块 | 核心算法与数据结构 | 在历届赛题中的"
+          }
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "optionText": "检查不存在其他机器人在时刻 `t` 位于 `(nx, ny)` 且在时刻 `t+1` 移动到当前格 `(x, y)`（防对穿交换冲突）",
+          "isCorrect": true,
+          "kind": "textbook",
+          "citations": [
+            {
+              "corpusId": "corpus-0084",
+              "sourceKind": "word_textbook",
+              "docFile": "华为软件精英挑战赛赛制与工程优化核心算法",
+              "paraIndex": 3,
+              "chapter": "华为软挑",
+              "section": "三、必备工程算法与调优技术栈",
+              "subHeading": "",
+              "page": "段 3",
+              "searchPrefix": "| 知识模块 | 核心算法与数据结构 | 在历届赛题中的",
+              "fullText": "| 知识模块 | 核心算法与数据结构 | 在历届赛题中的典型应用 |\n| :--- | :--- | :--- |\n| 路径规划与防碰撞 | BFS、Dijkstra、A 星搜索、时空 A 星、冲突搜索 CBS、死锁检测与让路优先级 | 2023 与 2024 年多机器人协同搬运避碰 |\n| 任务分配与匹配 | 贪心估价函数、匈牙利算法、最小费用最大流、动态重分配、滚动时域优化 | 机器人接单、泊位与船只匹配、请求分派 |\n| 存储与调度优化 | 分离空闲链表、热点冷热分层、磁头电梯扫描、对象生命周期预测、请求批量合并 | 2025 年对象存储块分配、垃圾回收与读取调度 |\n| 启发式搜索与元启发式 | 模拟退火、禁忌搜索、大邻域搜索 LNS、束搜索 Beam Search、遗传微调 | 离线排班、全局资源布局与局部解迭代提升 |\n| 工程提速与调参 | 位运算压缩状态、缓存友好数组替代散列表、O3 与 SIMD 选项、多进程离线自动调参脚本 | 在严格时间预算内将迭代轮次提升数倍 |",
+              "quote": "| 知识模块 | 核心算法与数据结构 | 在历届赛题中的典型应用 |\n| :--- | :--- | :--- |\n| 路径规划与防碰撞 | BFS、Dijks"
+            }
+          ],
+          "teacherWalkthrough": "仅查 `occupied[t+1][nx][ny]` 只能防顶点碰撞；若 A 从格 1 移到格 2 同时 B 从格 2 移到格 1，两者目标格互不重叠但在边上迎面相撞，必须额外禁止对穿交换。",
+          "marginNote": "时空预约表必查两项：顶点冲突 + 边对穿冲突。",
+          "examReadyVerdict": "正确：避免相向对穿死锁与碰撞。"
+        },
+        {
+          "label": "B",
+          "optionText": "检查 `(nx, ny)` 在整个比赛 15000 帧内从未被任何机器人经过",
+          "isCorrect": false,
+          "kind": "derivation",
+          "citations": [
+            {
+              "corpusId": "corpus-0084",
+              "sourceKind": "word_textbook",
+              "docFile": "华为软件精英挑战赛赛制与工程优化核心算法",
+              "paraIndex": 3,
+              "chapter": "华为软挑",
+              "section": "三、必备工程算法与调优技术栈",
+              "subHeading": "",
+              "page": "段 3",
+              "searchPrefix": "| 知识模块 | 核心算法与数据结构 | 在历届赛题中的",
+              "fullText": "| 知识模块 | 核心算法与数据结构 | 在历届赛题中的典型应用 |\n| :--- | :--- | :--- |\n| 路径规划与防碰撞 | BFS、Dijkstra、A 星搜索、时空 A 星、冲突搜索 CBS、死锁检测与让路优先级 | 2023 与 2024 年多机器人协同搬运避碰 |\n| 任务分配与匹配 | 贪心估价函数、匈牙利算法、最小费用最大流、动态重分配、滚动时域优化 | 机器人接单、泊位与船只匹配、请求分派 |\n| 存储与调度优化 | 分离空闲链表、热点冷热分层、磁头电梯扫描、对象生命周期预测、请求批量合并 | 2025 年对象存储块分配、垃圾回收与读取调度 |\n| 启发式搜索与元启发式 | 模拟退火、禁忌搜索、大邻域搜索 LNS、束搜索 Beam Search、遗传微调 | 离线排班、全局资源布局与局部解迭代提升 |\n| 工程提速与调参 | 位运算压缩状态、缓存友好数组替代散列表、O3 与 SIMD 选项、多进程离线自动调参脚本 | 在严格时间预算内将迭代轮次提升数倍 |",
+              "quote": "| 知识模块 | 核心算法与数据结构 | 在历届赛题中的典型应用 |\n| :--- | :--- | :--- |\n| 路径规划与防碰撞 | BFS、Dijks"
+            }
+          ],
+          "teacherWalkthrough": "静态永久封锁会导致通道彻底瘫痪，时空规划只需要在相邻时刻维度防撞。",
+          "marginNote": "预约表是三维 `(t, x, y)` 不是二维 `(x, y)`。",
+          "examReadyVerdict": "错误：过度封锁通道。"
+        },
+        {
+          "label": "C",
+          "optionText": "只允许机器人按编号顺序逐台出发，前一台到达终点后下一台再移动",
+          "isCorrect": false,
+          "kind": "derivation",
+          "citations": [
+            {
+              "corpusId": "corpus-0083",
+              "sourceKind": "word_textbook",
+              "docFile": "华为软件精英挑战赛赛制与工程优化核心算法",
+              "paraIndex": 2,
+              "chapter": "华为软挑",
+              "section": "二、常见赛题结构与评测方式",
+              "subHeading": "",
+              "page": "段 2",
+              "searchPrefix": "1. **标准输入输出实时交互**：官方判题器按时间帧逐",
+              "fullText": "1. **标准输入输出实时交互**：官方判题器按时间帧逐帧向选手程序标准输入发送环境状态，选手程序在规定毫秒内计算完毕并向标准输出打印控制指令，超时或格式错误立即判负。\n2. **多阶段递进加难**：初赛通常给出较规整的参数与单一目标；复赛与决赛通常会增加动态扰动、硬件资源约束、对手对抗或更严格的延迟限制，要求初赛阶段就搭好易于扩展的 C++ 工程框架。\n3. **开发语言建议**：强烈优先使用 C++17 或 C++20 编写，确保在几百毫秒甚至几毫秒每帧的实时交互预算内留足搜索、重规划与局部优化算力；同时可编写 Python 自动化脚本批量跑分、绘制分帧得分曲线与执行超参数网格搜索。",
+              "quote": "标准输入输出实时交互"
+            }
+          ],
+          "teacherWalkthrough": "串行出发会让 10 台机器人并行吞吐暴跌十倍。",
+          "marginNote": "多智能体并发移动是高分前提。",
+          "examReadyVerdict": "错误：吞吐过低。"
+        },
+        {
+          "label": "D",
+          "optionText": "仅在机器人携带货物时开启防撞检测，空载机器人忽略碰撞",
+          "isCorrect": false,
+          "kind": "derivation",
+          "citations": [
+            {
+              "corpusId": "corpus-0084",
+              "sourceKind": "word_textbook",
+              "docFile": "华为软件精英挑战赛赛制与工程优化核心算法",
+              "paraIndex": 3,
+              "chapter": "华为软挑",
+              "section": "三、必备工程算法与调优技术栈",
+              "subHeading": "",
+              "page": "段 3",
+              "searchPrefix": "| 知识模块 | 核心算法与数据结构 | 在历届赛题中的",
+              "fullText": "| 知识模块 | 核心算法与数据结构 | 在历届赛题中的典型应用 |\n| :--- | :--- | :--- |\n| 路径规划与防碰撞 | BFS、Dijkstra、A 星搜索、时空 A 星、冲突搜索 CBS、死锁检测与让路优先级 | 2023 与 2024 年多机器人协同搬运避碰 |\n| 任务分配与匹配 | 贪心估价函数、匈牙利算法、最小费用最大流、动态重分配、滚动时域优化 | 机器人接单、泊位与船只匹配、请求分派 |\n| 存储与调度优化 | 分离空闲链表、热点冷热分层、磁头电梯扫描、对象生命周期预测、请求批量合并 | 2025 年对象存储块分配、垃圾回收与读取调度 |\n| 启发式搜索与元启发式 | 模拟退火、禁忌搜索、大邻域搜索 LNS、束搜索 Beam Search、遗传微调 | 离线排班、全局资源布局与局部解迭代提升 |\n| 工程提速与调参 | 位运算压缩状态、缓存友好数组替代散列表、O3 与 SIMD 选项、多进程离线自动调参脚本 | 在严格时间预算内将迭代轮次提升数倍 |",
+              "quote": "| 知识模块 | 核心算法与数据结构 | 在历届赛题中的典型应用 |\n| :--- | :--- | :--- |\n| 路径规划与防碰撞 | BFS、Dijks"
+            }
+          ],
+          "teacherWalkthrough": "无论空载还是满载相撞都会触发恢复停顿惩罚。",
+          "marginNote": "所有状态机器人均须参与冲突检测。",
+          "examReadyVerdict": "错误。"
+        }
+      ],
+      "steps": [],
+      "annotationBundle": [
+        {
+          "id": "ann-ch5-2-1",
+          "sourceTag": "MAPF 防撞",
+          "locationLabel": "华为软挑指南 · 段 3",
+          "corpusId": "corpus-0084",
+          "searchPrefix": "必备工程算法与调优技术栈",
+          "note": "时空 A* / CBS 预约表必须同时拦截顶点冲突与相邻对穿边冲突。"
+        }
+      ],
+      "examReadyAnswer": "选 **A**。多智能体网格寻路必须同时检查 `t+1` 顶点冲突和 `(x,y) <-> (nx,ny)` 边对穿交换冲突。",
+      "closingRecap": {
+        "oneSentenceCore": "网格多智能体防撞缺一不可：目标顶点不重叠、相邻节点不对穿。",
+        "keyConditions": "离散时间步一步一格。",
+        "whyTriggered": "题干考察时空预约表碰撞判定完整性。"
+      }
+    },
+    {
+      "id": "prob-ch6-1",
+      "chapterId": "ch6",
+      "sourceBadge": "NSCSCC · OS 与 CPU 赛道",
+      "type": "short_answer",
+      "typeLabel": "底层分析",
+      "pptRef": "",
+      "title": "RISC-V Sv39 写时复制 COW 缺页处理与 TLB 一致性排查",
+      "stem": "在操作系统设计赛中实现 `fork()` 的写时复制 COW 机制：父进程创建子进程时共享物理页并清除页表项 `PTE_W` 标志、置位自定义 `PTE_COW` 标志。若某次运行中子进程修改变量竟把父进程数据也覆盖了，且未触发任何 Store Page Fault，请定位两个最常见内核缺陷并给出修复步骤。",
+      "triggers": [
+        {
+          "stemClause": "清除 PTE_W 后写入未触发 Store Page Fault",
+          "knowledgePoint": "TLB 缓存一致性与物理页引用计数",
+          "why": "修改页表内存后未执行 `sfence.vma`，CPU 仍命中旧的可写 TLB 表项直接写入共享物理页。",
+          "locator": {
+            "corpusId": "corpus-0090",
+            "sourceKind": "word_textbook",
+            "docFile": "全国大学生计算机系统能力大赛四大赛道总览",
+            "paraIndex": 4,
+            "chapter": "系统能力大赛",
+            "section": "三、按目标方向选择单一赛道深耕",
+            "subHeading": "路线一：操作系统设计赛，适合偏底层内核与 Rust 或 C 方向",
+            "page": "段 4",
+            "searchPrefix": "1. 浏览 `01_操作系统设计赛_OS/官方赛题与历届"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "title": "第一步：排查 TLB 刷新缺失",
+          "citations": [
+            {
+              "corpusId": "corpus-0090",
+              "sourceKind": "word_textbook",
+              "docFile": "全国大学生计算机系统能力大赛四大赛道总览",
+              "paraIndex": 4,
+              "chapter": "系统能力大赛",
+              "section": "三、按目标方向选择单一赛道深耕",
+              "subHeading": "路线一：操作系统设计赛，适合偏底层内核与 Rust 或 C 方向",
+              "page": "段 4",
+              "searchPrefix": "1. 浏览 `01_操作系统设计赛_OS/官方赛题与历届",
+              "fullText": "1. 浏览 `01_操作系统设计赛_OS/官方赛题与历届获奖信息_oscomp/` 中的 2025 与 2026 官方说明文档、获奖内核仓库清单与往届参考信息。\n2. 跟着清华 `rCore-Tutorial-Book` 或 `oscomp/starry-next` 教程，用 4 至 6 周完成最小 RISC-V 内核的分页、进程调度、文件系统与常用系统调用。\n3. 拉取官方测试套件 `https://github.com/oscomp/testsuits-for-oskernel`，在本地 QEMU 环境下逐项打通基础系统调用、BusyBox、Lua 与 LTP 测例。",
+              "quote": "01_操作系统设计赛_OS"
+            }
+          ],
+          "teacherWalkthrough": "RISC-V 修改父进程页表项清除 `PTE_W` 位后，硬件 TLB 中仍缓存着旧的 `W=1` 映射。若未立即执行 `sfence.vma` 指令（多核下还需发 IPI 通知其他核刷新），写入将直接绕过页表检查覆盖共享页。",
+          "marginNote": "任何降低权限或解除映射的页表修改后必须 `sfence.vma`。"
+        },
+        {
+          "kind": "ppt_priority",
+          "title": "第二步：排查缺页处理与引用计数细节",
+          "citations": [
+            {
+              "corpusId": "corpus-0088",
+              "sourceKind": "word_textbook",
+              "docFile": "全国大学生计算机系统能力大赛四大赛道总览",
+              "paraIndex": 2,
+              "chapter": "系统能力大赛",
+              "section": "二、四大赛道技术栈与本地资料对照",
+              "subHeading": "",
+              "page": "段 2",
+              "searchPrefix": "| 赛道名称 | 核心编程语言与工具 | 官方评测核心指",
+              "fullText": "| 赛道名称 | 核心编程语言与工具 | 官方评测核心指标 | 建议前修课程与入门实验 | 本地资料目录 |\n| :--- | :--- | :--- | :--- | :--- |\n| 操作系统设计赛 OS | Rust 或 C、RISC-V 与 LoongArch 汇编、QEMU | 内核实现赛道跑通官方 Linux 系统调用测例与 BusyBox、Lua、Libc-test 等测试套件；功能挑战赛道完成指定系统扩展课题 | 清华 rCore-Tutorial-Book v3、MIT 6.S081 xv6、开源操作系统训练营 | `01_操作系统设计赛_OS/` |\n| 编译系统设计赛 Compiler | C++、Rust 或 Java、Flex 与 Bison 或手写递归下降、RISC-V 或 ARM 汇编 | 将 SysY2022 语言源码编译为目标架构汇编，通过全部功能测例并比拼性能测例运行耗时 | 北大编译实践文档 `pku-minic`、LLVM IR 与 SSA 优化原理 | `02_编译系统设计赛_Compiler/` |\n| 数据库管理系统设计赛 DB | C++17、CMake、Flex 与 Bison、GoogleTest | 基于官方框架实现存储引擎、B+ 树索引、查询优化器、MVCC 并发控制与故障恢复，通过功能测例及 TPC-C 吞吐性能测试 | CMU 15-445 BusTub、中国人民大学 Rucbase 实验或 OceanBase MiniOB | `03_数据库管理系统设计赛_DB/` |\n| CPU 设计赛 龙芯杯 | Verilog、SystemVerilog 或 Chisel、Vivado、Verilator | 实现龙芯架构 LA32R 处理器核，通过指令功能验证、系统启动测试并比拼性能基准 IPC 与主频 | 一生一芯计划、南大 PA、龙芯杯官方 Wiki 与教材《CPU 设计实战》 | `04_CPU设计赛_龙芯杯/` |",
+              "quote": "| 赛道名称 | 核心编程语言与工具 | 官方评测核心指标 | 建议前修课程与入门实验 | 本地资料目录 |\n| :--- | :--- | :--- | :-"
+            }
+          ],
+          "teacherWalkthrough": "第二处常见缺陷是原页本来就只读或物理帧引用计数 `refcnt` 未在 `fork` 时原子加 1；在 `Store Page Fault (scause=15)` 中若 `refcnt == 1` 可直接恢复 `PTE_W` 清除 `PTE_COW` 避免无谓拷贝，若 `refcnt > 1` 则分配新页拷贝 4KB、递减旧页 `refcnt`、更新 PTE 并再次执行 `sfence.vma`。",
+          "marginNote": "注意用原子操作或帧分配器自旋锁保护 `refcnt`，防止多核并发释放。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "ann-ch6-1-1",
+          "sourceTag": "OS 内核易错点",
+          "locationLabel": "系统能力指南 · 段 4",
+          "corpusId": "corpus-0090",
+          "searchPrefix": "01_操作系统设计赛_OS",
+          "note": "COW 清除 PTE_W 与重映射新页后都必须调用 sfence.vma 刷新 TLB，并锁保护物理帧引用计数。"
+        }
+      ],
+      "examReadyAnswer": "首要缺陷为清除父进程 `PTE_W` 后未执行 `sfence.vma` 刷新 TLB（多核缺 IPI shootdown），导致旧可写表项命中；次要缺陷为未在 `fork` 时递增物理页引用计数或在修改页表时误改了错误的页表项等级。修复：降权后立刻 `sfence.vma`，并在 `scause=15` 缺页处理中依据 `refcnt` 拷贝新页再刷新 TLB。",
+      "closingRecap": {
+        "oneSentenceCore": "页表改内存不等于 TLB 生效，降权与重映射后必须显式 `sfence.vma`。",
+        "keyConditions": "多核环境需配合核间中断同步刷新 TLB。",
+        "whyTriggered": "清除写位却未触发写缺页异常。"
+      }
+    },
+    {
+      "id": "prob-ch6-2",
+      "chapterId": "ch6",
+      "sourceBadge": "NSCSCC · 编译与数据库赛道",
+      "type": "mcq",
+      "typeLabel": "单选题",
+      "pptRef": "",
+      "title": "SysY 编译器强度削弱：有符号整数除以 2 的幂为何不能直接算术右移",
+      "stem": "在 SysY 编译系统设计赛后端优化中，对 32 位有符号整数 `int x` 执行 `x / 4` 时，下列关于算术右移 `x >> 2` 的说法哪项正确？",
+      "correctOption": "B",
+      "triggers": [
+        {
+          "stemClause": "32 位有符号整数 x / 4 与算术右移 x >> 2",
+          "knowledgePoint": "向零截断 vs 向下取整",
+          "why": "C/SysY 整数除法向零截断，而补码算术右移向负无穷向下取整，负数不能整除时差 1。",
+          "locator": {
+            "corpusId": "corpus-0091",
+            "sourceKind": "word_textbook",
+            "docFile": "全国大学生计算机系统能力大赛四大赛道总览",
+            "paraIndex": 5,
+            "chapter": "系统能力大赛",
+            "section": "三、按目标方向选择单一赛道深耕",
+            "subHeading": "路线二：编译系统设计赛，适合算法功底扎实、擅长图论与优化的同学",
+            "page": "段 5",
+            "searchPrefix": "1. 阅读 `02_编译系统设计赛_Compiler/`"
+          }
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "optionText": "对所有 32 位有符号整数，`(x >> 2)` 与 `x / 4` 结果完全一致，可直接替换",
+          "isCorrect": false,
+          "kind": "derivation",
+          "citations": [
+            {
+              "corpusId": "corpus-0091",
+              "sourceKind": "word_textbook",
+              "docFile": "全国大学生计算机系统能力大赛四大赛道总览",
+              "paraIndex": 5,
+              "chapter": "系统能力大赛",
+              "section": "三、按目标方向选择单一赛道深耕",
+              "subHeading": "路线二：编译系统设计赛，适合算法功底扎实、擅长图论与优化的同学",
+              "page": "段 5",
+              "searchPrefix": "1. 阅读 `02_编译系统设计赛_Compiler/`",
+              "fullText": "1. 阅读 `02_编译系统设计赛_Compiler/` 中的优秀获奖编译器说明，第一步跟着北京大学 `pku-minic` 在线教程从零写通最小 SysY 到 RISC-V 编译器前端与基础后端。\n2. 直接使用本地目录 `02_编译系统设计赛_Compiler/SysY公开测例_pku-minic/` 中的功能与性能测试集建立自动化回归测试脚本。\n3. 进阶实现静态单赋值形式 SSA、Mem2Reg、死代码消除、常量传播、循环不变代码外提、公共子表达式消除以及图着色寄存器分配。",
+              "quote": "02_编译系统设计赛_Compiler"
+            }
+          ],
+          "teacherWalkthrough": "取 `x = -1`：`(-1) / 4 == 0`，而补码算术右移 `(-1) >> 2 == -1`，结果错误。",
+          "marginNote": "反例 `x = -1` 秒杀错误优化。",
+          "examReadyVerdict": "错误：负数非整除场景结果偏差 1。"
+        },
+        {
+          "label": "B",
+          "optionText": "当 $x < 0$ 且不被 4 整除时，算术右移会向下取整少 1，须加上偏置 `(x + ((x >> 31) & 3)) >> 2` 后再右移",
+          "isCorrect": true,
+          "kind": "textbook",
+          "citations": [
+            {
+              "corpusId": "corpus-0091",
+              "sourceKind": "word_textbook",
+              "docFile": "全国大学生计算机系统能力大赛四大赛道总览",
+              "paraIndex": 5,
+              "chapter": "系统能力大赛",
+              "section": "三、按目标方向选择单一赛道深耕",
+              "subHeading": "路线二：编译系统设计赛，适合算法功底扎实、擅长图论与优化的同学",
+              "page": "段 5",
+              "searchPrefix": "1. 阅读 `02_编译系统设计赛_Compiler/`",
+              "fullText": "1. 阅读 `02_编译系统设计赛_Compiler/` 中的优秀获奖编译器说明，第一步跟着北京大学 `pku-minic` 在线教程从零写通最小 SysY 到 RISC-V 编译器前端与基础后端。\n2. 直接使用本地目录 `02_编译系统设计赛_Compiler/SysY公开测例_pku-minic/` 中的功能与性能测试集建立自动化回归测试脚本。\n3. 进阶实现静态单赋值形式 SSA、Mem2Reg、死代码消除、常量传播、循环不变代码外提、公共子表达式消除以及图着色寄存器分配。",
+              "quote": "02_编译系统设计赛_Compiler"
+            }
+          ],
+          "teacherWalkthrough": "当 `x >= 0` 时符号掩码 `x >> 31` 为 0，不加偏置；当 `x < 0` 时掩码全 1，`& (2^k - 1)` 加上偏置 $2^k - 1 = 3$，将向下取整精确修正为向零截断。",
+          "marginNote": "编译器后端除法转右移通用无分支公式：`(x + ((x >> 31) & ((1 << k) - 1))) >> k`。",
+          "examReadyVerdict": "正确：完全符合 C/SysY 向零截断语义且无分支。"
+        },
+        {
+          "label": "C",
+          "optionText": "改为逻辑右移 `(unsigned)x >> 2` 即可解决负数除法问题",
+          "isCorrect": false,
+          "kind": "derivation",
+          "citations": [
+            {
+              "corpusId": "corpus-0091",
+              "sourceKind": "word_textbook",
+              "docFile": "全国大学生计算机系统能力大赛四大赛道总览",
+              "paraIndex": 5,
+              "chapter": "系统能力大赛",
+              "section": "三、按目标方向选择单一赛道深耕",
+              "subHeading": "路线二：编译系统设计赛，适合算法功底扎实、擅长图论与优化的同学",
+              "page": "段 5",
+              "searchPrefix": "1. 阅读 `02_编译系统设计赛_Compiler/`",
+              "fullText": "1. 阅读 `02_编译系统设计赛_Compiler/` 中的优秀获奖编译器说明，第一步跟着北京大学 `pku-minic` 在线教程从零写通最小 SysY 到 RISC-V 编译器前端与基础后端。\n2. 直接使用本地目录 `02_编译系统设计赛_Compiler/SysY公开测例_pku-minic/` 中的功能与性能测试集建立自动化回归测试脚本。\n3. 进阶实现静态单赋值形式 SSA、Mem2Reg、死代码消除、常量传播、循环不变代码外提、公共子表达式消除以及图着色寄存器分配。",
+              "quote": "02_编译系统设计赛_Compiler"
+            }
+          ],
+          "teacherWalkthrough": "逻辑右移会把负数最高位补 0，变成巨大的正数。",
+          "marginNote": "无符号右移彻底破坏符号位。",
+          "examReadyVerdict": "错误。"
+        },
+        {
+          "label": "D",
+          "optionText": "只要 `x` 是偶数，算术右移就与向零截断结果不同",
+          "isCorrect": false,
+          "kind": "derivation",
+          "citations": [
+            {
+              "corpusId": "corpus-0091",
+              "sourceKind": "word_textbook",
+              "docFile": "全国大学生计算机系统能力大赛四大赛道总览",
+              "paraIndex": 5,
+              "chapter": "系统能力大赛",
+              "section": "三、按目标方向选择单一赛道深耕",
+              "subHeading": "路线二：编译系统设计赛，适合算法功底扎实、擅长图论与优化的同学",
+              "page": "段 5",
+              "searchPrefix": "1. 阅读 `02_编译系统设计赛_Compiler/`",
+              "fullText": "1. 阅读 `02_编译系统设计赛_Compiler/` 中的优秀获奖编译器说明，第一步跟着北京大学 `pku-minic` 在线教程从零写通最小 SysY 到 RISC-V 编译器前端与基础后端。\n2. 直接使用本地目录 `02_编译系统设计赛_Compiler/SysY公开测例_pku-minic/` 中的功能与性能测试集建立自动化回归测试脚本。\n3. 进阶实现静态单赋值形式 SSA、Mem2Reg、死代码消除、常量传播、循环不变代码外提、公共子表达式消除以及图着色寄存器分配。",
+              "quote": "02_编译系统设计赛_Compiler"
+            }
+          ],
+          "teacherWalkthrough": "当 $x$ 能被 4 整除时（如 `-8`），`(-8)/4 == -2` 与 `(-8)>>2 == -2` 恰好相等。",
+          "marginNote": "仅当负数余数非零时有差 1 偏移。",
+          "examReadyVerdict": "错误。"
+        }
+      ],
+      "steps": [],
+      "annotationBundle": [
+        {
+          "id": "ann-ch6-2-1",
+          "sourceTag": "编译器后端陷阱",
+          "locationLabel": "系统能力指南 · 段 5",
+          "corpusId": "corpus-0091",
+          "searchPrefix": "02_编译系统设计赛_Compiler",
+          "note": "有符号整数除以 2^k 必须先对负数加偏置 2^k - 1 再算术右移。"
+        }
+      ],
+      "examReadyAnswer": "选 **B**。SysY/C 整数除法向零截断，补码算术右移向下取整，负数需先加偏置 `(x >> 31) & (2^k - 1)` 再右移 $k$ 位。",
+      "closingRecap": {
+        "oneSentenceCore": "负数补码右移向负无穷取整，加偏置 2^k - 1 即可无分支还原向零除法。",
+        "keyConditions": "有符号补码表示、除数为 $2^k$。",
+        "whyTriggered": "编译器强度削弱把有符号除法改为移位。"
+      }
+    },
+    {
+      "id": "prob-ch7-1",
+      "chapterId": "ch7",
+      "sourceBadge": "PAC 并行计算 · Roofline 与访存",
+      "type": "calculation",
+      "typeLabel": "性能计算",
+      "pptRef": "",
+      "title": "Roofline 模型计算强度分析与伪共享 False Sharing 消除",
+      "stem": "某双路服务器双精度理论峰值算力为 $2000\\ \\mathrm{GFLOP/s}$，内存实测带宽为 $200\\ \\mathrm{GB/s}$。一个科学计算核心内核每处理 1 个网格点需读取 4 个 `double`、写回 1 个 `double`，共执行 16 次双精度浮点运算。请计算该内核的算术强度（FLOP/Byte）、判断其处于访存受限还是算力受限区，并给出性能上限及打破瓶颈的优化手段。",
+      "triggers": [
+        {
+          "stemClause": "峰值 2000 GFLOP/s、带宽 200 GB/s、读 4 写 1 double 共 16 FLOP",
+          "knowledgePoint": "Roofline 拐点与算术强度",
+          "why": "将内核算术强度与机器脊点（峰值算力 / 峰值带宽）比较即可确定瓶颈位置。",
+          "locator": {
+            "corpusId": "corpus-0097",
+            "sourceKind": "word_textbook",
+            "docFile": "全国并行应用挑战赛 PAC 优化技术栈指南",
+            "paraIndex": 4,
+            "chapter": "并行计算PAC",
+            "section": "二、高性能并行优化核心技术体系",
+            "subHeading": "2. 访存模式与局部性优化",
+            "page": "段 4",
+            "searchPrefix": "- 将结构体数组 AoS 改写为数组结构体 SoA，使连"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "title": "第一步：计算机器脊点与内核算术强度",
+          "citations": [
+            {
+              "corpusId": "corpus-0097",
+              "sourceKind": "word_textbook",
+              "docFile": "全国并行应用挑战赛 PAC 优化技术栈指南",
+              "paraIndex": 4,
+              "chapter": "并行计算PAC",
+              "section": "二、高性能并行优化核心技术体系",
+              "subHeading": "2. 访存模式与局部性优化",
+              "page": "段 4",
+              "searchPrefix": "- 将结构体数组 AoS 改写为数组结构体 SoA，使连",
+              "fullText": "- 将结构体数组 AoS 改写为数组结构体 SoA，使连续循环访问连续内存地址，提高 L1 与 L2 缓存命中率并消除伪共享。\n- 对矩阵乘、Stencil 网格迭代等密集算子实施循环分块 Tiling 与循环展开 Unrolling，配合硬件预取提升有效内存带宽利用率。\n- 注意 NUMA 节点绑定与内存首次触碰策略，避免跨路远程内存访问拖慢多核扩展性。",
+              "quote": "将结构体数组 AoS 改写为数组结构体 SoA"
+            }
+          ],
+          "teacherWalkthrough": "机器脊点 $I_{\\text{ridge}} = 2000 / 200 = 10\\ \\mathrm{FLOP/Byte}$。内核每点访存量（不计写分配额外读）：$(4 + 1) \\times 8 = 40\\ \\mathrm{Bytes}$；算术强度 $I = 16 / 40 = 0.4\\ \\mathrm{FLOP/Byte}$。",
+          "marginNote": "注意 Write-Allocate 机制下实际写 1 个 double 常伴随 1 次缓存行读，真实流量可达 48 Bytes。"
+        },
+        {
+          "kind": "ppt_priority",
+          "title": "第二步：判定受限区与突破手段",
+          "citations": [
+            {
+              "corpusId": "corpus-0095",
+              "sourceKind": "word_textbook",
+              "docFile": "全国并行应用挑战赛 PAC 优化技术栈指南",
+              "paraIndex": 2,
+              "chapter": "并行计算PAC",
+              "section": "二、高性能并行优化核心技术体系",
+              "subHeading": "",
+              "page": "段 2",
+              "searchPrefix": "参加 PAC 优化赛道以及同等难度的超算竞赛 ASC、I",
+              "fullText": "参加 PAC 优化赛道以及同等难度的超算竞赛 ASC、IPCC，通常需要系统掌握自顶向下的五层优化方法：",
+              "quote": "自顶向下的五层优化"
+            }
+          ],
+          "teacherWalkthrough": "因 $0.4 \\ll 10$，该内核深度处于**访存带宽受限区**，最高性能被内存带宽锁死在 $P_{\\max} = 200 \\times 0.4 = 80\\ \\mathrm{GFLOP/s}$（仅占理论算力的 4%）。突破手段：采用时间/空间分块（Cache Tiling）提升数据复用率降低主存流量、AoS 转 SoA 消除无效字段加载、对只写输出流使用非临时存储指令 `_mm512_stream_pd` 避免 Write-Allocate。",
+          "marginNote": "在访存墙下盲目展开算术指令毫无意义，必须先提数据复用。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "ann-ch7-1-1",
+          "sourceTag": "PAC 性能模型",
+          "locationLabel": "PAC 指南 · 段 4",
+          "corpusId": "corpus-0097",
+          "searchPrefix": "AoS 改写为数组结构体 SoA",
+          "note": "Roofline 判定：I < 峰值算力/带宽 即访存受限，优化重点在分块复用与 SoA 布局。"
+        }
+      ],
+      "examReadyAnswer": "机器脊点 $10\\ \\mathrm{FLOP/Byte}$，内核算术强度 $I = 16 / (5 \\times 8) = 0.4\\ \\mathrm{FLOP/Byte} < 10$，处于**访存受限区**，性能上限仅 $80\\ \\mathrm{GFLOP/s}$。优化须通过 Cache Tiling 分块复用、SoA 内存重排与非临时写指令降低主存访问量。",
+      "closingRecap": {
+        "oneSentenceCore": "先算 FLOP/Byte 对照 Roofline 脊点，确定打访存墙还是打计算墙。",
+        "keyConditions": "1 个 `double` 占 8 字节，注意写分配带来的隐性读流量。",
+        "whyTriggered": "题干给出硬件峰值算力、带宽与单点访存运算比。"
+      }
+    },
+    {
+      "id": "prob-ch7-2",
+      "chapterId": "ch7",
+      "sourceBadge": "PAC 并行计算 · OpenMP 陷阱",
+      "type": "mcq",
+      "typeLabel": "单选题",
+      "pptRef": "",
+      "title": "OpenMP 多线程归约数组伪共享 False Sharing 导致负加速比排查",
+      "stem": "一段 64 核 OpenMP 并行程序为避免锁竞争，定义 `double sum[64] = {0};` 让第 `tid` 号线程在百万次内层循环中反复执行 `sum[tid] += val;`。实测 64 核运行反而比单核慢 6 倍，最根本的原因与最简洁修复方式是什么？",
+      "correctOption": "D",
+      "triggers": [
+        {
+          "stemClause": "double sum[64] 各线程频繁写 sum[tid] 导致多核更慢",
+          "knowledgePoint": "64 字节缓存行伪共享",
+          "why": "8 个相邻 `double` 落在同一条 64 字节缓存行内，多核并发写引发 MESI 缓存一致性风暴。",
+          "locator": {
+            "corpusId": "corpus-0097",
+            "sourceKind": "word_textbook",
+            "docFile": "全国并行应用挑战赛 PAC 优化技术栈指南",
+            "paraIndex": 4,
+            "chapter": "并行计算PAC",
+            "section": "二、高性能并行优化核心技术体系",
+            "subHeading": "2. 访存模式与局部性优化",
+            "page": "段 4",
+            "searchPrefix": "- 将结构体数组 AoS 改写为数组结构体 SoA，使连"
+          }
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "optionText": "编译器未开启 `-O3`，只要加上 `-O3` 即可彻底消除多核变慢",
+          "isCorrect": false,
+          "kind": "derivation",
+          "citations": [
+            {
+              "corpusId": "corpus-0097",
+              "sourceKind": "word_textbook",
+              "docFile": "全国并行应用挑战赛 PAC 优化技术栈指南",
+              "paraIndex": 4,
+              "chapter": "并行计算PAC",
+              "section": "二、高性能并行优化核心技术体系",
+              "subHeading": "2. 访存模式与局部性优化",
+              "page": "段 4",
+              "searchPrefix": "- 将结构体数组 AoS 改写为数组结构体 SoA，使连",
+              "fullText": "- 将结构体数组 AoS 改写为数组结构体 SoA，使连续循环访问连续内存地址，提高 L1 与 L2 缓存命中率并消除伪共享。\n- 对矩阵乘、Stencil 网格迭代等密集算子实施循环分块 Tiling 与循环展开 Unrolling，配合硬件预取提升有效内存带宽利用率。\n- 注意 NUMA 节点绑定与内存首次触碰策略，避免跨路远程内存访问拖慢多核扩展性。",
+              "quote": "提高 L1 与 L2"
+            }
+          ],
+          "teacherWalkthrough": "即使开启 `-O3`，若未将累加值寄存器化或存在内存屏障，相邻槽位依然触发跨核缓存行乒乓。",
+          "marginNote": "伪共享是硬件缓存行粒度问题。",
+          "examReadyVerdict": "错误。"
+        },
+        {
+          "label": "B",
+          "optionText": "在 `sum[tid] += val;` 外层加上 `#pragma omp critical` 临界区锁",
+          "isCorrect": false,
+          "kind": "derivation",
+          "citations": [
+            {
+              "corpusId": "corpus-0099",
+              "sourceKind": "word_textbook",
+              "docFile": "全国并行应用挑战赛 PAC 优化技术栈指南",
+              "paraIndex": 6,
+              "chapter": "并行计算PAC",
+              "section": "二、高性能并行优化核心技术体系",
+              "subHeading": "4. 多核与多节点并行扩展",
+              "page": "段 6",
+              "searchPrefix": "- **共享内存并行 OpenMP 与 Pthread*",
+              "fullText": "- **共享内存并行 OpenMP 与 Pthread**：合理选择静态、动态或引导调度策略，控制线程创建销毁开销，对不规则负载使用任务窃取或手动负载均衡。\n- **分布式内存并行 MPI**：针对数百核心的集群节点，设计最小通信量的域分解策略，使用非阻塞通信 `MPI_Isend` 与 `MPI_Irecv` 实现计算与通信重叠。",
+              "quote": "OpenMP"
+            }
+          ],
+          "teacherWalkthrough": "在内层百万次循环加全局互斥锁会把并行彻底退化为串行加锁开销。",
+          "marginNote": "禁止在热内循环加全局锁。",
+          "examReadyVerdict": "错误：性能更差。"
+        },
+        {
+          "label": "C",
+          "optionText": "把 `double sum[64]` 改为 `float sum[64]` 减少内存占用",
+          "isCorrect": false,
+          "kind": "derivation",
+          "citations": [
+            {
+              "corpusId": "corpus-0097",
+              "sourceKind": "word_textbook",
+              "docFile": "全国并行应用挑战赛 PAC 优化技术栈指南",
+              "paraIndex": 4,
+              "chapter": "并行计算PAC",
+              "section": "二、高性能并行优化核心技术体系",
+              "subHeading": "2. 访存模式与局部性优化",
+              "page": "段 4",
+              "searchPrefix": "- 将结构体数组 AoS 改写为数组结构体 SoA，使连",
+              "fullText": "- 将结构体数组 AoS 改写为数组结构体 SoA，使连续循环访问连续内存地址，提高 L1 与 L2 缓存命中率并消除伪共享。\n- 对矩阵乘、Stencil 网格迭代等密集算子实施循环分块 Tiling 与循环展开 Unrolling，配合硬件预取提升有效内存带宽利用率。\n- 注意 NUMA 节点绑定与内存首次触碰策略，避免跨路远程内存访问拖慢多核扩展性。",
+              "quote": "提高 L1 与 L2"
+            }
+          ],
+          "teacherWalkthrough": "改成 4 字节 `float` 会让 16 个线程挤进同一条 64 字节缓存行，伪共享冲突加倍恶化！",
+          "marginNote": "元素越小，同缓存行撞车线程越多。",
+          "examReadyVerdict": "错误：反而恶化伪共享。"
+        },
+        {
+          "label": "D",
+          "optionText": "相邻线程写入同一条 64 字节缓存行引发伪共享；应改用线程私有栈变量局部累加或 `#pragma omp parallel for reduction(+:total)`（或按 64 字节对齐填充）",
+          "isCorrect": true,
+          "kind": "textbook",
+          "citations": [
+            {
+              "corpusId": "corpus-0097",
+              "sourceKind": "word_textbook",
+              "docFile": "全国并行应用挑战赛 PAC 优化技术栈指南",
+              "paraIndex": 4,
+              "chapter": "并行计算PAC",
+              "section": "二、高性能并行优化核心技术体系",
+              "subHeading": "2. 访存模式与局部性优化",
+              "page": "段 4",
+              "searchPrefix": "- 将结构体数组 AoS 改写为数组结构体 SoA，使连",
+              "fullText": "- 将结构体数组 AoS 改写为数组结构体 SoA，使连续循环访问连续内存地址，提高 L1 与 L2 缓存命中率并消除伪共享。\n- 对矩阵乘、Stencil 网格迭代等密集算子实施循环分块 Tiling 与循环展开 Unrolling，配合硬件预取提升有效内存带宽利用率。\n- 注意 NUMA 节点绑定与内存首次触碰策略，避免跨路远程内存访问拖慢多核扩展性。",
+              "quote": "提高 L1 与 L2"
+            }
+          ],
+          "teacherWalkthrough": "现代 x86/ARM 缓存行通常为 64 字节，相邻 8 个 `double` 共用一行，导致各核不断失效重传该缓存行。使用线程私有局部变量累加到循环结束后再汇总，或直接用 OpenMP `reduction` 子句即可彻底消除。",
+          "marginNote": "最优写法：`#pragma omp parallel for reduction(+:total)`。",
+          "examReadyVerdict": "正确：根治伪共享且零额外填充。"
+        }
+      ],
+      "steps": [],
+      "annotationBundle": [
+        {
+          "id": "ann-ch7-2-1",
+          "sourceTag": "多核并发陷阱",
+          "locationLabel": "PAC 指南 · 段 4",
+          "corpusId": "corpus-0097",
+          "searchPrefix": "L1 与 L2",
+          "note": "杜绝多线程频繁写相邻数组元素；用局部变量累加或 OpenMP reduction 根治伪共享。"
+        }
+      ],
+      "examReadyAnswer": "选 **D**。8 个相邻 `double` 共享同一条 64 字节缓存行，引发 MESI 缓存行乒乓（伪共享）；改用线程私有标量累加或 `reduction(+:total)` 即可彻底解决。",
+      "closingRecap": {
+        "oneSentenceCore": "多核写相邻数组触发 64B 缓存行乒乓，用私有局部变量或 reduction 彻底消除。",
+        "keyConditions": "Cache Line = 64 字节。",
+        "whyTriggered": "无锁写独立数组下标却出现多核负加速。"
+      }
+    },
+    {
+      "id": "prob-ch8-1",
+      "chapterId": "ch8",
+      "sourceBadge": "CISCN / 强网杯 · Pwn 精讲",
+      "type": "short_answer",
+      "typeLabel": "漏洞利用",
+      "pptRef": "",
+      "title": "x86-64 开启 NX 与 ASLR 时的两阶段 ret2libc ROP 链构造",
+      "stem": "某 64 位 ELF 程序开启 NX（栈不可执行）与系统 ASLR，未开启 PIE 和 Canary，存在栈缓冲区溢出。请写出两阶段 `ret2libc` 获取 Shell 的完整 payload 结构，并说明为什么调用 `system` 前常需要补一个单独的 `ret` 指令地址。",
+      "triggers": [
+        {
+          "stemClause": "开启 NX 与 ASLR、未开 PIE 和 Canary",
+          "knowledgePoint": "ret2libc 地址泄露与栈对齐",
+          "why": "无 PIE 时程序自身 PLT/GOT 与 `pop rdi; ret` 地址固定，可先泄露 GOT 表真实 libc 地址再二次溢出。",
+          "locator": {
+            "corpusId": "corpus-0106",
+            "sourceKind": "word_textbook",
+            "docFile": "CISCN 与广东省强网杯 CTF 编程训练路线",
+            "paraIndex": 4,
+            "chapter": "网安CTF",
+            "section": "二、CTF 竞赛与硬核编程能力的结合点",
+            "subHeading": "",
+            "page": "段 4",
+            "searchPrefix": "| 题型方向 | 编程与底层核心技能要求 | 常用编程语"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "title": "第一步：阶段一泄露 libc 基址并返回 main",
+          "citations": [
+            {
+              "corpusId": "corpus-0106",
+              "sourceKind": "word_textbook",
+              "docFile": "CISCN 与广东省强网杯 CTF 编程训练路线",
+              "paraIndex": 4,
+              "chapter": "网安CTF",
+              "section": "二、CTF 竞赛与硬核编程能力的结合点",
+              "subHeading": "",
+              "page": "段 4",
+              "searchPrefix": "| 题型方向 | 编程与底层核心技能要求 | 常用编程语",
+              "fullText": "| 题型方向 | 编程与底层核心技能要求 | 常用编程语言与主力工具 |\n| :--- | :--- | :--- |\n| Pwn 二进制漏洞利用 | 深入理解 x86-64 与 ARM 汇编、ELF 文件格式、Linux 堆内存管理 glibc malloc、栈溢出、ROP 链构造、内核与沙箱逃逸 | Python 加 `pwntools`、C 语言、GDB 配 `pwndbg`、IDA Pro 或 Ghidra |\n| Reverse 逆向工程 | 阅读反编译伪代码、还原自定义加密与虚拟机字节码、对抗花指令与混淆、Go 与 Rust 二进制逆向、符号执行自动求解 | C、Python、`angr`、`z3` 约束求解器、IDA Pro、Frida |\n| Crypto 现代密码学 | 数论与抽象代数编程实现、RSA 攻击、格基约减 LLL 与 Coppersmith 算法、椭圆曲线密码缺陷、流密码与分组密码差分分析 | Python、SageMath、`pycryptodome`、`gmpy2` |\n| Web 安全与代码分析 | 白盒阅读 PHP、Java、Python、Go 与 Node.js 源码，构造反序列化利用链、模板注入、原型链污染与认证绕过脚本 | Python `requests`、Java、PHP、Go、Burp Suite |\n| Misc 取证与协议分析 | 编写脚本解析恶意网络流量包 PCAP、内存镜像取证、隐藏隐写提取、工业控制或车联网 CAN 报文还原、AI 模型安全测试 | Python、`scapy`、`tshark`、Volatility、Wireshark |",
+              "quote": "题型方向"
+            }
+          ],
+          "teacherWalkthrough": "构造 `payload1 = padding + p64(pop_rdi) + p64(puts_got) + p64(puts_plt) + p64(main_addr)`。程序执行 `puts(puts@got)` 打印出运行期 `puts` 在 libc 中的真实地址，随后跳转回 `main` 获得第二次溢出机会。计算 `libc_base = leak_puts - libc.sym['puts']`。",
+          "marginNote": "接收 6 字节泄露地址用 `u64(io.recv(6).ljust(8, b'\\x00'))`。"
+        },
+        {
+          "kind": "ppt_priority",
+          "title": "第二步：阶段二对齐 RSP 调用 system(\"/bin/sh\")",
+          "citations": [
+            {
+              "corpusId": "corpus-0106",
+              "sourceKind": "word_textbook",
+              "docFile": "CISCN 与广东省强网杯 CTF 编程训练路线",
+              "paraIndex": 4,
+              "chapter": "网安CTF",
+              "section": "二、CTF 竞赛与硬核编程能力的结合点",
+              "subHeading": "",
+              "page": "段 4",
+              "searchPrefix": "| 题型方向 | 编程与底层核心技能要求 | 常用编程语",
+              "fullText": "| 题型方向 | 编程与底层核心技能要求 | 常用编程语言与主力工具 |\n| :--- | :--- | :--- |\n| Pwn 二进制漏洞利用 | 深入理解 x86-64 与 ARM 汇编、ELF 文件格式、Linux 堆内存管理 glibc malloc、栈溢出、ROP 链构造、内核与沙箱逃逸 | Python 加 `pwntools`、C 语言、GDB 配 `pwndbg`、IDA Pro 或 Ghidra |\n| Reverse 逆向工程 | 阅读反编译伪代码、还原自定义加密与虚拟机字节码、对抗花指令与混淆、Go 与 Rust 二进制逆向、符号执行自动求解 | C、Python、`angr`、`z3` 约束求解器、IDA Pro、Frida |\n| Crypto 现代密码学 | 数论与抽象代数编程实现、RSA 攻击、格基约减 LLL 与 Coppersmith 算法、椭圆曲线密码缺陷、流密码与分组密码差分分析 | Python、SageMath、`pycryptodome`、`gmpy2` |\n| Web 安全与代码分析 | 白盒阅读 PHP、Java、Python、Go 与 Node.js 源码，构造反序列化利用链、模板注入、原型链污染与认证绕过脚本 | Python `requests`、Java、PHP、Go、Burp Suite |\n| Misc 取证与协议分析 | 编写脚本解析恶意网络流量包 PCAP、内存镜像取证、隐藏隐写提取、工业控制或车联网 CAN 报文还原、AI 模型安全测试 | Python、`scapy`、`tshark`、Volatility、Wireshark |",
+              "quote": "题型方向"
+            }
+          ],
+          "teacherWalkthrough": "计算 `sys = libc_base + libc.sym['system']` 和 `binsh = libc_base + next(libc.search(b'/bin/sh'))`。Ubuntu glibc 的 `system` 内部含 `movaps xmmword ptr [rsp+...], xmm0` 指令，要求进入时 `RSP % 16 == 0`，因此加一个无害 `ret` 调整 8 字节：`payload2 = padding + p64(ret_gadget) + p64(pop_rdi) + p64(binsh) + p64(sys)`。",
+          "marginNote": "本地打通远程段错误（SIGSEGV）十有八九是少了 `ret` 16 字节对齐！"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "ann-ch8-1-1",
+          "sourceTag": "Pwn 核心链路",
+          "locationLabel": "CTF 指南 · 段 4",
+          "corpusId": "corpus-0106",
+          "searchPrefix": "题型方向",
+          "note": "两阶段 ret2libc：先 puts(got)+main 泄基址，再 ret+pop_rdi+binsh+system 保 16B 对齐。"
+        }
+      ],
+      "examReadyAnswer": "阶段一：`padding + pop_rdi + puts_got + puts_plt + main` 泄露运行期 `puts` 地址算出 `libc_base`；阶段二：`padding + ret + pop_rdi + binsh + system`。补单个 `ret` 是为满足 x86-64 `movaps` 对 16 字节栈对齐的强制要求。",
+      "closingRecap": {
+        "oneSentenceCore": "无 PIE 借 PLT/GOT 泄露 libc，二段调用 system 必查 16 字节栈对齐。",
+        "keyConditions": "64 位 System V ABI 第一参数经 `RDI` 传递。",
+        "whyTriggered": "NX + ASLR 开启且无 PIE、无 Canary。"
+      }
+    },
+    {
+      "id": "prob-ch8-2",
+      "chapterId": "ch8",
+      "sourceBadge": "CISCN / 强网杯 · Crypto 密码",
+      "type": "calculation",
+      "typeLabel": "密码推导",
+      "pptRef": "",
+      "title": "RSA 共模攻击 Common Modulus Attack 数学推导与负指数处理",
+      "stem": "同一明文 $m$ 在相同 RSA 模数 $N$ 下，分别用两个互质公钥指数 $e_1, e_2$（即 $\\gcd(e_1, e_2)=1$）加密得到密文 $c_1 \\equiv m^{e_1} \\pmod N$ 和 $c_2 \\equiv m^{e_2} \\pmod N$。不分解 $N$，请推导恢复明文 $m$ 的完整算法及遇到负系数时的编程实现细节。",
+      "triggers": [
+        {
+          "stemClause": "相同模数 N 下用互质指数 e1, e2 加密同一明文",
+          "knowledgePoint": "RSA 共模攻击",
+          "why": "由裴蜀定理存在整数 $s_1, s_2$ 使 $s_1 e_1 + s_2 e_2 = 1$，相乘直接还原 $m^1$。",
+          "locator": {
+            "corpusId": "corpus-0106",
+            "sourceKind": "word_textbook",
+            "docFile": "CISCN 与广东省强网杯 CTF 编程训练路线",
+            "paraIndex": 4,
+            "chapter": "网安CTF",
+            "section": "二、CTF 竞赛与硬核编程能力的结合点",
+            "subHeading": "",
+            "page": "段 4",
+            "searchPrefix": "| 题型方向 | 编程与底层核心技能要求 | 常用编程语"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "title": "第一步：扩展欧几里得构造指数线性组合",
+          "citations": [
+            {
+              "corpusId": "corpus-0106",
+              "sourceKind": "word_textbook",
+              "docFile": "CISCN 与广东省强网杯 CTF 编程训练路线",
+              "paraIndex": 4,
+              "chapter": "网安CTF",
+              "section": "二、CTF 竞赛与硬核编程能力的结合点",
+              "subHeading": "",
+              "page": "段 4",
+              "searchPrefix": "| 题型方向 | 编程与底层核心技能要求 | 常用编程语",
+              "fullText": "| 题型方向 | 编程与底层核心技能要求 | 常用编程语言与主力工具 |\n| :--- | :--- | :--- |\n| Pwn 二进制漏洞利用 | 深入理解 x86-64 与 ARM 汇编、ELF 文件格式、Linux 堆内存管理 glibc malloc、栈溢出、ROP 链构造、内核与沙箱逃逸 | Python 加 `pwntools`、C 语言、GDB 配 `pwndbg`、IDA Pro 或 Ghidra |\n| Reverse 逆向工程 | 阅读反编译伪代码、还原自定义加密与虚拟机字节码、对抗花指令与混淆、Go 与 Rust 二进制逆向、符号执行自动求解 | C、Python、`angr`、`z3` 约束求解器、IDA Pro、Frida |\n| Crypto 现代密码学 | 数论与抽象代数编程实现、RSA 攻击、格基约减 LLL 与 Coppersmith 算法、椭圆曲线密码缺陷、流密码与分组密码差分分析 | Python、SageMath、`pycryptodome`、`gmpy2` |\n| Web 安全与代码分析 | 白盒阅读 PHP、Java、Python、Go 与 Node.js 源码，构造反序列化利用链、模板注入、原型链污染与认证绕过脚本 | Python `requests`、Java、PHP、Go、Burp Suite |\n| Misc 取证与协议分析 | 编写脚本解析恶意网络流量包 PCAP、内存镜像取证、隐藏隐写提取、工业控制或车联网 CAN 报文还原、AI 模型安全测试 | Python、`scapy`、`tshark`、Volatility、Wireshark |",
+              "quote": "题型方向"
+            }
+          ],
+          "teacherWalkthrough": "因为 $\\gcd(e_1, e_2) = 1$，调用 `exgcd(e1, e2)` 求得整数 $s_1, s_2$ 满足 $s_1 e_1 + s_2 e_2 = 1$。则 $c_1^{s_1} c_2^{s_2} \\equiv m^{s_1 e_1 + s_2 e_2} = m^1 \\equiv m \\pmod N$。",
+          "marginNote": "完全不需要知道私钥 $d$ 也不需要分解 $N$。"
+        },
+        {
+          "kind": "ppt_priority",
+          "title": "第二步：负系数转模逆元正幂",
+          "citations": [
+            {
+              "corpusId": "corpus-0105",
+              "sourceKind": "word_textbook",
+              "docFile": "CISCN 与广东省强网杯 CTF 编程训练路线",
+              "paraIndex": 3,
+              "chapter": "网安CTF",
+              "section": "二、CTF 竞赛与硬核编程能力的结合点",
+              "subHeading": "",
+              "page": "段 3",
+              "searchPrefix": "现代高规格 CTF 竞赛高度依赖扎实的底层系统、数学和密",
+              "fullText": "现代高规格 CTF 竞赛高度依赖扎实的底层系统、数学和密码学以及脚本编程能力，而不是简单套用图形化扫描工具：",
+              "quote": "数学和密码学以及脚本编程能力"
+            }
+          ],
+          "teacherWalkthrough": "由于 $e_1, e_2 > 0$，$s_1, s_2$ 必一正一负。不妨设 $s_2 < 0$，先计算 $c_2^{-1} = \\text{pow}(c_2, -1, N)$，再算 $m = (\\text{pow}(c_1, s_1, N) \\times \\text{pow}(c_2^{-1}, -s_2, N)) \\bmod N$，最后用 `long_to_bytes(m)` 还原 Flag。",
+          "marginNote": "Python 3.8+ 的 `pow(c, s, N)` 已原生支持负指数自动求模逆元。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "ann-ch8-2-1",
+          "sourceTag": "Crypto 秒杀模板",
+          "locationLabel": "CTF 指南 · 段 3",
+          "corpusId": "corpus-0105",
+          "searchPrefix": "密码学",
+          "note": "同模不同互质指数直接 exgcd 求 s1*e1+s2*e2=1，负幂先对密文求模逆元。"
+        }
+      ],
+      "examReadyAnswer": "用 `exgcd` 求 $s_1 e_1 + s_2 e_2 = 1$；对负系数项先求密文模 $N$ 逆元再取正幂，相乘模 $N$ 即得 $m \\equiv c_1^{s_1} c_2^{s_2} \\pmod N$。",
+      "closingRecap": {
+        "oneSentenceCore": "同模双密文互质公钥，裴蜀等式两行 Python 直接还原明文。",
+        "keyConditions": "同一明文、同一模数 $N$、$\\gcd(e_1, e_2) = 1$。",
+        "whyTriggered": "题干给出相同 $N$ 下的两组 $(e_i, c_i)$。"
+      }
+    },
+    {
+      "id": "prob-ch9-1",
+      "chapterId": "ch9",
+      "sourceBadge": "软件测试大赛 · 覆盖率与断言",
+      "type": "short_answer",
+      "typeLabel": "测试设计",
+      "pptRef": "",
+      "title": "Java 复合短路条件全分支覆盖与 PITest 边界变异杀伤设计",
+      "stem": "被测 Java 方法如下：\n```java\npublic int calcDiscount(int amount, boolean isVip) {\n    if (amount < 0) throw new IllegalArgumentException(\"invalid\");\n    if (amount >= 100 && isVip) return amount - 20;\n    return amount;\n}\n```\n请设计最少数量且能同时达成 100% 分支覆盖率与 100% PITest 变异杀伤率的 JUnit 5 测试用例集，并解释每条用例杀死了哪类变异体。",
+      "triggers": [
+        {
+          "stemClause": "if (amount < 0) throw ... 与 if (amount >= 100 && isVip)",
+          "knowledgePoint": "短路条件分支 + 边界变异 + 算术变异",
+          "why": "需覆盖异常、`amount=0`、`amount=99`、`amount=100` 且分别测试 `isVip` 真假与返回值精确断言。",
+          "locator": {
+            "corpusId": "corpus-0111",
+            "sourceKind": "word_textbook",
+            "docFile": "全国大学生软件测试大赛开发者测试 JUnit 指南",
+            "paraIndex": 3,
+            "chapter": "软件测试",
+            "section": "三、冲刺高分的关键编码技巧",
+            "subHeading": "",
+            "page": "段 3",
+            "searchPrefix": "1. **第一步读控制流图与特殊分支**：拿到被测 Ja"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "title": "第一步：拆解控制流全部 6 条分支",
+          "citations": [
+            {
+              "corpusId": "corpus-0111",
+              "sourceKind": "word_textbook",
+              "docFile": "全国大学生软件测试大赛开发者测试 JUnit 指南",
+              "paraIndex": 3,
+              "chapter": "软件测试",
+              "section": "三、冲刺高分的关键编码技巧",
+              "subHeading": "",
+              "page": "段 3",
+              "searchPrefix": "1. **第一步读控制流图与特殊分支**：拿到被测 Ja",
+              "fullText": "1. **第一步读控制流图与特殊分支**：拿到被测 Java 类后，迅速扫描全部 `if`、`else if`、`switch`、`while`、异常抛出 `throw` 以及递归终止条件，逐条列出触发每条分支所需的输入组合。\n2. **杜绝无断言空跑**：只调用方法而不写精确 `assert` 断言只能提高行覆盖率，无法杀死变异体。针对返回值、对象内部状态、数组元素顺序、异常类型与异常消息都应写清精确断言。\n3. **重视临界值与数值扰动**：变异测试极常修改比较符号或加减常数 1，例如把 `a < b` 改为 `a <= b`，因此测试数据必须覆盖严格小于、刚好相等、严格大于、空集合、单元素、最大最小值与非法参数。\n4. **善用反射测试私有方法与构造器**：当工具类构造器或辅助方法为 `private` 时，可使用 Java 反射获取并覆盖私有逻辑，或检查是否需要覆盖默认枚举方法与 `equals`/`hashCode`/`toString`。\n5. **时间管理与增量提交**：慕测平台通常支持比赛期间多次提交并即时返回覆盖率反馈。每完成一个类的测试就提交一次，结合系统反馈的未覆盖分支查漏补缺，最后 20 分钟集中强化断言以提高变异杀死率。",
+              "quote": "第一步读控制流图与特殊分支"
+            }
+          ],
+          "teacherWalkthrough": "第一个 `if` 有 2 条分支：`amount < 0`（抛异常）和 `amount >= 0`；第二个 `if` 含短路 `&&`，共有 3 条路径：`amount < 100`（短路跳过 `isVip`）、`amount >= 100 && !isVip`（假）、`amount >= 100 && isVip`（真）。",
+          "marginNote": "只测 `(150, true)` 与 `(50, false)` 会漏掉 `isVip` 为假但 `amount >= 100` 的分支！"
+        },
+        {
+          "kind": "ppt_priority",
+          "title": "第二步：用精确边界值同时杀伤全部变异体",
+          "citations": [
+            {
+              "corpusId": "corpus-0111",
+              "sourceKind": "word_textbook",
+              "docFile": "全国大学生软件测试大赛开发者测试 JUnit 指南",
+              "paraIndex": 3,
+              "chapter": "软件测试",
+              "section": "三、冲刺高分的关键编码技巧",
+              "subHeading": "",
+              "page": "段 3",
+              "searchPrefix": "1. **第一步读控制流图与特殊分支**：拿到被测 Ja",
+              "fullText": "1. **第一步读控制流图与特殊分支**：拿到被测 Java 类后，迅速扫描全部 `if`、`else if`、`switch`、`while`、异常抛出 `throw` 以及递归终止条件，逐条列出触发每条分支所需的输入组合。\n2. **杜绝无断言空跑**：只调用方法而不写精确 `assert` 断言只能提高行覆盖率，无法杀死变异体。针对返回值、对象内部状态、数组元素顺序、异常类型与异常消息都应写清精确断言。\n3. **重视临界值与数值扰动**：变异测试极常修改比较符号或加减常数 1，例如把 `a < b` 改为 `a <= b`，因此测试数据必须覆盖严格小于、刚好相等、严格大于、空集合、单元素、最大最小值与非法参数。\n4. **善用反射测试私有方法与构造器**：当工具类构造器或辅助方法为 `private` 时，可使用 Java 反射获取并覆盖私有逻辑，或检查是否需要覆盖默认枚举方法与 `equals`/`hashCode`/`toString`。\n5. **时间管理与增量提交**：慕测平台通常支持比赛期间多次提交并即时返回覆盖率反馈。每完成一个类的测试就提交一次，结合系统反馈的未覆盖分支查漏补缺，最后 20 分钟集中强化断言以提高变异杀死率。",
+              "quote": "1. **第一步读控制流图与特殊分支**：拿到被测 Java 类后，迅速扫描全部 `if`、`else if`、`switch`、`while`、异常抛出 `t"
+            }
+          ],
+          "teacherWalkthrough": "4 条精准用例即可同时拿满覆盖率与变异分：\n1. `assertThrows(IllegalArgumentException.class, () -> calcDiscount(-1, false))` —— 覆盖异常分支并杀伤 `<` 改 `<=` 以外的负边界变异。\n2. `assertEquals(0, calcDiscount(0, true))` —— 杀伤 `amount < 0` 被变异为 `amount <= 0` 的临界变异体。\n3. `assertEquals(99, calcDiscount(99, true))` —— 覆写 `amount < 100` 短路分支。\n4. `assertEquals(100, calcDiscount(100, false))` 与 `assertEquals(80, calcDiscount(100, true))` —— 覆盖 `isVip` 真假双分支、杀伤 `>= 100` 改为 `> 100` 变异体及 `amount - 20` 改为 `amount + 20` 算术变异体。",
+          "marginNote": "临界值 `0` 和 `100` 是杀死 `ConditionalsBoundaryMutator` 的核心武器。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "ann-ch9-1-1",
+          "sourceTag": "变异杀伤准则",
+          "locationLabel": "软件测试指南 · 段 3",
+          "corpusId": "corpus-0111",
+          "searchPrefix": "第一步读控制流图与特殊分支",
+          "note": "每处关系符必测恰好相等的临界值，每处短路 &&/|| 必拆分左真右假，每条用例必带精确 assertEquals/assertThrows。"
+        }
+      ],
+      "examReadyAnswer": "设计 5 条精准断言用例：`(-1, false)` 验异常、`(0, true) -> 0` 杀 `<=0` 变异、`(99, true) -> 99` 覆左假短路、`(100, false) -> 100` 覆右假、`(100, true) -> 80` 覆全真并杀 `>100` 与 `-20` 算术变异。",
+      "closingRecap": {
+        "oneSentenceCore": "分支靠短路拆分、变异靠临界点加精确断言。",
+        "keyConditions": "避免用 `0` 等退化值测乘除，边界必取等号点。",
+        "whyTriggered": "同时存在异常抛出、临界关系符与逻辑短路。"
+      }
+    },
+    {
+      "id": "prob-ch9-2",
+      "chapterId": "ch9",
+      "sourceBadge": "软件测试大赛 · B+树工程真题",
+      "type": "mcq",
+      "typeLabel": "单选题",
+      "pptRef": "",
+      "title": "MOOCTEST 数据结构类被测工程（B+Tree）覆盖率卡在 70% 的定位方法",
+      "stem": "在开发者测试机试中测试一个阶数为 4 的 `BPlusTree` 类时，插入 5 个递增键并查询后行覆盖率仅 68%，大量 `split`、`merge` 与 `borrowFromSibling` 方法处于未覆盖状态。下列哪项改进策略最有效？",
+      "correctOption": "C",
+      "triggers": [
+        {
+          "stemClause": "split、merge 与 borrowFromSibling 未覆盖",
+          "knowledgePoint": "数据结构结构变换触发序列",
+          "why": "B+树内部节点分裂与删除借位合并需要超过单节点容量上限的插入与针对性删除序列。",
+          "locator": {
+            "corpusId": "corpus-0112",
+            "sourceKind": "word_textbook",
+            "docFile": "全国大学生软件测试大赛开发者测试 JUnit 指南",
+            "paraIndex": 4,
+            "chapter": "软件测试",
+            "section": "四、本地真题工程样例目录",
+            "subHeading": "",
+            "page": "段 4",
+            "searchPrefix": "- `历年开发者测试真题样例/DeepAQ_历年JUni"
+          }
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "optionText": "把相同的 5 个键重复插入 100 次以增加执行次数",
+          "isCorrect": false,
+          "kind": "derivation",
+          "citations": [
+            {
+              "corpusId": "corpus-0112",
+              "sourceKind": "word_textbook",
+              "docFile": "全国大学生软件测试大赛开发者测试 JUnit 指南",
+              "paraIndex": 4,
+              "chapter": "软件测试",
+              "section": "四、本地真题工程样例目录",
+              "subHeading": "",
+              "page": "段 4",
+              "searchPrefix": "- `历年开发者测试真题样例/DeepAQ_历年JUni",
+              "fullText": "- `历年开发者测试真题样例/DeepAQ_历年JUnit真题源码/`：收录往届慕测开发者测试多道经典项目的源代码与参考 JUnit 测试类。\n- `历年开发者测试真题样例/MOOCTEST_精选Java真题工程/`：从 2016 至 2024 年全国大学生软件测试大赛题库中精选的 6 个代表性 Java 被测工程，包括 `ALU`、`Anagram`、`BPlusTree`、`BST(win)`、`BigNumber(win)` 与 `Brainfuck`，可直接导入 IDE 练习白盒阅读、分支覆盖与 JUnit 断言编写。",
+              "quote": "历年开发者测试真题样例"
+            }
+          ],
+          "teacherWalkthrough": "重复执行同一分支不会提高新分支覆盖率，只增加无意义耗时。",
+          "marginNote": "覆盖率看走过多少不同分支，不看执行次数。",
+          "examReadyVerdict": "错误。"
+        },
+        {
+          "label": "B",
+          "optionText": "使用反射强行将所有私有字段置为 `null` 以跳过检查",
+          "isCorrect": false,
+          "kind": "derivation",
+          "citations": [
+            {
+              "corpusId": "corpus-0111",
+              "sourceKind": "word_textbook",
+              "docFile": "全国大学生软件测试大赛开发者测试 JUnit 指南",
+              "paraIndex": 3,
+              "chapter": "软件测试",
+              "section": "三、冲刺高分的关键编码技巧",
+              "subHeading": "",
+              "page": "段 3",
+              "searchPrefix": "1. **第一步读控制流图与特殊分支**：拿到被测 Ja",
+              "fullText": "1. **第一步读控制流图与特殊分支**：拿到被测 Java 类后，迅速扫描全部 `if`、`else if`、`switch`、`while`、异常抛出 `throw` 以及递归终止条件，逐条列出触发每条分支所需的输入组合。\n2. **杜绝无断言空跑**：只调用方法而不写精确 `assert` 断言只能提高行覆盖率，无法杀死变异体。针对返回值、对象内部状态、数组元素顺序、异常类型与异常消息都应写清精确断言。\n3. **重视临界值与数值扰动**：变异测试极常修改比较符号或加减常数 1，例如把 `a < b` 改为 `a <= b`，因此测试数据必须覆盖严格小于、刚好相等、严格大于、空集合、单元素、最大最小值与非法参数。\n4. **善用反射测试私有方法与构造器**：当工具类构造器或辅助方法为 `private` 时，可使用 Java 反射获取并覆盖私有逻辑，或检查是否需要覆盖默认枚举方法与 `equals`/`hashCode`/`toString`。\n5. **时间管理与增量提交**：慕测平台通常支持比赛期间多次提交并即时返回覆盖率反馈。每完成一个类的测试就提交一次，结合系统反馈的未覆盖分支查漏补缺，最后 20 分钟集中强化断言以提高变异杀死率。",
+              "quote": "1. **第一步读控制流图与特殊分支**：拿到被测 Java 类后，迅速扫描全部 `if`、`else if`、`switch`、`while`、异常抛出 `t"
+            }
+          ],
+          "teacherWalkthrough": "破坏不变量只会触发无意义的 `NullPointerException`，无法走到正常合并与借位逻辑。",
+          "marginNote": "应通过公开 API 构造合法状态迁移。",
+          "examReadyVerdict": "错误。"
+        },
+        {
+          "label": "C",
+          "optionText": "构造连续插入 20+ 个正序与逆序键触发叶节点与内部节点多层分裂，再按左兄弟可借、右兄弟可借、左右均需合并及根节点塌缩顺序删除并逐次断言树中键值",
+          "isCorrect": true,
+          "kind": "textbook",
+          "citations": [
+            {
+              "corpusId": "corpus-0112",
+              "sourceKind": "word_textbook",
+              "docFile": "全国大学生软件测试大赛开发者测试 JUnit 指南",
+              "paraIndex": 4,
+              "chapter": "软件测试",
+              "section": "四、本地真题工程样例目录",
+              "subHeading": "",
+              "page": "段 4",
+              "searchPrefix": "- `历年开发者测试真题样例/DeepAQ_历年JUni",
+              "fullText": "- `历年开发者测试真题样例/DeepAQ_历年JUnit真题源码/`：收录往届慕测开发者测试多道经典项目的源代码与参考 JUnit 测试类。\n- `历年开发者测试真题样例/MOOCTEST_精选Java真题工程/`：从 2016 至 2024 年全国大学生软件测试大赛题库中精选的 6 个代表性 Java 被测工程，包括 `ALU`、`Anagram`、`BPlusTree`、`BST(win)`、`BigNumber(win)` 与 `Brainfuck`，可直接导入 IDE 练习白盒阅读、分支覆盖与 JUnit 断言编写。",
+              "quote": "历年开发者测试真题样例"
+            }
+          ],
+          "teacherWalkthrough": "阶数为 4 的 B+树须插入超过 12–20 个键值才能形成三层树并触发内部节点分裂；随后精确删除叶键依次命中左借、右借、左合并、右合并与降高路径，同时用 `assertEquals`/`assertNull` 验证查询结果杀死变异体。",
+          "marginNote": "数据结构被测类三板斧：空结构、连续增删触发分裂合并、乱序交叉操作。",
+          "examReadyVerdict": "正确：系统激活所有深层结构调整分支。"
+        },
+        {
+          "label": "D",
+          "optionText": "只测试 `toString()` 与 `size()` 方法即可拿到高变异得分",
+          "isCorrect": false,
+          "kind": "derivation",
+          "citations": [
+            {
+              "corpusId": "corpus-0111",
+              "sourceKind": "word_textbook",
+              "docFile": "全国大学生软件测试大赛开发者测试 JUnit 指南",
+              "paraIndex": 3,
+              "chapter": "软件测试",
+              "section": "三、冲刺高分的关键编码技巧",
+              "subHeading": "",
+              "page": "段 3",
+              "searchPrefix": "1. **第一步读控制流图与特殊分支**：拿到被测 Ja",
+              "fullText": "1. **第一步读控制流图与特殊分支**：拿到被测 Java 类后，迅速扫描全部 `if`、`else if`、`switch`、`while`、异常抛出 `throw` 以及递归终止条件，逐条列出触发每条分支所需的输入组合。\n2. **杜绝无断言空跑**：只调用方法而不写精确 `assert` 断言只能提高行覆盖率，无法杀死变异体。针对返回值、对象内部状态、数组元素顺序、异常类型与异常消息都应写清精确断言。\n3. **重视临界值与数值扰动**：变异测试极常修改比较符号或加减常数 1，例如把 `a < b` 改为 `a <= b`，因此测试数据必须覆盖严格小于、刚好相等、严格大于、空集合、单元素、最大最小值与非法参数。\n4. **善用反射测试私有方法与构造器**：当工具类构造器或辅助方法为 `private` 时，可使用 Java 反射获取并覆盖私有逻辑，或检查是否需要覆盖默认枚举方法与 `equals`/`hashCode`/`toString`。\n5. **时间管理与增量提交**：慕测平台通常支持比赛期间多次提交并即时返回覆盖率反馈。每完成一个类的测试就提交一次，结合系统反馈的未覆盖分支查漏补缺，最后 20 分钟集中强化断言以提高变异杀死率。",
+              "quote": "1. **第一步读控制流图与特殊分支**：拿到被测 Java 类后，迅速扫描全部 `if`、`else if`、`switch`、`while`、异常抛出 `t"
+            }
+          ],
+          "teacherWalkthrough": "忽略核心插入删除路径会让绝大多数变异体存活。",
+          "marginNote": "核心算法分支占权重最高。",
+          "examReadyVerdict": "错误。"
+        }
+      ],
+      "steps": [],
+      "annotationBundle": [
+        {
+          "id": "ann-ch9-2-1",
+          "sourceTag": "数据结构测试",
+          "locationLabel": "软件测试指南 · 段 4",
+          "corpusId": "corpus-0112",
+          "searchPrefix": "历年开发者测试真题样例",
+          "note": "B+树/AVL/红黑树测试须构造足够规模的正序、逆序与交叉增删，逐一触发分裂、旋转、借位与合并。"
+        }
+      ],
+      "examReadyAnswer": "选 **C**。通过足够规模的正逆序插入触发多级分裂，再构造触发左借、右借、合并与根降高的删除序列，每步断言查找结果杀伤变异体。",
+      "closingRecap": {
+        "oneSentenceCore": "复杂数据结构测试必须构造足以触发分裂、旋转、借位和合并的状态迁移序列。",
+        "keyConditions": "操作后同步断言查找结果与大小。",
+        "whyTriggered": "小规模输入仅停留在单叶节点浅层逻辑。"
+      }
+    }
+  ]
+}

@@ -27,14 +27,14 @@ export function buildPersonalNotesMarkdown({
   let masteredCount = 0;
 
   const lines: string[] = [
-    `# 《算法与数据结构》个人复习笔记与错题汇编`,
+    `# 广工编程竞赛工作台 · 个人备赛笔记与错题汇编`,
     ``,
-    `> 导出自「数据结构工作台」 · 日期：${today}`,
+    `> 导出自「编程竞赛工作台」 · 日期：${today}`,
     ``,
   ];
 
   for (const ch of chapters) {
-    const chLabel = ch.num === 8 ? `第 8–9 章 ${ch.title}` : `第 ${ch.num} 章 ${ch.title}`;
+    const chLabel = `赛道 ${ch.num} · ${ch.title}`;
     const chCards = cards.filter((c) => c.chapterId === ch.id);
     const chProblems = problems.filter((p) => p.chapterId === ch.id);
     const chWrongs = wrongQuestions.filter((q) => q.chapterId === ch.id);
@@ -52,7 +52,7 @@ export function buildPersonalNotesMarkdown({
         if (note) noteCount += 1;
         if (checked || note) {
           cardEntries.push(
-            `- [${checked ? 'x' : ' '}] **${stripMarkdownPlain(a.marginNote)}**（教材 ${a.page}）${
+            `- [${checked ? 'x' : ' '}] **${stripMarkdownPlain(a.marginNote)}**（${a.docFile} · ${a.page}）${
               note ? `\n  - 个人笔记：${note}` : ''
             }`,
           );

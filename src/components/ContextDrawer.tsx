@@ -37,16 +37,12 @@ interface Props {
   onClose: () => void;
 }
 
-export const PPT_PDF_MAP: Record<string, { pdfUrl: string; totalSlides: number; displayName: string }> = { // contest mode
-  'ch01-intro.ppt': { pdfUrl: 'materials/ppt-pdf/ch01.pdf', totalSlides: 128, displayName: '第1章 绪论 (2025)' },
-  'ch02-linear-list.ppt': { pdfUrl: 'materials/ppt-pdf/ch02.pdf', totalSlides: 84, displayName: '第2章 线性表 (2025)' },
-  'ch03-stack-queue.ppt': { pdfUrl: 'materials/ppt-pdf/ch03.pdf', totalSlides: 101, displayName: '第3章 栈与队列 (2025)' },
-  'ch04-string.ppt': { pdfUrl: 'materials/ppt-pdf/ch04.pdf', totalSlides: 53, displayName: '第4章 串 (2025)' },
-  'ch04-kmp.ppt': { pdfUrl: 'materials/ppt-pdf/kmp.pdf', totalSlides: 25, displayName: 'KMP 算法专项课件' },
-  'ch05-array-glist.ppt': { pdfUrl: 'materials/ppt-pdf/ch05.pdf', totalSlides: 92, displayName: '第5章 数组与广义表 (2025)' },
-  'ch06-tree.ppt': { pdfUrl: 'materials/ppt-pdf/ch06.pdf', totalSlides: 219, displayName: '第6章 树与二叉树 (2025)' },
-  'ch07-graph.ppt': { pdfUrl: 'materials/ppt-pdf/ch07.pdf', totalSlides: 152, displayName: '第7章 图 (2025)' },
-  'final-review.pptx': { pdfUrl: 'materials/ppt-pdf/review.pdf', totalSlides: 126, displayName: '数据结构总复习课件' },
+export const PPT_PDF_MAP: Record<string, { pdfUrl: string; totalSlides: number; displayName: string }> = {
+  'XCPC_Algorithm_Templates_Full.pdf': {
+    pdfUrl: 'materials/pdfs/XCPC_Algorithm_Templates_Full.pdf',
+    totalSlides: 307,
+    displayName: 'XCPC 完整 C++ 算法模板 PDF 手册',
+  },
 };
 
 export function ContextDrawer({
@@ -256,7 +252,7 @@ export function ContextDrawer({
     : isPdf
       ? `${baseUrl}${target.downloadUrl ?? target.pdfUrl}`
       : isTextbook && textbookSlice
-        ? `${baseUrl}materials/textbook/${textbookSlice.current.docFile}`
+        ? undefined
         : undefined;
 
   const downloadFileName = isPpt && resolvedPptBase
@@ -274,10 +270,10 @@ export function ContextDrawer({
       aria-modal="true"
       aria-label={
         isPpt
-          ? 'PPT 原版幻灯片预览'
+          ? '算法模板与手册 PDF 预览'
           : isPdf
             ? `${target.title} 预览`
-            : '教材 Word 原文上下文'
+            : '备赛指南原文上下文'
       }
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
@@ -296,10 +292,10 @@ export function ContextDrawer({
             <div className="viewer-modal__title-block">
               <strong className="viewer-modal__title">
                 {isPpt
-                  ? pptPdfInfo?.displayName ?? 'PPT 原版幻灯片'
+                  ? pptPdfInfo?.displayName ?? '算法模板 PDF 手册'
                   : isPdf
                     ? target.title
-                    : '教材原文上下文'}
+                    : '备赛指南原文上下文'}
               </strong>
               {isTextbook && textbookSlice && (
                 <span className="viewer-modal__sub">
@@ -432,12 +428,12 @@ export function ContextDrawer({
         {/* Body */}
         {isTextbook ? (
           <div className="viewer-modal__textbook">
-            {corpusLoading && <SkeletonCards count={4} label="正在加载教材原文上下文" />}
+            {corpusLoading && <SkeletonCards count={4} label="正在加载备赛指南原文上下文" />}
 
             {!corpusLoading && corpusError && (
               <div className="callout callout--error">
                 <div className="callout__body">
-                  <p>无法加载教材原文语料：{corpusError}</p>
+                  <p>无法加载备赛指南语料：{corpusError}</p>
                   <button
                     type="button"
                     className="btn btn--secondary btn--sm"
@@ -451,7 +447,7 @@ export function ContextDrawer({
             )}
 
             {!corpusLoading && !corpusError && !textbookSlice && (
-              <p className="section-hint">未在教材语料库中找到定位标识 {target.corpusId}。</p>
+              <p className="section-hint">未在备赛指南语料库中找到定位标识 {target.corpusId}。</p>
             )}
 
             {!corpusLoading && !corpusError && textbookSlice && (

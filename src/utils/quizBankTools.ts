@@ -729,44 +729,12 @@ export function buildAiTutorPrompt(
   return parts.join('\n');
 }
 
-const PPT_2026_TOTAL_PAGES: Record<string, number> = {
-  'materials/ppt-pdf/ch01.pdf': 125,
-  'materials/ppt-pdf/ch02.pdf': 80,
-  'materials/ppt-pdf/ch03.pdf': 102,
-  'materials/ppt-pdf/ch04.pdf': 53,
-  'materials/ppt-pdf/kmp.pdf': 26,
-  'materials/ppt-pdf/ch05.pdf': 92,
-  'materials/ppt-pdf/ch06.pdf': 218,
-  'materials/ppt-pdf/ch07.pdf': 155,
-  'materials/ppt-pdf/review.pdf': 126,
-};
-
-/** Resolves the original source PDF target for any of the 30 papers */
+/** Resolves the original source PDF target for any contest paper */
 export function getPaperPdfTarget(
   paper: MockPaper | undefined,
   paperQuestions: MockQuestion[],
 ): Extract<ContextDrawerTarget, { kind: 'pdf' }> | null {
   if (!paper) return null;
-  if (paper.id === 9) {
-    return {
-      kind: 'pdf',
-      pdfUrl: 'materials/ppt-pdf/review.pdf',
-      title: '总复习课件 · 第 7 章图专题（P92–P126）',
-      subtitle: '竞赛资料',
-      pageNum: 92,
-      totalPages: 126,
-    };
-  }
-  if (paper.id === 10) {
-    return {
-      kind: 'pdf',
-      pdfUrl: 'materials/mooc-nwu/mooc-ch08.pdf',
-      title: '西北大学 MOOC 讲义 · 第 8 章 查找',
-      subtitle: 'mooc-ch08.pdf',
-      pageNum: 1,
-      totalPages: 36,
-    };
-  }
   const firstWithPdf = paperQuestions.find((q) => Boolean(q.sourcePdf));
   if (!firstWithPdf?.sourcePdf) return null;
   const pdfUrl = firstWithPdf.sourcePdf.pdfUrl;
@@ -776,6 +744,6 @@ export function getPaperPdfTarget(
     title: paper.title,
     subtitle: firstWithPdf.sourcePdf.docFile,
     pageNum: 1,
-    totalPages: PPT_2026_TOTAL_PAGES[pdfUrl] ?? firstWithPdf.sourcePdf.totalPages,
+    totalPages: firstWithPdf.sourcePdf.totalPages,
   };
 }

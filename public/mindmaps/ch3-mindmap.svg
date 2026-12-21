@@ -1,0 +1,117 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1180 720' width='1180' height='720'>
+  <defs>
+    <marker id='arrow' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6.5' markerHeight='6.5' orient='auto-start-reverse'>
+      <path d='M 0 1.2 L 10 5 L 0 8.8 L 2.2 5 z' fill='#3E3C37'/>
+    </marker>
+    <style>
+      .mm-title { font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif; font-weight: 800; fill: #1C1B18; }
+      .mm-sub { font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif; font-weight: 500; fill: #5A5750; }
+      .mm-root-t { font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif; font-weight: 800; fill: #FFFFFF; }
+      .mm-root-s { font-family: 'Consolas', 'Microsoft YaHei', sans-serif; font-weight: 600; fill: #E2E8F0; }
+      .mm-lane-t { font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif; font-weight: 700; }
+      .mm-leaf-1 { font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif; font-weight: 700; fill: #1C1B18; }
+      .mm-leaf-2 { font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif; font-weight: 500; fill: #52504A; }
+    </style>
+  </defs>
+  <rect x='0' y='0' width='1180' height='720' fill='#FAF8F4'/>
+  <rect x='14' y='14' width='1152' height='692' fill='none' stroke='#D7D2C8' stroke-width='1.2'/>
+  <rect x='14' y='14' width='1152' height='58' fill='#F2EFE7'/>
+  <line x1='14' y1='72' x2='1166' y2='72' stroke='#C9C3B7' stroke-width='1.2'/>
+  <text x='36' y='44' font-size='21' class='mm-title'>赛道三 · 团体程序设计天梯赛 GPLT</text>
+  <text x='36' y='63' font-size='12.5' class='mm-sub'>白名单序号 27 子项二 · 国赛一级 / 华南二级 · L1/L2/L3 过线解锁</text>
+  <rect x='980' y='28' width='166' height='28' fill='#1C1B18'/>
+  <text x='1063' y='46.5' text-anchor='middle' font-size='12' font-family='Consolas, sans-serif' font-weight='700' fill='#FAF8F4'>CLICK ANY NODE</text>
+  <polygon points='216.0,314.0 226.0,304.0 226.0,422.0 216.0,432.0' fill='#334155'/>
+  <polygon points='38.0,314.0 48.0,304.0 226.0,304.0 216.0,314.0' fill='#475569'/>
+  <rect x='38.0' y='314.0' width='178.0' height='118.0' fill='#1C1B18' stroke='#1C1B18' stroke-width='2'/>
+  <rect x='38.0' y='314.0' width='178.0' height='6' fill='#14829A'/>
+  <text x='127.0' y='360.0' text-anchor='middle' font-size='19' class='mm-root-t'>天梯赛 GPLT</text>
+  <text x='127.0' y='388.0' text-anchor='middle' font-size='19' class='mm-root-t'>L1 L2 L3 冲分</text>
+  <text x='127.0' y='415.0' text-anchor='middle' font-size='12.5' class='mm-root-s'>一级 / 二级</text>
+  <path d='M 226.0 373.0 H 258.0' fill='none' stroke='#3E3C37' stroke-width='2'/>
+  <path d='M 258.0 164.0 V 620.0' fill='none' stroke='#3E3C37' stroke-width='2'/>
+  <path d='M 258.0 164.0 H 291.0' fill='none' stroke='#3E3C37' stroke-width='2' marker-end='url(#arrow)'/>
+  <rect x='294.0' y='96.0' width='848.0' height='136.0' fill='#EDF6F8' stroke='#0F6E84' stroke-width='1.8'/>
+  <rect x='294.0' y='96.0' width='848.0' height='34' fill='#D6ECF1'/>
+  <line x1='294.0' y1='130.0' x2='1142.0' y2='130.0' stroke='#0F6E84' stroke-width='1.2'/>
+  <rect x='294.0' y='96.0' width='7' height='34' fill='#0F6E84'/>
+  <text x='314.0' y='118.5' font-size='15' fill='#0B4D5C' class='mm-lane-t'>分值与过线解锁</text>
+  <text x='1126.0' y='117.5' text-anchor='end' font-size='11.5' font-family='Consolas, sans-serif' fill='#0B4D5C'>01</text>
+  <rect x='312.0' y='144.0' width='248.0' height='74.0' fill='#FFFFFF' stroke='#0F6E84' stroke-width='1.3'/>
+  <rect x='312.0' y='144.0' width='4' height='74.0' fill='#0F6E84'/>
+  <text x='328.0' y='175.0' font-size='14.5' class='mm-leaf-1'>L1 八题 100 分</text>
+  <text x='328.0' y='199.0' font-size='12.5' class='mm-leaf-2'>个人须达 60 解锁</text>
+  <path d='M 560.0 181.0 H 591.0' fill='none' stroke='#0F6E84' stroke-width='1.6' marker-end='url(#arrow)'/>
+  <rect x='594.0' y='144.0' width='248.0' height='74.0' fill='#FFFFFF' stroke='#0F6E84' stroke-width='1.3'/>
+  <rect x='594.0' y='144.0' width='4' height='74.0' fill='#0F6E84'/>
+  <text x='610.0' y='175.0' font-size='14.5' class='mm-leaf-1'>L2 四题 100 分</text>
+  <text x='610.0' y='199.0' font-size='12.5' class='mm-leaf-2'>个人须达 25 解锁</text>
+  <path d='M 842.0 181.0 H 873.0' fill='none' stroke='#0F6E84' stroke-width='1.6' marker-end='url(#arrow)'/>
+  <rect x='876.0' y='144.0' width='248.0' height='74.0' fill='#FFFFFF' stroke='#0F6E84' stroke-width='1.3'/>
+  <rect x='876.0' y='144.0' width='4' height='74.0' fill='#0F6E84'/>
+  <text x='892.0' y='175.0' font-size='14.5' class='mm-leaf-1'>L3 三题 90 分</text>
+  <text x='892.0' y='199.0' font-size='12.5' class='mm-leaf-2'>十人团队总线门槛</text>
+  <path d='M 258.0 316.0 H 291.0' fill='none' stroke='#3E3C37' stroke-width='2' marker-end='url(#arrow)'/>
+  <rect x='294.0' y='248.0' width='848.0' height='136.0' fill='#EDF7F5' stroke='#0F766E' stroke-width='1.8'/>
+  <rect x='294.0' y='248.0' width='848.0' height='34' fill='#D2ECE7'/>
+  <line x1='294.0' y1='282.0' x2='1142.0' y2='282.0' stroke='#0F766E' stroke-width='1.2'/>
+  <rect x='294.0' y='248.0' width='7' height='34' fill='#0F766E'/>
+  <text x='314.0' y='270.5' font-size='15' fill='#0B554F' class='mm-lane-t'>L1 基础速度通关</text>
+  <text x='1126.0' y='269.5' text-anchor='end' font-size='11.5' font-family='Consolas, sans-serif' fill='#0B554F'>02</text>
+  <rect x='312.0' y='296.0' width='248.0' height='74.0' fill='#FFFFFF' stroke='#0F766E' stroke-width='1.3'/>
+  <rect x='312.0' y='296.0' width='4' height='74.0' fill='#0F766E'/>
+  <text x='328.0' y='327.0' font-size='14.5' class='mm-leaf-1'>字符串与日期模拟</text>
+  <text x='328.0' y='351.0' font-size='12.5' class='mm-leaf-2'>getline 吞换行坑</text>
+  <path d='M 560.0 333.0 H 591.0' fill='none' stroke='#0F766E' stroke-width='1.6' marker-end='url(#arrow)'/>
+  <rect x='594.0' y='296.0' width='248.0' height='74.0' fill='#FFFFFF' stroke='#0F766E' stroke-width='1.3'/>
+  <rect x='594.0' y='296.0' width='4' height='74.0' fill='#0F766E'/>
+  <text x='610.0' y='327.0' font-size='14.5' class='mm-leaf-1'>精度与格式输出</text>
+  <text x='610.0' y='351.0' font-size='12.5' class='mm-leaf-2'>前导零与行末空格</text>
+  <path d='M 842.0 333.0 H 873.0' fill='none' stroke='#0F766E' stroke-width='1.6' marker-end='url(#arrow)'/>
+  <rect x='876.0' y='296.0' width='248.0' height='74.0' fill='#FFFFFF' stroke='#0F766E' stroke-width='1.3'/>
+  <rect x='876.0' y='296.0' width='4' height='74.0' fill='#0F766E'/>
+  <text x='892.0' y='327.0' font-size='14.5' class='mm-leaf-1'>二十五分钟稳过</text>
+  <text x='892.0' y='351.0' font-size='12.5' class='mm-leaf-2'>确保 90 分起步</text>
+  <path d='M 258.0 468.0 H 291.0' fill='none' stroke='#3E3C37' stroke-width='2' marker-end='url(#arrow)'/>
+  <rect x='294.0' y='400.0' width='848.0' height='136.0' fill='#EFF3F8' stroke='#1E3A5F' stroke-width='1.8'/>
+  <rect x='294.0' y='400.0' width='848.0' height='34' fill='#D9E4F0'/>
+  <line x1='294.0' y1='434.0' x2='1142.0' y2='434.0' stroke='#1E3A5F' stroke-width='1.2'/>
+  <rect x='294.0' y='400.0' width='7' height='34' fill='#1E3A5F'/>
+  <text x='314.0' y='422.5' font-size='15' fill='#152B47' class='mm-lane-t'>L2 进阶必考模板</text>
+  <text x='1126.0' y='421.5' text-anchor='end' font-size='11.5' font-family='Consolas, sans-serif' fill='#152B47'>03</text>
+  <rect x='312.0' y='448.0' width='248.0' height='74.0' fill='#FFFFFF' stroke='#1E3A5F' stroke-width='1.3'/>
+  <rect x='312.0' y='448.0' width='4' height='74.0' fill='#1E3A5F'/>
+  <text x='328.0' y='479.0' font-size='14.5' class='mm-leaf-1'>Dijkstra 多标尺</text>
+  <text x='328.0' y='503.0' font-size='12.5' class='mm-leaf-2'>路径计数与还原</text>
+  <path d='M 560.0 485.0 H 591.0' fill='none' stroke='#1E3A5F' stroke-width='1.6' marker-end='url(#arrow)'/>
+  <rect x='594.0' y='448.0' width='248.0' height='74.0' fill='#FFFFFF' stroke='#1E3A5F' stroke-width='1.3'/>
+  <rect x='594.0' y='448.0' width='4' height='74.0' fill='#1E3A5F'/>
+  <text x='610.0' y='479.0' font-size='14.5' class='mm-leaf-1'>二叉树还原遍历</text>
+  <text x='610.0' y='503.0' font-size='12.5' class='mm-leaf-2'>前中后序与层序</text>
+  <path d='M 842.0 485.0 H 873.0' fill='none' stroke='#1E3A5F' stroke-width='1.6' marker-end='url(#arrow)'/>
+  <rect x='876.0' y='448.0' width='248.0' height='74.0' fill='#FFFFFF' stroke='#1E3A5F' stroke-width='1.3'/>
+  <rect x='876.0' y='448.0' width='4' height='74.0' fill='#1E3A5F'/>
+  <text x='892.0' y='479.0' font-size='14.5' class='mm-leaf-1'>静态链表与并查集</text>
+  <text x='892.0' y='503.0' font-size='12.5' class='mm-leaf-2'>堆排序与模拟队列</text>
+  <path d='M 258.0 620.0 H 291.0' fill='none' stroke='#3E3C37' stroke-width='2' marker-end='url(#arrow)'/>
+  <rect x='294.0' y='552.0' width='848.0' height='136.0' fill='#F1F1FA' stroke='#3730A3' stroke-width='1.8'/>
+  <rect x='294.0' y='552.0' width='848.0' height='34' fill='#DFDFF6'/>
+  <line x1='294.0' y1='586.0' x2='1142.0' y2='586.0' stroke='#3730A3' stroke-width='1.2'/>
+  <rect x='294.0' y='552.0' width='7' height='34' fill='#3730A3'/>
+  <text x='314.0' y='574.5' font-size='15' fill='#2A247E' class='mm-lane-t'>L3 登顶与局部拿分</text>
+  <text x='1126.0' y='573.5' text-anchor='end' font-size='11.5' font-family='Consolas, sans-serif' fill='#2A247E'>04</text>
+  <rect x='312.0' y='600.0' width='248.0' height='74.0' fill='#FFFFFF' stroke='#3730A3' stroke-width='1.3'/>
+  <rect x='312.0' y='600.0' width='4' height='74.0' fill='#3730A3'/>
+  <text x='328.0' y='631.0' font-size='14.5' class='mm-leaf-1'>PTA 测试点部分分</text>
+  <text x='328.0' y='655.0' font-size='12.5' class='mm-leaf-2'>暴力拿满基础点</text>
+  <path d='M 560.0 637.0 H 591.0' fill='none' stroke='#3730A3' stroke-width='1.6' marker-end='url(#arrow)'/>
+  <rect x='594.0' y='600.0' width='248.0' height='74.0' fill='#FFFFFF' stroke='#3730A3' stroke-width='1.3'/>
+  <rect x='594.0' y='600.0' width='4' height='74.0' fill='#3730A3'/>
+  <text x='610.0' y='631.0' font-size='14.5' class='mm-leaf-1'>树形 DP 与最短路</text>
+  <text x='610.0' y='655.0' font-size='12.5' class='mm-leaf-2'>线段树与网络流</text>
+  <path d='M 842.0 637.0 H 873.0' fill='none' stroke='#3730A3' stroke-width='1.6' marker-end='url(#arrow)'/>
+  <rect x='876.0' y='600.0' width='248.0' height='74.0' fill='#FFFFFF' stroke='#3730A3' stroke-width='1.3'/>
+  <rect x='876.0' y='600.0' width='4' height='74.0' fill='#3730A3'/>
+  <text x='892.0' y='631.0' font-size='14.5' class='mm-leaf-1'>三小时时间分配</text>
+  <text x='892.0' y='655.0' font-size='12.5' class='mm-leaf-2'>L1 30m L2 90m</text>
+</svg>
