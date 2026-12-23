@@ -7,6 +7,7 @@ import {
   Award,
   Bookmark,
   BookOpen,
+  Camera,
   Check,
   CheckCircle2,
   ChevronDown,
@@ -78,7 +79,8 @@ import {
   type StandardExam100Deck,
 } from '../utils/quizBankTools';
 import type { DsClassificationProfile } from '../utils/dsReinforcementEngine';
-import { RichExamContent, RichInline } from './RichExamContent';
+import { copyQuestionScreenshotToClipboard } from '../utils/questionScreenshot';
+import { RichExamContent, RichInline, renderInlineToHtml } from './RichExamContent';
 import { DiagramRenderer } from './InteractiveDiagrams';
 import { AnswerTextbookFolioSection, buildLedgerAnchorMap } from './TextbookFolioCard';
 import {
@@ -530,7 +532,16 @@ export function MockExamBank({
 
   const fileInputRef = useRef<HTMLInputElement | null>(null);
   const quizAreaRef = useRef<HTMLDivElement | null>(null);
+  const quizStemWrapRef = useRef<HTMLDivElement | null>(null);
+  const quizErrataRef = useRef<HTMLDivElement | null>(null);
+  const quizDiagramRef = useRef<HTMLDivElement | null>(null);
+  const quizOptionsRef = useRef<HTMLDivElement | null>(null);
   const lastExternalDrillNonceRef = useRef<number>(0);
+  const [shotState, setShotState] = useState<'idle' | 'busy' | 'done'>('idle');
+  const [browseShotState, setBrowseShotState] = useState<{
+    id: string;
+    status: 'busy' | 'done';
+  } | null>(null);
 
   const showToast = (msg: string) => {
     setToastMsg(msg);
@@ -999,6 +1010,7 @@ export function MockExamBank({
   // Auto-collapse attempt history whenever moving to another slot (anti-spoiler)
   useEffect(() => {
     setHistoryExpandedKey(null);
+    setShotState('idle');
   }, [currentSlot?.uid]);
 
   // Paper prev / next navigation + source PDF target for 「按套卷刷题」
@@ -1270,6 +1282,141 @@ export function MockExamBank({
       showToast('已复制精讲提问词，可直接粘贴给 AI 助教深挖本题');
     } catch {
       showToast('复制失败，请检查浏览器剪贴板权限');
+    }
+  };
+
+  const handleCopyQuestionScreenshot = async () => {
+    if (!currentQ || !currentSlot || shotState === 'busy') return;
+    setShotState('busy');
+
+    const stemNode =
+      (quizStemWrapRef.current?.querySelector('.rich-exam') as HTMLElement | null) ??
+      quizStemWrapRef.current;
+
+    const isMcq = currentQ.options.length > 0 && Boolean(currentShuffled);
+    const sel = isReinforceSlot
+      ? retryLocal?.selected ?? []
+      : isFreshRedoSlot && Boolean(practiceState.submittedKeys[currentQ.dedupeKey])
+        ? []
+        : practiceState.selectedOptions[currentQ.dedupeKey] ?? [];
+
+    const options =
+      isMcq && currentShuffled
+        ? currentShuffled.entries.map(({ item: opt, originalKey, displayKey }) => {
+            const btn = quizOptionsRef.current?.querySelector(
+              `[data-shot-option-key="${CSS.escape(originalKey)}"]`,
+            );
+            const textNode = (btn?.querySelector('.option-card__text') as HTMLElement | null) ?? null;
+            return {
+              displayKey,
+              textNode,
+              htmlFallback: renderInlineToHtml(opt.text),
+              textFallback: opt.text,
+              isSelected: sel.includes(originalKey),
+            };
+          })
+        : [];
+
+    const selectedLabels =
+      isMcq && currentShuffled
+        ? currentShuffled.entries
+            .filter((e) => sel.includes(e.originalKey))
+            .map((e) => e.displayKey)
+        : [];
+
+    const subjNoteValue = isReinforceSlot
+      ? retryLocal?.note ?? ''
+      : practiceState.selfNotes[currentQ.dedupeKey] ?? '';
+
+    const scoreText =
+      bankTab === 'exam100' && exam100Deck && !currentSlot.isReinforce
+        ? `${exam100Deck.sections.find((s) => safeIndex >= s.startIdx && safeIndex <= s.endIdx)?.scoreEach ?? (currentQ.type === '选择题' ? 2 : 10)}分`
+        : currentQ.score;
+
+    const indexLabel = currentSlot.isReinforce
+      ? `强化 +${safeIndex - activeQuestions.length + 1} / ${reinforceQueue.length}`
+      : `原题 · 第 ${safeIndex + 1} / ${activeQuestions.length} 题`;
+
+    const badges = [
+      activeDeckInfo.title,
+      currentQ.type,
+      (currentQ.answerKeys?.length ?? 0) > 1 ? '多选' : '',
+      scoreText,
+      currentQ.sourceLabel ?? '',
+    ].filter(Boolean);
+
+    const res = await copyQuestionScreenshotToClipboard({
+      filenameBase: `question-${currentQ.id}`,
+      badges,
+      indexLabel,
+      stemNode,
+      errataNode: quizErrataRef.current,
+      diagramNode: quizDiagramRef.current,
+      options,
+      selectedLabels,
+      subjectiveAnswer: subjNoteValue,
+      isSubjective: !isMcq,
+    });
+
+    if (res.ok) {
+      setShotState('done');
+      showToast(
+        res.mode === 'clipboard'
+          ? '已将题目、选项与我的作答截图复制到剪贴板，直接粘贴即可使用'
+          : '当前浏览器限制剪贴板写入图片，已自动下载 PNG 截图',
+      );
+      window.setTimeout(() => setShotState('idle'), 2200);
+    } else {
+      setShotState('idle');
+      showToast('截图生成失败，请重试');
+    }
+  };
+
+  const handleCopyBrowseScreenshot = async (q: MockQuestion, articleEl: HTMLElement | null) => {
+    if (browseShotState?.status === 'busy') return;
+    setBrowseShotState({ id: q.id, status: 'busy' });
+
+    const stemNode = (articleEl?.querySelector(':scope > .rich-exam') as HTMLElement | null) ?? null;
+    const isMcq = (q.options ?? []).length > 0;
+    const sel = practiceState.selectedOptions[q.dedupeKey] ?? [];
+    const options = isMcq
+      ? (q.options ?? []).map((o) => ({
+          displayKey: o.key,
+          htmlFallback: renderInlineToHtml(o.text),
+          textFallback: o.text,
+          isSelected: sel.includes(o.key),
+        }))
+      : [];
+    const selectedLabels = isMcq
+      ? (q.options ?? []).filter((o) => sel.includes(o.key)).map((o) => o.key)
+      : [];
+    const subjNoteValue = practiceState.selfNotes[q.dedupeKey] ?? '';
+
+    const res = await copyQuestionScreenshotToClipboard({
+      filenameBase: `question-${q.id}`,
+      badges: [q.id, q.type, q.score, q.sourceLabel ?? ''].filter(Boolean),
+      indexLabel: '原题',
+      stemNode,
+      options,
+      selectedLabels,
+      subjectiveAnswer: subjNoteValue,
+      isSubjective: !isMcq,
+    });
+
+    if (res.ok) {
+      setBrowseShotState({ id: q.id, status: 'done' });
+      showToast(
+        res.mode === 'clipboard'
+          ? '已将题目、选项与我的作答截图复制到剪贴板，直接粘贴即可使用'
+          : '当前浏览器限制剪贴板写入图片，已自动下载 PNG 截图',
+      );
+      window.setTimeout(
+        () => setBrowseShotState((cur) => (cur?.id === q.id ? null : cur)),
+        2200,
+      );
+    } else {
+      setBrowseShotState(null);
+      showToast('截图生成失败，请重试');
     }
   };
 
@@ -2796,7 +2943,7 @@ export function MockExamBank({
                         setCurIndex(0);
                       }}
                     >
-                      <span>赛道 ${ch.num} {ch.title}</span>
+                      <span>赛道 {ch.num} {ch.title}</span>
                       <span className="chip__count num">{chCountMap.get(ch.id)}</span>
                     </button>
                   ))}
@@ -2939,7 +3086,7 @@ export function MockExamBank({
                     )
                   }
                 >
-                  赛道 ${ch.num} {ch.title}
+                  赛道 {ch.num} {ch.title}
                 </button>
               );
             })}
@@ -3278,6 +3425,31 @@ export function MockExamBank({
                       <button
                         type="button"
                         className={
+                          shotState === 'done'
+                            ? 'btn btn--success btn--xs qshot-trigger-btn'
+                            : 'btn btn--secondary btn--xs qshot-trigger-btn'
+                        }
+                        disabled={shotState === 'busy'}
+                        aria-label="截取题目、选项与我的作答并复制到剪贴板"
+                        title="截取题目、选项与我的作答（不含解析）并复制到剪贴板，直接 Ctrl+V 粘贴图片"
+                        onClick={() => void handleCopyQuestionScreenshot()}
+                      >
+                        {shotState === 'done' ? (
+                          <Check size={14} aria-hidden="true" />
+                        ) : (
+                          <Camera size={14} aria-hidden="true" />
+                        )}
+                        <span>
+                          {shotState === 'busy'
+                            ? '截图中…'
+                            : shotState === 'done'
+                              ? '已复制截图'
+                              : '截图复制'}
+                        </span>
+                      </button>
+                      <button
+                        type="button"
+                        className={
                           practiceState.bookmarkedKeys[currentQ.dedupeKey]
                             ? 'icon-btn icon-btn--active'
                             : 'icon-btn'
@@ -3312,7 +3484,7 @@ export function MockExamBank({
                   </header>
 
                   {/* Original Stem Card */}
-                  <div className="role-card role-card--question">
+                  <div className="role-card role-card--question" ref={quizStemWrapRef}>
                     <div className="role-card__meta">
                       <div className="badge-row">
                         <span className="badge badge--ink">
@@ -3334,7 +3506,7 @@ export function MockExamBank({
 
                   {/* Errata Callout */}
                   {currentQ.errata && (
-                    <div className="callout callout--warning">
+                    <div className="callout callout--warning" ref={quizErrataRef}>
                       <AlertTriangle size={16} className="callout__icon" aria-hidden="true" />
                       <div className="callout__body">
                         <strong>{currentQ.errata.tag}：</strong>
@@ -3343,7 +3515,11 @@ export function MockExamBank({
                     </div>
                   )}
 
-                  <DiagramRenderer type={currentQ.diagramType} />
+                  {currentQ.diagramType && (
+                    <div ref={quizDiagramRef}>
+                      <DiagramRenderer type={currentQ.diagramType} />
+                    </div>
+                  )}
 
                   {/* Selectable Option Cards (auto-shuffled per round/retry & locked once graded) */}
                   {currentQ.options.length > 0 && currentShuffled && (() => {
@@ -3380,7 +3556,7 @@ export function MockExamBank({
                       .sort();
 
                     return (
-                      <div className="option-list" role="group" aria-label="题目选项">
+                      <div className="option-list" role="group" aria-label="题目选项" ref={quizOptionsRef}>
                         {currentShuffled.entries.map(({ item: opt, originalKey, displayKey }) => {
                           const picked = sel.includes(originalKey);
                           const isKey = currentQ.answerKeys?.includes(originalKey) ?? false;
@@ -3394,6 +3570,7 @@ export function MockExamBank({
                             <button
                               key={`${originalKey}-${displayKey}`}
                               type="button"
+                              data-shot-option-key={originalKey}
                               className={cls}
                               disabled={submitted}
                               aria-pressed={picked}
@@ -3892,7 +4069,7 @@ export function MockExamBank({
                     setBrowsePage(1);
                   }}
                 >
-                  赛道 ${ch.num}
+                  赛道 {ch.num}
                 </button>
               ))}
             </ScrollStrip>
@@ -4128,6 +4305,35 @@ export function MockExamBank({
                       )}
                     </div>
                     <div className="btn-group">
+                      <button
+                        type="button"
+                        className={
+                          browseShotState?.id === q.id && browseShotState.status === 'done'
+                            ? 'btn btn--success btn--xs qshot-trigger-btn'
+                            : 'btn btn--secondary btn--xs qshot-trigger-btn'
+                        }
+                        disabled={browseShotState?.status === 'busy'}
+                        title="截取题目、选项与我的作答（不含解析）并复制到剪贴板"
+                        onClick={(e) =>
+                          void handleCopyBrowseScreenshot(
+                            q,
+                            e.currentTarget.closest('article') as HTMLElement | null,
+                          )
+                        }
+                      >
+                        {browseShotState?.id === q.id && browseShotState.status === 'done' ? (
+                          <Check size={12} aria-hidden="true" />
+                        ) : (
+                          <Camera size={12} aria-hidden="true" />
+                        )}
+                        <span>
+                          {browseShotState?.id === q.id && browseShotState.status === 'busy'
+                            ? '截图中…'
+                            : browseShotState?.id === q.id && browseShotState.status === 'done'
+                              ? '已复制截图'
+                              : '截图复制'}
+                        </span>
+                      </button>
                       {q.relatedProblemId && (
                         <button
                           type="button"

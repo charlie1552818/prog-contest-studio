@@ -1,8 +1,9 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
+  Camera,
   Check,
   CheckCircle2,
   ClipboardCheck,
@@ -24,14 +25,15 @@ import type { Chapter, KnowledgeCard, Problem, UserAnnotationState } from '../ty
 import { DiagramRenderer } from './InteractiveDiagrams';
 import { LocatorBar, VerbatimCitationBlock } from './VerbatimLocatorBar';
 import { AnswerTextbookFolioSection, buildLedgerAnchorMap } from './TextbookFolioCard';
-import { RichExamContent, RichInline, stripMarkdownPlain } from './RichExamContent';
+import { RichExamContent, RichInline, renderInlineToHtml, stripMarkdownPlain } from './RichExamContent';
+import { copyQuestionScreenshotToClipboard } from '../utils/questionScreenshot';
 import { parsePptRefChips } from '../utils/pptRefParser';
 import {
   buildShuffledOptions,
   getSessionShuffleSalt,
   remapShuffledAnswerMarkdown,
 } from '../utils/optionShuffle';
-import { EmptyState, MobileSheet, ScrollStrip } from './UiPrimitives';
+import { EmptyState, MobileSheet, ScrollStrip, ToastNotice } from './UiPrimitives';
 
 type SelfRating = 'mastered' | 'fuzzy' | 'missed';
 const RATING_LABELS: Record<SelfRating, string> = {
@@ -118,7 +120,14 @@ export function ProblemWalkthrough({
   const [sessionSalt] = useState<number>(() => getSessionShuffleSalt());
   const [retryNonceMap, setRetryNonceMap] = useState<Record<string, number>>({});
   const [copiedWhich, setCopiedWhich] = useState<string | null>(null);
+  const [shotState, setShotState] = useState<'idle' | 'busy' | 'done'>('idle');
+  const [toastMsg, setToastMsg] = useState<string | null>(null);
   const [mobileRailOpen, setMobileRailOpen] = useState(false);
+
+  const probTitleRef = useRef<HTMLHeadingElement | null>(null);
+  const probStemRef = useRef<HTMLDivElement | null>(null);
+  const probDiagramRef = useRef<HTMLDivElement | null>(null);
+  const probOptionsRef = useRef<HTMLDivElement | null>(null);
 
   // Step-by-step walkthrough player state (guided mode)
   const [activeStepIdx, setActiveStepIdx] = useState<number>(0);
@@ -182,6 +191,7 @@ export function ProblemWalkthrough({
 
   useEffect(() => {
     setCopiedWhich(null);
+    setShotState('idle');
     setActiveStepIdx(0);
     setStepPlayerFocused(false);
     if (studyMode === 'blind') {
@@ -193,10 +203,81 @@ export function ProblemWalkthrough({
     }
   }, [activeProblem?.id, studyMode]);
 
+  const showToast = (msg: string) => {
+    setToastMsg(msg);
+    window.setTimeout(() => setToastMsg(null), 2400);
+  };
+
   const handleCopyBlock = async (id: string, text: string) => {
     await copyText(text);
     setCopiedWhich(id);
     window.setTimeout(() => setCopiedWhich(null), 1800);
+  };
+
+  const handleCopyProblemScreenshot = async () => {
+    if (!activeProblem || shotState === 'busy') return;
+    setShotState('busy');
+
+    const stemNode =
+      (probStemRef.current?.querySelector('.rich-exam') as HTMLElement | null) ?? probStemRef.current;
+    const isMcq = activeProblem.type === 'mcq' && Boolean(activeProblem.options?.length);
+    const picked = userState.problemMcqPicks[activeProblem.id];
+
+    const options = isMcq
+      ? practiceShuffled
+        ? practiceShuffled.entries.map(({ item: opt, originalKey, displayKey }) => {
+            const btn = probOptionsRef.current?.querySelector(
+              `[data-shot-option-key="${CSS.escape(originalKey)}"]`,
+            );
+            const textNode = (btn?.querySelector('.option-card__text') as HTMLElement | null) ?? null;
+            return {
+              displayKey,
+              textNode,
+              htmlFallback: renderInlineToHtml(opt.optionText),
+              textFallback: opt.optionText,
+              isSelected: picked === originalKey,
+            };
+          })
+        : (activeProblem.options ?? []).map((opt) => ({
+            displayKey: opt.label,
+            htmlFallback: renderInlineToHtml(opt.optionText),
+            textFallback: opt.optionText,
+            isSelected: picked === opt.label,
+          }))
+      : [];
+
+    const selectedLabels = isMcq && picked
+      ? [practiceShuffled ? practiceShuffled.origToDisplay[picked] ?? picked : picked]
+      : [];
+
+    const draftText = userState.problemDrafts[activeProblem.id] ?? '';
+
+    const res = await copyQuestionScreenshotToClipboard({
+      filenameBase: `problem-${activeProblem.id}`,
+      badges: [activeProblem.sourceBadge, activeProblem.typeLabel].filter(Boolean),
+      indexLabel: `原题 · 第 ${activeIndex + 1} / ${visibleProblems.length} 题`,
+      titleNode: probTitleRef.current,
+      titleHtml: renderInlineToHtml(activeProblem.title),
+      stemNode,
+      diagramNode: probDiagramRef.current,
+      options,
+      selectedLabels,
+      subjectiveAnswer: draftText,
+      isSubjective: !isMcq,
+    });
+
+    if (res.ok) {
+      setShotState('done');
+      showToast(
+        res.mode === 'clipboard'
+          ? '已将题目、选项与我的作答截图复制到剪贴板，直接粘贴即可使用'
+          : '当前浏览器限制剪贴板写入图片，已自动下载 PNG 截图',
+      );
+      window.setTimeout(() => setShotState('idle'), 2200);
+    } else {
+      setShotState('idle');
+      showToast('截图生成失败，请重试');
+    }
   };
 
   const renderDirectLocateBar = (prob: Problem) => {
@@ -387,6 +468,7 @@ export function ProblemWalkthrough({
 
   return (
     <div className="problems-page">
+      <ToastNotice message={toastMsg} />
       {/* Single-row Toolbar: Type/Paper Chips + Chapter Select + Mode Segmented */}
       <div className="toolbar-row toolbar-row--problems">
         <button
@@ -533,7 +615,7 @@ export function ProblemWalkthrough({
                     </button>
                   </div>
                 </div>
-                <h2 className="detail-card-head__title">
+                <h2 className="detail-card-head__title" ref={probTitleRef}>
                   <RichInline text={activeProblem.title} />
                 </h2>
               </header>
@@ -542,21 +624,54 @@ export function ProblemWalkthrough({
               <section className="role-card role-card--question" aria-label="真题原题题面">
                 <div className="role-card__meta">
                   <span className="badge badge--ink">原题</span>
-                  <button
-                    type="button"
-                    className="btn btn--ghost btn--xs"
-                    onClick={() =>
-                      handleCopyBlock('stem', `${activeProblem.title}\n\n${activeProblem.stem}`)
-                    }
-                  >
-                    {copiedWhich === 'stem' ? <Check size={13} /> : <Copy size={13} />}
-                    <span>{copiedWhich === 'stem' ? '已复制题面' : '复制题面'}</span>
-                  </button>
+                  <div className="btn-group">
+                    <button
+                      type="button"
+                      className={
+                        shotState === 'done'
+                          ? 'btn btn--success btn--xs qshot-trigger-btn'
+                          : 'btn btn--secondary btn--xs qshot-trigger-btn'
+                      }
+                      disabled={shotState === 'busy'}
+                      aria-label="截取题目、选项与我的作答并复制到剪贴板"
+                      title="截取题目、选项与我的作答（不含解析）并复制到剪贴板，直接 Ctrl+V 粘贴图片"
+                      onClick={() => void handleCopyProblemScreenshot()}
+                    >
+                      {shotState === 'done' ? (
+                        <Check size={13} aria-hidden="true" />
+                      ) : (
+                        <Camera size={13} aria-hidden="true" />
+                      )}
+                      <span>
+                        {shotState === 'busy'
+                          ? '截图中…'
+                          : shotState === 'done'
+                            ? '已复制截图'
+                            : '截图复制'}
+                      </span>
+                    </button>
+                    <button
+                      type="button"
+                      className="btn btn--ghost btn--xs"
+                      onClick={() =>
+                        handleCopyBlock('stem', `${activeProblem.title}\n\n${activeProblem.stem}`)
+                      }
+                    >
+                      {copiedWhich === 'stem' ? <Check size={13} /> : <Copy size={13} />}
+                      <span>{copiedWhich === 'stem' ? '已复制题面' : '复制题面'}</span>
+                    </button>
+                  </div>
                 </div>
 
-                <RichExamContent markdown={activeProblem.stem} />
+                <div ref={probStemRef}>
+                  <RichExamContent markdown={activeProblem.stem} />
+                </div>
                 {renderDirectLocateBar(activeProblem)}
-                <DiagramRenderer type={activeProblem.diagramType} />
+                {activeProblem.diagramType && (
+                  <div ref={probDiagramRef}>
+                    <DiagramRenderer type={activeProblem.diagramType} />
+                  </div>
+                )}
               </section>
 
               {/* Practice Mode Interactive Area */}
@@ -601,7 +716,7 @@ export function ProblemWalkthrough({
                     const pickedDisplay = picked ? shuffled.origToDisplay[picked] ?? picked : '';
 
                     return (
-                      <div className="option-list">
+                      <div className="option-list" ref={probOptionsRef}>
                         {shuffled.entries.map(({ item: opt, originalKey, displayKey }) => {
                           const isPicked = picked === originalKey;
                           let cls = 'option-card';
@@ -612,6 +727,7 @@ export function ProblemWalkthrough({
                             <button
                               key={`${originalKey}-${displayKey}`}
                               type="button"
+                              data-shot-option-key={originalKey}
                               className={cls}
                               disabled={isAnswered}
                               onClick={() =>

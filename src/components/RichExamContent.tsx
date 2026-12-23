@@ -157,6 +157,59 @@ export function stripMarkdownPlain(text: string): string {
     .trim();
 }
 
+function escapeHtml(raw: string): string {
+  return raw
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+export function renderInlineToHtml(text: string): string {
+  const parts: string[] = [];
+  const re =
+    /\$\$([^$]+)\$\$|\$([^$\n]+)\$|\*\*([\s\S]+?)\*\*|`([^`\n]+)`|\[([^\]\n]+)\]\((https?:\/\/[^\s)]+)\)|\*([^*\n]+)\*/g;
+  let last = 0;
+  let m: RegExpExecArray | null;
+
+  const pushAutoText = (chunk: string) => {
+    for (const seg of splitPlainTextWithAutoMath(chunk)) {
+      if (seg.kind === 'math') {
+        parts.push(`<span class="katex-inline-wrap">${renderLatexHtml(seg.val, false)}</span>`);
+      } else {
+        parts.push(`<span>${escapeHtml(seg.val)}</span>`);
+      }
+    }
+  };
+
+  while ((m = re.exec(text)) !== null) {
+    if (m.index > last) {
+      pushAutoText(text.slice(last, m.index));
+    }
+    if (m[1] !== undefined) {
+      parts.push(`<span class="katex-display-wrap">${renderLatexHtml(m[1], true)}</span>`);
+    } else if (m[2] !== undefined) {
+      parts.push(`<span class="katex-inline-wrap">${renderLatexHtml(m[2], false)}</span>`);
+    } else if (m[3] !== undefined) {
+      parts.push(`<strong>${renderInlineToHtml(m[3])}</strong>`);
+    } else if (m[4] !== undefined) {
+      parts.push(`<code class="inline-code">${escapeHtml(m[4])}</code>`);
+    } else if (m[5] !== undefined && m[6] !== undefined) {
+      parts.push(
+        `<a href="${escapeHtml(m[6])}" class="inline-ext-link">${escapeHtml(m[5])}</a>`,
+      );
+    } else if (m[7] !== undefined) {
+      parts.push(`<em>${renderInlineToHtml(m[7])}</em>`);
+    }
+    last = m.index + m[0].length;
+  }
+  if (last < text.length) {
+    pushAutoText(text.slice(last));
+  }
+  return parts.join('');
+}
+
 export function RichInline({ text }: { text: string }) {
   const nodes = useMemo(() => {
     const out: Array<

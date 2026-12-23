@@ -1,5 +1,5 @@
-const SHELL_CACHE = 'prog-contest-shell-v2';
-const RUNTIME_CACHE = 'prog-contest-runtime-v2';
+const SHELL_CACHE = 'prog-contest-shell-v3';
+const RUNTIME_CACHE = 'prog-contest-runtime-v3';
 const MAX_RUNTIME_ENTRIES = 64;
 
 const BASE = self.registration.scope;

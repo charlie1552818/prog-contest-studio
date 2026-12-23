@@ -1509,6 +1509,44 @@
   color: var(--sc-yellow);
 }
 
+:root[data-theme^='suncoast'] .qshot-sheet {
+  border-radius: var(--radius-card);
+  border: 2px solid var(--color-border-strong);
+  box-shadow: var(--shadow-card);
+}
+
+:root[data-theme^='suncoast'] .qshot-option--picked {
+  border-color: var(--sc-deep);
+  background: var(--sc-deep-soft);
+  box-shadow: 0 4px 0 color-mix(in srgb, var(--sc-deep) 28%, transparent);
+}
+
+:root[data-theme^='suncoast'] .qshot-option--picked .option-card__bubble {
+  background: var(--sc-deep);
+  border-color: var(--sc-deep);
+  color: #ffffff;
+}
+
+:root[data-theme^='suncoast'] .qshot-picked-tag,
+:root[data-theme^='suncoast'] .qshot-answer-box__label {
+  background: var(--sc-deep);
+  color: #ffffff;
+}
+
+:root[data-theme='suncoast-dark'] .qshot-option--picked {
+  border-color: var(--sc-yellow);
+  background: var(--sc-butter);
+  box-shadow: 0 4px 0 #0b0d1b;
+}
+
+:root[data-theme='suncoast-dark'] .qshot-option--picked .option-card__bubble,
+:root[data-theme='suncoast-dark'] .qshot-picked-tag,
+:root[data-theme='suncoast-dark'] .qshot-answer-box__label {
+  background: var(--sc-yellow);
+  border-color: var(--sc-yellow);
+  color: #141629;
+}
+
 @media print {
   :root[data-theme^='suncoast'] body,
   :root[data-theme^='suncoast'] .app-shell {
