@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>编程竞赛工作台 · 导图、考点、速背、精讲与在线刷题</title>
+    <meta
+      name="description"
+      content="广工 2025 白名单硬核编程竞赛九大赛道工作台：10 张矢量思维导图、18 张考点精读卡、36 条公式与 11 专题、136 份 C++ 模板、86 条考前速背、18 道旗舰真题精讲、31 套卷 991 题刷题库与 24 份官方原件全文检索。"
+    />
+    <meta name="theme-color" content="#FFF6E6" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="编程竞赛工作台 · 导图、考点、速背、精讲与在线刷题" />
+    <meta
+      property="og:description"
+      content="10 张纯矢量竞赛思维导图、86 条高回报考前速背、18 道旗舰真题精讲、31 套 991 题在线刷题、136 份 C++ 算法模板、504 页官方 PDF 逐页检索与 A4 速查打印。"
+    />
+    <meta property="og:url" content="https://charlie1552818.github.io/prog-contest-studio/" />
+    <meta property="og:image" content="https://charlie1552818.github.io/prog-contest-studio/og-preview.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <script>
+      (function () {
+        try {
+          var now = Date.now();
+          var offset = 8 * 60 * 60 * 1000;
+          var bj = new Date(now + offset);
+          var y = bj.getUTCFullYear();
+          var m = String(bj.getUTCMonth() + 1).padStart(2, '0');
+          var d = String(bj.getUTCDate()).padStart(2, '0');
+          var dateKey = y + '-' + m + '-' + d;
+          var mins = bj.getUTCHours() * 60 + bj.getUTCMinutes();
+          var slotId =
+            mins >= 360 && mins < 750
+              ? 'am'
+              : mins >= 750 && mins < 825
+                ? 'nap'
+                : mins >= 825 && mins < 1080
+                  ? 'pm'
+                  : 'night';
+          var slotDateKey = dateKey;
+          if (slotId === 'night' && mins < 360) {
+            var prev = new Date(now + offset - 24 * 60 * 60 * 1000);
+            slotDateKey =
+              prev.getUTCFullYear() +
+              '-' +
+              String(prev.getUTCMonth() + 1).padStart(2, '0') +
+              '-' +
+              String(prev.getUTCDate()).padStart(2, '0');
+          }
+          var slotKey = slotDateKey + ':' + slotId;
+
+          var amTheme = null;
+          var rawDaily = localStorage.getItem('prog-contest-studio-daily-theme-v1');
+          if (rawDaily) {
+            var parsedDaily = JSON.parse(rawDaily);
+            if (
+              parsedDaily &&
+              parsedDaily.dateKey === dateKey &&
+              (parsedDaily.amTheme === 'suncoast' || parsedDaily.amTheme === 'light')
+            ) {
+              amTheme = parsedDaily.amTheme;
+            }
+          }
+          if (!amTheme) {
+            amTheme = Math.random() < 0.5 ? 'suncoast' : 'light';
+            localStorage.setItem(
+              'prog-contest-studio-daily-theme-v1',
+              JSON.stringify({ dateKey: dateKey, amTheme: amTheme })
+            );
+          }
+          var pmTheme = amTheme === 'suncoast' ? 'light' : 'suncoast';
+          var theme =
+            slotId === 'am'
+              ? amTheme
+              : slotId === 'nap'
+                ? 'suncoast-dark'
+                : slotId === 'pm'
+                  ? pmTheme
+                  : 'dark';
+
+          var rawManual = localStorage.getItem('prog-contest-studio-theme-v1');
+          if (rawManual && rawManual.charAt(0) === '{') {
+            var parsedManual = JSON.parse(rawManual);
+            if (
+              parsedManual &&
+              parsedManual.mode === 'manual' &&
+              parsedManual.slotKey === slotKey &&
+              (parsedManual.theme === 'suncoast' ||
+                parsedManual.theme === 'suncoast-dark' ||
+                parsedManual.theme === 'light' ||
+                parsedManual.theme === 'dark')
+            ) {
+              theme = parsedManual.theme;
+            }
+          }
+
+          document.documentElement.setAttribute('data-theme', theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) {
+            var colors = {
+              suncoast: '#FFF6E6',
+              'suncoast-dark': '#141629',
+              light: '#ECE4D2',
+              dark: '#141311',
+            };
+            meta.setAttribute('content', colors[theme] || '#FFF6E6');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-DwKslGo2.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/react-vendor-BY2fAu7-.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-Y4-iOqs7.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
