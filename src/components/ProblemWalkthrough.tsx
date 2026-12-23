@@ -26,7 +26,11 @@ import { DiagramRenderer } from './InteractiveDiagrams';
 import { LocatorBar, VerbatimCitationBlock } from './VerbatimLocatorBar';
 import { AnswerTextbookFolioSection, buildLedgerAnchorMap } from './TextbookFolioCard';
 import { RichExamContent, RichInline, renderInlineToHtml, stripMarkdownPlain } from './RichExamContent';
-import { copyQuestionScreenshotToClipboard } from '../utils/questionScreenshot';
+import {
+  copyQuestionScreenshotToClipboard,
+  type QuestionShotResult,
+} from '../utils/questionScreenshot';
+import { ScreenshotToast } from './ScreenshotToast';
 import { parsePptRefChips } from '../utils/pptRefParser';
 import {
   buildShuffledOptions,
@@ -121,8 +125,27 @@ export function ProblemWalkthrough({
   const [retryNonceMap, setRetryNonceMap] = useState<Record<string, number>>({});
   const [copiedWhich, setCopiedWhich] = useState<string | null>(null);
   const [shotState, setShotState] = useState<'idle' | 'busy' | 'done'>('idle');
+  const [latestShot, setLatestShot] = useState<QuestionShotResult | null>(null);
   const [toastMsg, setToastMsg] = useState<string | null>(null);
   const [mobileRailOpen, setMobileRailOpen] = useState(false);
+
+  const updateLatestShot = (next: QuestionShotResult | null) => {
+    setLatestShot((prev) => {
+      if (prev?.previewUrl && prev.previewUrl !== next?.previewUrl) {
+        URL.revokeObjectURL(prev.previewUrl);
+      }
+      return next;
+    });
+  };
+
+  useEffect(() => {
+    return () => {
+      setLatestShot((prev) => {
+        if (prev?.previewUrl) URL.revokeObjectURL(prev.previewUrl);
+        return null;
+      });
+    };
+  }, []);
 
   const probTitleRef = useRef<HTMLHeadingElement | null>(null);
   const probStemRef = useRef<HTMLDivElement | null>(null);
@@ -268,11 +291,7 @@ export function ProblemWalkthrough({
 
     if (res.ok) {
       setShotState('done');
-      showToast(
-        res.mode === 'clipboard'
-          ? '已将题目、选项与我的作答截图复制到剪贴板，直接粘贴即可使用'
-          : '当前浏览器限制剪贴板写入图片，已自动下载 PNG 截图',
-      );
+      updateLatestShot(res);
       window.setTimeout(() => setShotState('idle'), 2200);
     } else {
       setShotState('idle');
@@ -469,6 +488,7 @@ export function ProblemWalkthrough({
   return (
     <div className="problems-page">
       <ToastNotice message={toastMsg} />
+      <ScreenshotToast shot={latestShot} onDismiss={() => updateLatestShot(null)} />
       {/* Single-row Toolbar: Type/Paper Chips + Chapter Select + Mode Segmented */}
       <div className="toolbar-row toolbar-row--problems">
         <button

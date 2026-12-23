@@ -79,7 +79,11 @@ import {
   type StandardExam100Deck,
 } from '../utils/quizBankTools';
 import type { DsClassificationProfile } from '../utils/dsReinforcementEngine';
-import { copyQuestionScreenshotToClipboard } from '../utils/questionScreenshot';
+import {
+  copyQuestionScreenshotToClipboard,
+  type QuestionShotResult,
+} from '../utils/questionScreenshot';
+import { ScreenshotToast } from './ScreenshotToast';
 import { RichExamContent, RichInline, renderInlineToHtml } from './RichExamContent';
 import { DiagramRenderer } from './InteractiveDiagrams';
 import { AnswerTextbookFolioSection, buildLedgerAnchorMap } from './TextbookFolioCard';
@@ -538,10 +542,29 @@ export function MockExamBank({
   const quizOptionsRef = useRef<HTMLDivElement | null>(null);
   const lastExternalDrillNonceRef = useRef<number>(0);
   const [shotState, setShotState] = useState<'idle' | 'busy' | 'done'>('idle');
+  const [latestShot, setLatestShot] = useState<QuestionShotResult | null>(null);
   const [browseShotState, setBrowseShotState] = useState<{
     id: string;
     status: 'busy' | 'done';
   } | null>(null);
+
+  const updateLatestShot = (next: QuestionShotResult | null) => {
+    setLatestShot((prev) => {
+      if (prev?.previewUrl && prev.previewUrl !== next?.previewUrl) {
+        URL.revokeObjectURL(prev.previewUrl);
+      }
+      return next;
+    });
+  };
+
+  useEffect(() => {
+    return () => {
+      setLatestShot((prev) => {
+        if (prev?.previewUrl) URL.revokeObjectURL(prev.previewUrl);
+        return null;
+      });
+    };
+  }, []);
 
   const showToast = (msg: string) => {
     setToastMsg(msg);
@@ -1360,11 +1383,7 @@ export function MockExamBank({
 
     if (res.ok) {
       setShotState('done');
-      showToast(
-        res.mode === 'clipboard'
-          ? '已将题目、选项与我的作答截图复制到剪贴板，直接粘贴即可使用'
-          : '当前浏览器限制剪贴板写入图片，已自动下载 PNG 截图',
-      );
+      updateLatestShot(res);
       window.setTimeout(() => setShotState('idle'), 2200);
     } else {
       setShotState('idle');
@@ -1405,11 +1424,7 @@ export function MockExamBank({
 
     if (res.ok) {
       setBrowseShotState({ id: q.id, status: 'done' });
-      showToast(
-        res.mode === 'clipboard'
-          ? '已将题目、选项与我的作答截图复制到剪贴板，直接粘贴即可使用'
-          : '当前浏览器限制剪贴板写入图片，已自动下载 PNG 截图',
-      );
+      updateLatestShot(res);
       window.setTimeout(
         () => setBrowseShotState((cur) => (cur?.id === q.id ? null : cur)),
         2200,
@@ -2387,6 +2402,7 @@ export function MockExamBank({
   return (
     <div className="mock-page">
       <ToastNotice message={toastMsg} />
+      <ScreenshotToast shot={latestShot} onDismiss={() => updateLatestShot(null)} />
 
       {/* Page Header */}
       <header className="page-header">

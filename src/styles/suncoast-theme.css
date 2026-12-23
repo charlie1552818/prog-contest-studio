@@ -1515,6 +1515,25 @@
   box-shadow: var(--shadow-card);
 }
 
+:root[data-theme^='suncoast'] .qshot-title {
+  font-family: var(--font-sans);
+  font-weight: 700;
+}
+
+:root[data-theme^='suncoast'] .qshot-toast {
+  border-radius: 16px;
+  border: 0;
+  background: #1f2340;
+  color: #ffffff;
+  box-shadow: 0 5px 0 #0b0c1c;
+}
+
+:root[data-theme='suncoast-dark'] .qshot-toast {
+  background: #ffd84d;
+  color: #141629;
+  box-shadow: 0 5px 0 #b88f0c;
+}
+
 :root[data-theme^='suncoast'] .qshot-option--picked {
   border-color: var(--sc-deep);
   background: var(--sc-deep-soft);
